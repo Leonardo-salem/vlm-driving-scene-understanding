@@ -1,0 +1,66 @@
+# Configuration file for object referring in autonomous driving
+
+# General settings
+log_dir: "./logs/talk2car_owlvit_lora"
+device: "cuda"  # Set to "cpu" if no GPU is available
+
+# Data settings
+data:
+  # Dataset path
+  data_dir: "./data/talk2car"
+  # Whether to use the slim version of Talk2Car (no nuScenes data)
+  slim_version: true
+  # Batch sizes
+  batch_size: 32
+  val_batch_size: 64
+  # Number of workers for data loading
+  num_workers: 4
+  # Maximum number of samples to use (for debugging)
+  # Comment out or set to null to use all samples
+  # max_samples: 1000
+
+# Model settings
+model:
+  # Pretrained model name
+  model_name: "google/owlvit-base-patch16"
+  # Whether to use LoRA fine-tuning
+  use_lora: true
+  # LoRA hyperparameters
+  lora_rank: 8
+  lora_alpha: 16
+  lora_dropout: 0.1
+  # Whether to freeze the vision encoder
+  freeze_vision_encoder: true
+  # Number of query tokens for object detection
+  num_query_tokens: 16
+
+# Optimization settings
+optimization:
+  # Optimizer
+  optimizer: "adamw"
+  # Learning rate
+  learning_rate: 5.0e-5
+  # Weight decay
+  weight_decay: 1.0e-4
+  # Number of training epochs
+  epochs: 50
+  # Learning rate scheduler
+  scheduler: "cosine"
+  # Minimum learning rate for cosine scheduler
+  min_lr: 1.0e-6
+
+# Loss settings
+loss:
+  # Loss type
+  type: "giou"
+  # Weighting of different loss components
+  box_weight: 1.0
+
+# Evaluation settings
+evaluation:
+  # IoU thresholds for evaluation
+  iou_thresholds: [0.5, 0.75, 0.9]
+  # Whether to visualize predictions
+  visualize: true
+  # Number of samples to visualize
+  num_samples: 10
