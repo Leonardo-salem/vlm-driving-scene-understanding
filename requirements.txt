@@ -1,25 +1,12 @@
-# Core dependencies
-torch>=1.12.0
-torchvision>=0.13.0
-transformers>=4.25.0
-peft>=0.4.0
-
-# Data processing
-pillow>=9.0.0
-numpy>=1.20.0
-
-# Utilities
-tqdm>=4.64.0
-pyyaml>=6.0
-matplotlib>=3.5.0
-tensorboard>=2.10.0
-
-# Visualization
-opencv-python>=4.5.0
-
-# JSON handling
-jsonschema>=4.0.0
-
-# Optional: for GPU acceleration
-# nvidia-cuda-toolkit
-# cudnn
+torch>=2.0.0
+transformers>=4.40.0
+qwen-vl-utils
+peft
+accelerate
+Pillow
+numpy
+tqdm
+PyYAML
+matplotlib
+opencv-python
+wandb

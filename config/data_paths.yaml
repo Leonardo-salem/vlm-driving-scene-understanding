@@ -1,0 +1,23 @@
+# Data paths configuration
+# Update these paths based on your local setup
+
+talk2car:
+  root: /home/ubuntu/vlm_autonomous_mobility/data
+  images: /home/ubuntu/vlm_autonomous_mobility/data/images
+  commands: /home/ubuntu/vlm_autonomous_mobility/data/commands
+
+refer_kitti:
+  root: /home/ubuntu/vlm_autonomous_mobility/refer-kitti-v2
+  images: /home/ubuntu/vlm_autonomous_mobility/data_tracking_image_2
+
+# Model paths
+models:
+  qwen_base: Qwen/Qwen2.5-VL-7B-Instruct
+  checkpoints_dir: ./outputs/models
+
+# Future datasets can be added here
+segmentation:
+  dataset_name: null
+  
+vqa:
+  dataset_name: null
