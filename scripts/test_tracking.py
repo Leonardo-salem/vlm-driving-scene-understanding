@@ -1,4 +1,4 @@
-# scripts/test_tracking.py
+
 #!/usr/bin/env python3
 """Test object tracking module"""
 
