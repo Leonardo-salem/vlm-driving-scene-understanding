@@ -7,7 +7,7 @@ Master thesis project on fine-tuning vision-language models for scene understand
 - Object Tracking (Refer-KITTI dataset)
 - Segmentation (Coming soon)
 - Visual Question Answering (Coming soon)
-
+- ....
 ## Installation
 
 1. Clone the repository:

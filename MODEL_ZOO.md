@@ -7,8 +7,8 @@ This document contains information about pretrained models and checkpoints.
 ### Qwen2.5-VL Fine-tuned on Talk2Car
 - **Model**: qwen25vl-talk2car-final
 - **Size**: ~19GB
-- **Performance**: 62.64% AP50 on validation set
-- **Location**: [External Storage URL or Path]
+- **Performance**: 71.5% AP50 on validation set
+- **Location**:
 - **Download**: `python scripts/download_models.py --model qwen25vl-talk2car`
 
 ## Object Tracking Models

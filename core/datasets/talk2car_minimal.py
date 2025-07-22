@@ -17,7 +17,7 @@ class Command:
         command_token: str,
         referred_box_2d: list,
         t2c_image_name: str,
-        **kwargs  # Ignore other fields we don't need
+        **kwargs  
     ):
         self.scene_token = scene_token
         self.frame_token = frame_token

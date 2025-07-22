@@ -1,3 +1,7 @@
+import os
+import sys
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
 from tasks.object_referral.config import Talk2CarConfig
 
 import os
@@ -14,7 +18,7 @@ from tasks.object_referral.dataset import (
 )
 
 # Use the checkpoint of epochs 100 with the first set hyperparameters
-checkpoint_path = "./qwen25vl-talk2car-final"  # saved checkpoint-100 with the first set hyperparameters
+checkpoint_path = "outputs/models/qwen25vl-talk2car-final"  # saved checkpoint-100 with the first set hyperparameters
 base_model_id = "Qwen/Qwen2.5-VL-7B-Instruct"
 
 print("Loading ORIGINAL model (checkpoint-100 with LoRA r=8)...")
@@ -30,7 +34,7 @@ model.eval()
 print("Model loaded successfully!")
 
 # Load validation dataset
-config = Talk2CarConfig(talk2car_root="~/Talk2Car/data", use_slim=True)
+config = Talk2CarConfig.from_yaml()
 val_dataset = Talk2CarDataset(config, split="val", processor=processor)
 
 # Evaluate on FULL validation set
