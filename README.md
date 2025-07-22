@@ -2,7 +2,7 @@
 
 Master thesis project on fine-tuning vision-language models for scene understanding in autonomous driving.
 
-## 🏆 Key Results
+##  Key Results
 
 | Task | Dataset | Model | Performance |
 |------|---------|-------|-------------|
@@ -12,7 +12,7 @@ Master thesis project on fine-tuning vision-language models for scene understand
 | VQA | TBD | - | Planned |
 
 ## Features
-- State-of-the-art object referral (71.61% AP50 vs. 50% baseline)
+- 71.61% AP50 
 - Modular architecture for multiple vision-language tasks
 - Efficient QLoRA fine-tuning (16GB GPU compatible)
 - Clean, extensible codebase
