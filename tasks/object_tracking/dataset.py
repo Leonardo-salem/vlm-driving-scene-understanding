@@ -1,3 +1,4 @@
+# tasks/object_tracking/dataset.py
 import os
 import json
 import torch
@@ -5,27 +6,46 @@ import numpy as np
 from PIL import Image
 from torch.utils.data import Dataset
 from pathlib import Path
+from typing import Optional, List, Dict
 import random
 
 class ReferKITTITrackingDataset(Dataset):
-    def __init__(self, data_root, split='train', num_frames=3, processor=None, kitti_images_root=None):
-        self.data_root = Path(data_root)
-        self.kitti_images_root = Path(kitti_images_root) if kitti_images_root else self.data_root / 'KITTI'
-        self.processor = processor
-        self.num_frames = num_frames
+    """Refer-KITTI dataset for object tracking"""
+    
+    def __init__(
+        self, 
+        config,
+        split: str = 'train',
+        processor: Optional = None
+    ):
+        self.config = config
         self.split = split
+        self.processor = processor
+        self.num_frames = config.num_frames
         
-        # Get all expression files directly
+        self.data_root = Path(config.refer_kitti_root)
+        self.kitti_images_root = Path(config.kitti_images_root)
+        
+        # Get all expression files
         self.samples = []
+        self._load_samples()
+        
+        print(f"Found {len(self.samples)} {split} samples")
+        
+        if len(self.samples) == 0:
+            raise ValueError(f"No samples found! Check paths:\n  data_root: {self.data_root}\n  kitti_images_root: {self.kitti_images_root}")
+    
+    def _load_samples(self):
+        """Load all samples for the split"""
         expression_root = self.data_root / 'expression'
         
         # List all video directories
         video_dirs = sorted([d for d in expression_root.iterdir() if d.is_dir()])
         
         # Split videos for train/val/test
-        if split == 'train':
+        if self.split == 'train':
             video_dirs = video_dirs[:15]
-        elif split == 'val':
+        elif self.split == 'val':
             video_dirs = video_dirs[15:18]
         else:  # test
             video_dirs = video_dirs[18:]
@@ -48,12 +68,7 @@ class ReferKITTITrackingDataset(Dataset):
                     'expression_file': json_file,
                     'image_dir': image_dir
                 })
-        
-        print(f"Found {len(self.samples)} {split} samples")
-        
-        if len(self.samples) == 0:
-            raise ValueError(f"No samples found! Check paths:\n  data_root: {data_root}\n  kitti_images_root: {kitti_images_root}")
-            
+    
     def __len__(self):
         return len(self.samples)
     
@@ -78,11 +93,9 @@ class ReferKITTITrackingDataset(Dataset):
         
         # Sample consecutive frames
         if len(annotated_frames) >= self.num_frames:
-            # Pick a starting point
             start_idx = np.random.randint(0, max(1, len(annotated_frames) - self.num_frames + 1))
             selected_frames = annotated_frames[start_idx:start_idx + self.num_frames]
         else:
-            # Use all available frames and pad if needed
             selected_frames = annotated_frames
             while len(selected_frames) < self.num_frames:
                 selected_frames.append(selected_frames[-1])
@@ -113,12 +126,12 @@ class ReferKITTITrackingDataset(Dataset):
                 boxes_with_ids = []
                 for label in labels:
                     track_id = int(label[1])
-                    # KITTI format: [class, track_id, x1_norm, y1_norm, w_norm, h_norm]
                     # Convert to pixel coordinates
-                    x1 = label[2] * w
-                    y1 = label[3] * h
-                    x2 = x1 + label[4] * w
-                    y2 = y1 + label[5] * h
+                    x1 = float(label[2] * w)
+
+                    y1 = float(label[3] * h)
+                    x2 = float(x1 + label[4] * w)
+                    y2 = float(y1 + label[5] * h)
                     
                     is_target = track_id in ref_track_ids
                     
@@ -184,24 +197,3 @@ class ReferKITTITrackingDataset(Dataset):
         
         # Convert to list format
         return list(tracks.values())
-
-
-# Test the dataset
-if __name__ == "__main__":
-    dataset = ReferKITTITrackingDataset(
-        data_root='~/Desktop/seminar/refer-kitti-v2-20250623T143327Z-1-001/refer-kitti-v2',
-        split='train',
-        num_frames=3,
-        kitti_images_root='~/Desktop/seminar/data_tracking_image_2'
-    )
-    
-    print(f"Dataset size: {len(dataset)}")
-    
-    # Test loading one sample
-    if len(dataset) > 0:
-        sample = dataset[0]
-        print(f"\nFirst sample:")
-        print(f"Video ID: {sample['video_id']}")
-        print(f"Expression: {sample['expression']}")
-        print(f"Number of images: {len(sample['images'])}")
-        print(f"GT tracks: {json.dumps(sample['gt_tracks'], indent=2)}")
