@@ -6,16 +6,10 @@ Master thesis project on fine-tuning vision-language models for scene understand
 
 | Task | Dataset | Model | Performance |
 |------|---------|-------|-------------|
-| Object Referral | Talk2Car | Qwen2.5-VL (LoRA) | **71.61% AP50** |
+| Object Referral | Talk2Car | Qwen2.5-VL (QLoRA) |  |
 | Object Tracking | Refer-KITTI | Qwen2.5-VL | In Progress |
 | Segmentation | TBD | - | Planned |
 | VQA | TBD | - | Planned |
-
-## Features
-- 71.61% AP50 
-- Modular architecture for multiple vision-language tasks
-- Efficient QLoRA fine-tuning (16GB GPU compatible)
-- Clean, extensible codebase
 
 ## Installation
 
