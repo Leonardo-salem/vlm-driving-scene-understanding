@@ -2,6 +2,7 @@ import torch
 from transformers import Qwen2_5_VLForConditionalGeneration, AutoProcessor
 from peft import LoraConfig, get_peft_model, TaskType, PeftModel
 from transformers import BitsAndBytesConfig
+from tasks.object_referral.config import Talk2CarConfig
 
 def setup_model_and_processor(config: Talk2CarConfig):
     """Set up model with QLoRA if specified"""

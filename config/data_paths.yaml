@@ -2,9 +2,9 @@
 # Update these paths based on your local setup
 
 talk2car:
-  root: /home/ubuntu/vlm_autonomous_mobility/data
-  images: /home/ubuntu/vlm_autonomous_mobility/data/images
-  commands: /home/ubuntu/vlm_autonomous_mobility/data/commands
+  root: ~/Talk2Car/data
+  images: ~/Talk2Car/data/images
+  commands: ~/Talk2Car/data
 
 refer_kitti:
   root: /home/ubuntu/vlm_autonomous_mobility/refer-kitti-v2

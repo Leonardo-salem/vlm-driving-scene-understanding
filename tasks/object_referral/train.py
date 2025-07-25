@@ -1,27 +1,23 @@
 import os
+import wandb
 import yaml
 from pathlib import Path
 import torch
 from transformers import TrainingArguments, Trainer
 from tasks.object_referral.dataset import Talk2CarDataset
 from tasks.object_referral.model import setup_model_and_processor
+from tasks.object_referral.config import Talk2CarConfig
+
+import json
+import numpy as np
+from transformers import EarlyStoppingCallback
+from tasks.object_referral.dataset import collate_fn
+from tqdm import tqdm
 
 def main():
     """Main training function"""
     # Configuration
-    config = Talk2CarConfig(
-        nuscenes_root="/path/to/nuscenes",  # Only needed if use_slim=False
-        talk2car_root=os.environ.get('TALK2CAR_PATH', '/home/ubuntu/vlm_autonomous_mobility/data_talk2car'),  # Path to Talk2Car repo
-        
-        use_slim=True,  # Use Talk2CarSlim for easier setup
-        output_dir="./qwen25vl-talk2car-qlora",
-        num_train_epochs=1,
-        per_device_train_batch_size=2,
-        gradient_accumulation_steps=8,
-        learning_rate=2e-5,
-        use_qlora=True,
-        gradient_checkpointing=True
-    )
+    config = Talk2CarConfig.from_yaml()
     
     # Initialize wandb for experiment tracking
     wandb.init(
@@ -171,4 +167,9 @@ class Talk2CarTrainer(Trainer):
         
         self.log(metrics)
         return metrics
+
+
+
+if __name__ == "__main__":
+    main()
 

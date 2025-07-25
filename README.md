@@ -23,7 +23,11 @@ cd vlm-autonomous-mobility
 conda env create -f environment.yml
 conda activate vlm-mobility
 
-3. Configure data paths:
+3. Install the package in development mode:
+```bash
+pip install -e .
+
+4. Configure data paths:
 Edit
 ```bash
 config/data_paths.yaml
@@ -38,6 +42,7 @@ with your Talk2Car data location
 
 Object Referral Evaluation
 ```bash
+Note: Run the training command in the next lines first until i upload the checkpoint
 python tasks/object_referral/evaluate.py
 
 # Results: 71.61% AP50 on Talk2Car validation set
@@ -74,19 +79,16 @@ The code is tested on L40 48 GB, cuda 12.2, python 3.9
 Master thesis project on fine-tuning vision-language models for scene understanding in autonomous driving.
 
 ## Table of Contents
-- [Overview](#overview)
-- [Key Results](#key-results)
-- [Installation](#installation)
-- [Dataset Setup](#dataset-setup)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Training](#training)
-- [Evaluation](#evaluation)
-- [Results](#results)
-- [Requirements](#requirements)
-- [Troubleshooting](#troubleshooting)
-- [Citation](#citation)
-- [License](#license)
+- [Overview]
+- [Key Results]
+- [Installation]
+- [Dataset Setup]
+- [Usage]
+- [Project Structure]
+- [Training]
+- [Evaluation]
+- [Results]
+- [Requirements]
 
 ## Overview
 
@@ -142,7 +144,12 @@ python -c "import torch; print(f'GPU available: {torch.cuda.is_available()}')"
 ## Dataset Setup
 
 ### Talk2Car Dataset
-1. Download the filtered clean Talk2Car dataset from "i need to add my cloud or google drive where i storted the cleaned dataset"
+```markdown
+### Talk2Car Dataset
+1. Download the **filtered clean Talk2Car dataset** from [Google Drive](https://drive.google.com/drive/folders/1b0_KJG13Q_tvx3bXYegrXT4YoNNZECZv?usp=drive_link)
+   - This is the cleaned version with invalid samples removed
+   
+2. Extract and configure path in `config/data_paths.yaml`
 
 2. Expected directory structure:
 ```
