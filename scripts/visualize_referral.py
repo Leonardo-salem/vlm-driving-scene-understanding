@@ -15,7 +15,6 @@ import argparse
 from transformers import AutoProcessor, Qwen2_5_VLForConditionalGeneration
 from peft import PeftModel
 
-# Import your existing functions
 from tasks.object_referral.dataset import (
     Talk2CarConfig, Talk2CarDataset, extract_bbox_from_text, compute_iou
 )

@@ -10,7 +10,7 @@ from core.datasets.talk2car_minimal import get_talk2car_class
 # Test 1: Config loading
 print("Test 1: Loading configuration...")
 config = Talk2CarConfig.from_yaml()
-print(f"✓ Config loaded: talk2car_root = {config.talk2car_root}")
+print(f"Config loaded: talk2car_root = {config.talk2car_root}")
 
 # Test 2: Dataset loading
 print("\nTest 2: Loading dataset...")

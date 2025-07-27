@@ -24,16 +24,16 @@ try:
         split='train',
         processor=None
     )
-    print(f"✓ Dataset loaded: {len(dataset)} samples")
+    print(f"Dataset loaded: {len(dataset)} samples")
     
     # Test one sample
     if len(dataset) > 0:
         sample = dataset[0]
-        print(f"✓ Sample loaded:")
-        print(f"  Video ID: {sample['video_id']}")
-        print(f"  Expression: {sample['expression']}")
-        print(f"  Number of frames: {len(sample['images'])}")
-        print(f"  GT tracks: {len(sample['gt_tracks'])}")
+        print(f"Sample loaded:")
+        print(f"Video ID: {sample['video_id']}")
+        print(f"Expression: {sample['expression']}")
+        print(f"Number of frames: {len(sample['images'])}")
+        print(f"GT tracks: {len(sample['gt_tracks'])}")
 except Exception as e:
     print(f"✗ Error: {e}")
 

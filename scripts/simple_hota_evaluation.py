@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Simple HOTA evaluation without TrackEval complexity"""
+"""Simple HOTA evaluation """
 
 import json
 import numpy as np
@@ -7,7 +7,7 @@ from pathlib import Path
 import argparse
 
 def calculate_hota_metrics(predictions_file, video_info_file):
-    """Simple HOTA-style metrics without TrackEval complexity"""
+    """Simple HOTA-style metrics """
     
     # Load data
     with open(predictions_file, 'r') as f:
