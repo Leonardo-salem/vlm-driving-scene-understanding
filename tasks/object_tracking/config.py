@@ -16,21 +16,21 @@ class TrackingConfig:
     # Training
     output_dir: str = "./outputs/models/qwen25vl-tracking"
     num_train_epochs: int = 10
-    per_device_train_batch_size: int = 1
-    per_device_eval_batch_size: int = 1
-    gradient_accumulation_steps: int = 8
+    per_device_train_batch_size: int = 2
+    per_device_eval_batch_size: int = 4
+    gradient_accumulation_steps: int = 4
     learning_rate: float = 2e-5
     warmup_ratio: float = 0.03
     weight_decay: float = 0.01
     
     # QLoRA
     use_qlora: bool = True
-    lora_r: int = 4
-    lora_alpha: int = 8
+    lora_r: int = 16
+    lora_alpha: int = 32
     lora_dropout: float = 0.05
     
     # Tracking specific
-    num_frames: int = 3  # Number of frames to process at once
+    num_frames: int = 5
     
     # Hardware
     fp16: bool = False

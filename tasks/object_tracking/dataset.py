@@ -135,12 +135,12 @@ class ReferKITTITrackingDataset(Dataset):
                     
                     is_target = track_id in ref_track_ids
                     
-                    if is_target:  # Only keep target objects
-                        boxes_with_ids.append({
-                            'track_id': track_id,
-                            'bbox': [x1, y1, x2, y2],
-                            'is_target': is_target
-                        })
+                    # Include all objects in training
+                    boxes_with_ids.append({
+                        'track_id': track_id,
+                        'bbox': [x1, y1, x2, y2],
+                        'is_target': is_target
+                    })
             else:
                 print(f"Warning: No labels found for {label_path}")
                 boxes_with_ids = []
@@ -189,11 +189,14 @@ class ReferKITTITrackingDataset(Dataset):
         
         for frame_idx, frame_data in enumerate(frames_data):
             for box_info in frame_data['boxes']:
-                if box_info['is_target']:
-                    track_id = box_info['track_id']
-                    if track_id not in tracks:
-                        tracks[track_id] = {"track_id": track_id, "trajectory": {}}
-                    tracks[track_id]["trajectory"][f'frame_{frame_idx}'] = box_info['bbox']
+                track_id = box_info['track_id']
+                if track_id not in tracks:
+                    tracks[track_id] = {
+                        "track_id": track_id, 
+                        "is_target": box_info['is_target'],
+                        "trajectory": {}
+                    }
+                tracks[track_id]["trajectory"][f'frame_{frame_idx}'] = box_info['bbox']
         
         # Convert to list format
         return list(tracks.values())

@@ -19,6 +19,17 @@ def main():
     # Configuration
     config = Talk2CarConfig.from_yaml()
     
+    # Set random seed for reproducibility
+    import random
+    
+    def set_seed(seed=42):
+        random.seed(seed)
+        np.random.seed(seed)
+        torch.manual_seed(seed)
+        torch.cuda.manual_seed_all(seed)
+    
+    set_seed(42)
+    
     # Initialize wandb for experiment tracking
     wandb.init(
         mode="disabled",
@@ -46,7 +57,7 @@ def main():
         per_device_train_batch_size=config.per_device_train_batch_size,
         per_device_eval_batch_size=config.per_device_eval_batch_size,
         gradient_accumulation_steps=config.gradient_accumulation_steps,
-        learning_rate=1e-3,  # Set directly, don't use config
+        learning_rate=config.learning_rate,
         warmup_steps=0,
         # warmup_ratio=config.warmup_ratio,
         weight_decay=config.weight_decay,

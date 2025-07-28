@@ -33,19 +33,46 @@ def collate_fn(batch, processor):
     labels = inputs["input_ids"].clone()
     labels[:, :] = -100  # Mask everything first
     
-    # Find assistant response and only train on that
+    # More robust label masking
     text_str = processor.tokenizer.decode(inputs["input_ids"][0])
     
-    # Find where the tracking output starts
-    track_start = text_str.find('"track_id":')
-    if track_start > 0:
-        json_start = text_str.rfind('[', 0, track_start)
-        if json_start > 0:
-            # Find corresponding token positions
-            prefix = text_str[:json_start]
+    # Find assistant marker first
+    assistant_markers = ["assistant", "Assistant", "[/INST]", "<|assistant|>"]
+    assistant_pos = -1
+    for marker in assistant_markers:
+        pos = text_str.rfind(marker)
+        if pos > assistant_pos:
+            assistant_pos = pos
+    
+    if assistant_pos > 0:
+        # Look for JSON tracking output after assistant marker
+        assistant_content = text_str[assistant_pos:]
+        
+        # Multiple patterns for robustness
+        import re
+        track_patterns = [
+            r'\[\s*\{\s*"track_id"\s*:',
+            r'\[{"track_id":',
+            r'\[\{"track_id":',
+            r'\[\s*\{\s*"is_target"\s*:.*?"track_id"\s*:',
+        ]
+        
+        json_start_in_content = -1
+        for pattern in track_patterns:
+            match = re.search(pattern, assistant_content)
+            if match:
+                json_start_in_content = match.start()
+                break
+        
+        if json_start_in_content >= 0:
+            # Find actual position in full text
+            actual_json_start = assistant_pos + json_start_in_content
+            
+            # Tokenize the prefix to find where JSON starts in tokens
+            prefix = text_str[:actual_json_start]
             prefix_tokens = processor.tokenizer(prefix, add_special_tokens=False)["input_ids"]
             
-            # Unmask only the JSON response
+            # Unmask from JSON start to end
             if len(prefix_tokens) < len(inputs["input_ids"][0]):
                 labels[0, len(prefix_tokens):] = inputs["input_ids"][0, len(prefix_tokens):]
     

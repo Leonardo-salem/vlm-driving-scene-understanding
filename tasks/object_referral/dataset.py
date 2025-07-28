@@ -96,28 +96,6 @@ class Talk2CarDataset(Dataset):
             "command_token": sample.command_token
         }
             
-    
-# Modified message format to be more explicit
-    def _format_messages(self, command: str, x1: int, y1: int, x2: int, y2: int):
-        """Format data as conversation for training"""
-        messages = [
-            {
-                "role": "system",
-                "content": "You are an AI assistant that helps identify objects in driving scenes. Always respond with exact bounding box coordinates in the format <box>x1,y1,x2,y2</box>."
-            },
-            {
-                "role": "user", 
-                "content": [
-                    {"type": "image"},
-                    {"type": "text", "text": f"Identify the object referenced by this command and provide its bounding box coordinates: \"{command}\""}
-                ]
-            },
-            {
-                "role": "assistant",
-                "content": f"<box>{x1},{y1},{x2},{y2}</box>"
-            }
-        ]
-        return messages
 
 def collate_fn(batch, processor):
     """Custom collate function for batching"""
@@ -142,30 +120,50 @@ def collate_fn(batch, processor):
     labels = model_inputs["input_ids"].clone()
     labels[:, :] = -100  # Mask everything first
     
-    # Find and unmask ONLY the JSON response
+    # More robust label masking approach
     for i, text in enumerate(texts):
-        # Find where JSON starts in the text
-        json_start_str = '[{"bbox_2d": ['
-        json_start_pos = text.find(json_start_str)
+        # First, find the assistant response marker
+        assistant_marker = "assistant"
+        assistant_pos = text.rfind(assistant_marker)  # Find last occurrence
         
-        if json_start_pos > 0:
-            # Find end of JSON
-            json_end_pos = text.find('}]', json_start_pos) + 2
+        if assistant_pos > 0:
+            # Look for JSON pattern after assistant marker
+            assistant_content = text[assistant_pos:]
             
-            # Extract just the JSON string
-            json_str = text[json_start_pos:json_end_pos]
+            # Multiple patterns to match different tokenization
+            json_patterns = [
+                r'\[\s*\{\s*"bbox_2d"\s*:\s*\[',  # With spaces
+                r'\[{"bbox_2d":\[',                # Compact
+                r'\[\{"bbox_2d":\[',                # Escaped quotes
+            ]
             
-            # Tokenize just the JSON to see how many tokens it is
-            json_tokens = processor.tokenizer(json_str, add_special_tokens=False)["input_ids"]
-            
-            # Find where these exact tokens appear in the full tokenized sequence
-            for start_idx in range(len(model_inputs["input_ids"][i]) - len(json_tokens)):
-                # Check if we found the JSON tokens
-                if torch.all(model_inputs["input_ids"][i, start_idx:start_idx+len(json_tokens)] == torch.tensor(json_tokens)):
-                    # Found the JSON tokens! Unmask them in LABELS only
-                    labels[i, start_idx:start_idx+len(json_tokens)] = model_inputs["input_ids"][i, start_idx:start_idx+len(json_tokens)]
-                    print(f"Sample {i}: Training on tokens {start_idx} to {start_idx+len(json_tokens)} (JSON response)")
+            json_start_in_content = -1
+            for pattern in json_patterns:
+                import re
+                match = re.search(pattern, assistant_content)
+                if match:
+                    json_start_in_content = match.start()
                     break
+            
+            if json_start_in_content >= 0:
+                # Find end of JSON - look for }] pattern
+                json_end_match = re.search(r'\}\s*\]', assistant_content[json_start_in_content:])
+                if json_end_match:
+                    json_end_in_content = json_start_in_content + json_end_match.end()
+                    
+                    # Extract the JSON string
+                    json_str = assistant_content[json_start_in_content:json_end_in_content]
+                    
+                    # Tokenize just the JSON
+                    json_tokens = processor.tokenizer(json_str, add_special_tokens=False)["input_ids"]
+                    
+                    # Find where these tokens appear in the full sequence
+                    # Use a sliding window approach
+                    for start_idx in range(len(model_inputs["input_ids"][i]) - len(json_tokens) + 1):
+                        if torch.all(model_inputs["input_ids"][i, start_idx:start_idx+len(json_tokens)] == torch.tensor(json_tokens)):
+                            # Found the JSON tokens! Unmask them
+                            labels[i, start_idx:start_idx+len(json_tokens)] = model_inputs["input_ids"][i, start_idx:start_idx+len(json_tokens)]
+                            break
     
     model_inputs["labels"] = labels
     
