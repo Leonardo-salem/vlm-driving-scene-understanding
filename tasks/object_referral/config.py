@@ -35,9 +35,9 @@ class Talk2CarConfig:
     
     # Logging
     logging_steps: int = 10
-    save_steps: int = 100
+    save_steps: int = 10
     eval_steps: int = 10
-    save_total_limit: int = 3
+    save_total_limit: int = 50
     early_stopping_patience: int = 5
     load_best_model_at_end: bool = True
     metric_for_best_model: str = "eval_iou_50"

@@ -11,7 +11,7 @@ from tasks.object_referral.config import Talk2CarConfig
 import json
 import numpy as np
 from transformers import EarlyStoppingCallback
-from tasks.object_referral.dataset import collate_fn
+from tasks.object_referral.dataset import collate_fn, extract_bbox_from_text, compute_iou
 from tqdm import tqdm
 
 def main():
@@ -57,7 +57,7 @@ def main():
         per_device_train_batch_size=config.per_device_train_batch_size,
         per_device_eval_batch_size=config.per_device_eval_batch_size,
         gradient_accumulation_steps=config.gradient_accumulation_steps,
-        learning_rate=config.learning_rate,
+        learning_rate=1e-3,
         warmup_steps=0,
         # warmup_ratio=config.warmup_ratio,
         weight_decay=config.weight_decay,

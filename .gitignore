@@ -28,3 +28,6 @@ outputs/models/*
 # Logs
 *.log
 wandb/
+
+echo "outputs/predictions/*.json" >> .gitignore
+git add .gitignore
