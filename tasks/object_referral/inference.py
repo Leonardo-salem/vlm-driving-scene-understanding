@@ -13,8 +13,8 @@ from tasks.object_referral.dataset import (
     extract_bbox_from_text
 )
 
-# Load best model (checkpoint-100 or checkpoint-519)
-checkpoint_path = "./qwen25vl-talk2car-final"  # Use the best checkpoint
+# Load best model - checkpoint-30 achieved 99.22% IoU@50
+checkpoint_path = "./outputs/models/qwen25vl-talk2car/checkpoint-30"  # Best checkpoint
 base_model_id = "Qwen/Qwen2.5-VL-7B-Instruct"
 
 print("Loading model...")
@@ -29,7 +29,7 @@ model = PeftModel.from_pretrained(model, checkpoint_path)
 model.eval()
 
 # Load TEST dataset
-config = Talk2CarConfig(talk2car_root="~/Talk2Car/data", use_slim=True)
+config = Talk2CarConfig.from_yaml()  # Use config from yaml
 test_dataset = Talk2CarDataset(config, split="test", processor=processor)
 print(f"Processing {len(test_dataset)} test samples...")
 
