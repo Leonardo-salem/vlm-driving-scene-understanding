@@ -45,7 +45,6 @@ Object Referral Evaluation
 Note: Run the training command in the next lines first until i upload the checkpoint
 python tasks/object_referral/evaluate.py
 
-# Results: 71.61% AP50 on Talk2Car validation set
 
 ## Training
 
