@@ -15,7 +15,7 @@ Master thesis project on fine-tuning vision-language models for scene understand
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/vlm-autonomous-mobility.git
+git clone https://github.com/Leonardo-salem/vlm-autonomous-mobility.git
 cd vlm-autonomous-mobility
 
 2. Create conda environment:
