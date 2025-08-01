@@ -22,10 +22,7 @@ conda env create -f environment.yml
 conda activate vlm-mobility
 ```
 
-3. Install PyTorch (adjust for your CUDA version):
-```bash
-pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
-```
+3. Install PyTorch from the official website according to your CUDA version.
 
 4. Install the package in development mode:
 ```bash
