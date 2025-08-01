@@ -1,6 +1,6 @@
 # Vision-Language Models for Autonomous Mobility
 
- Fine tuning vision language models for scene understanding in autonomous driving.
+Master thesis project on fine-tuning vision-language models for scene understanding in autonomous driving.
 
 ## Key Results
 
@@ -22,7 +22,10 @@ conda env create -f environment.yml
 conda activate vlm-mobility
 ```
 
-3. Install PyTorch from their website according to your cuda version
+3. Install PyTorch (adjust for your CUDA version):
+```bash
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+```
 
 4. Install the package in development mode:
 ```bash
@@ -32,7 +35,7 @@ pip install -e .
 5. Configure data paths:
 ```bash
 # Edit config/data_paths.yaml with your Talk2Car dataset location
-nano config/data_paths.yaml
+vim config/data_paths.yaml
 ```
 
 ## Verify Installation
@@ -56,7 +59,25 @@ python tasks/object_referral/train.py
 python tasks/object_referral/inference.py
 ```
 
-### Evaluation (You should first install the Talk2Car repo and run this command inside it with the predection json file)
+### Evaluation
 ```bash
 python eval.py --root ./data --version test --predictions talk2car_test_predictions_checkpoint2200_complete.json
 ```
+
+## Project Structure
+
+```
+vlm-autonomous-mobility/
+├── config/                 # Configuration files
+├── core/                   # Core utilities and datasets
+├── tasks/                  # Task-specific implementations
+│   ├── object_referral/   # Talk2Car object referral
+│   ├── object_tracking/   # Refer-KITTI tracking (Future)
+│   ├── segmentation/      # (Future)
+│   └── vqa/               # (Future)
+├── scripts/               # Utility scripts
+└── outputs/               # Model checkpoints and results
+```
+
+## Requirements
+The code is tested on L40 48 GB, CUDA 12.2, Python 3.9
