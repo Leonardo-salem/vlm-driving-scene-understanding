@@ -31,3 +31,8 @@ wandb/
 
 echo "outputs/predictions/*.json" >> .gitignore
 git add .gitignore
+talk2car_test_predictions*.json
+failed_samples*.json
+*.mp4
+__pycache__/
+*.pyc
