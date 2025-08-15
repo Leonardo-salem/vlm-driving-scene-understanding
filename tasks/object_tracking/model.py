@@ -91,13 +91,15 @@ class QwenTrackingModel:
             return_tensors="pt"
         ).to(self.device)
         
-        # Generate
+        # Generate with anti-corruption parameters
         with torch.no_grad():
             outputs = self.model.generate(
                 **inputs,
                 max_new_tokens=max_new_tokens,
                 do_sample=False,
-                pad_token_id=self.processor.tokenizer.pad_token_id
+                repetition_penalty=1.1,
+                pad_token_id=self.processor.tokenizer.eos_token_id,
+                eos_token_id=self.processor.tokenizer.eos_token_id
             )
         
         # Decode

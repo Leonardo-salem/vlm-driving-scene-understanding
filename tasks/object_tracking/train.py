@@ -10,6 +10,7 @@ from torch.utils.data import DataLoader
 from transformers import (
     AutoProcessor,
     Qwen2_5_VLForConditionalGeneration,
+    Qwen2_5_VLProcessor,
     TrainingArguments,
     Trainer,
     BitsAndBytesConfig
@@ -24,7 +25,7 @@ from tasks.object_tracking.utils import collate_fn, TrackingTrainer
 
 def setup_model_and_processor(config):
     """Set up model with QLoRA if specified"""
-    processor = AutoProcessor.from_pretrained(
+    processor = Qwen2_5_VLProcessor.from_pretrained(
         config.model_id,
         trust_remote_code=True
     )

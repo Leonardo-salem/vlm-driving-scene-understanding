@@ -135,12 +135,13 @@ class ReferKITTITrackingDataset(Dataset):
                     
                     is_target = track_id in ref_track_ids
                     
-                    # Include all objects in training
-                    boxes_with_ids.append({
-                        'track_id': track_id,
-                        'bbox': [x1, y1, x2, y2],
-                        'is_target': is_target
-                    })
+                    # Only include target objects for training
+                    if is_target:
+                        boxes_with_ids.append({
+                            'track_id': track_id,
+                            'bbox': [x1, y1, x2, y2],
+                            'is_target': is_target
+                        })
             else:
                 print(f"Warning: No labels found for {label_path}")
                 boxes_with_ids = []
@@ -157,11 +158,11 @@ class ReferKITTITrackingDataset(Dataset):
         # Format tracking ground truth
         gt_tracks = self._format_tracks_for_training(frames_data)
         
-        # Create messages
+        # Create messages - FIX: Assistant should generate raw JSON, not quoted string
         messages = [
             {
                 "role": "system",
-                "content": "Track objects across video frames based on the given description. Output JSON format with track_id and trajectory."
+                "content": "You are an AI assistant for tracking objects in driving scenes. Track objects across multiple frames based on the given description and output the results in JSON format."
             },
             {
                 "role": "user",
@@ -171,7 +172,9 @@ class ReferKITTITrackingDataset(Dataset):
             },
             {
                 "role": "assistant",
-                "content": json.dumps(gt_tracks)
+                "content": [
+                    {"type": "text", "text": json.dumps(gt_tracks, separators=(',', ':'))}
+                ]
             }
         ]
         
