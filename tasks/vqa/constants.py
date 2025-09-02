@@ -1,10 +1,6 @@
-"""
-LingoQA datasets are stored in Google Cloud.
-This file provides the download link for the datasets, as well as reference keys for the data.
-"""
 from enum import Enum
 
-LINGOQA_TEST = "/data/lingoqa/evaluation/val.parquet"  # Use local evaluation data
+LINGOQA_TEST = "/data/lingoqa/evaluation/val.parquet"
 
 LINGO_JUDGE = "wayveai/Lingo-Judge"
 
