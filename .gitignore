@@ -31,3 +31,13 @@ wandb/
 
 echo "outputs/predictions/*.json" >> .gitignore
 git add .gitignore
+
+# Additional ignores for backup
+wandb/
+*.pyc
+__pycache__/
+.DS_Store
+*.swp
+*.swo
+*.sh
+Miniconda*
