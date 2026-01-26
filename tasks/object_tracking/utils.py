@@ -290,16 +290,21 @@ class TrackingTrainer(Trainer):
         for step, inputs in enumerate(tqdm(eval_dataloader, desc="Evaluating")):
             gt_tracks = inputs.pop("gt_tracks", [[]])
             video_id = inputs.pop("video_id", [""])
-            
+            total_objects = inputs.pop("total_objects", 0)
+            target_objects = inputs.pop("target_objects", 0)
+
             with torch.no_grad():
-                # Generate predictions with anti-corruption parameters
+                # Generate predictions - NO max_new_tokens limit for JSON (Qwen docs recommendation)
+                # Use stop_strings instead to prevent infinite generation
                 outputs = model.generate(
                     **inputs,
-                    max_new_tokens=256,
+                    max_new_tokens=4096,  # Very high limit to avoid truncation
                     do_sample=False,
-                    repetition_penalty=1.1,
+                    repetition_penalty=1.05,  # Reduced from 1.1 - high penalty can stop generation
                     pad_token_id=self.processing_class.tokenizer.eos_token_id,
-                    eos_token_id=self.processing_class.tokenizer.eos_token_id
+                    eos_token_id=self.processing_class.tokenizer.eos_token_id,
+                    stop_strings=["<|im_end|>"],  # Stop at chat template end
+                    tokenizer=self.processing_class.tokenizer  # Required for stop_strings
                 )
             
             # Decode outputs
