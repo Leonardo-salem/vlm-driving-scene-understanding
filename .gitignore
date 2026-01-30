@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 *$py.class
 *.so
+*.pyc
 .Python
 env/
 venv/
@@ -24,20 +25,18 @@ outputs/models/*
 
 # OS
 .DS_Store
+*.swp
+*.swo
 
 # Logs
 *.log
 wandb/
 
-echo "outputs/predictions/*.json" >> .gitignore
-git add .gitignore
+# Predictions
+outputs/predictions/*.json
+talk2car_test_predictions*.json
+failed_samples*.json
 
-# Additional ignores for backup
-wandb/
-*.pyc
-__pycache__/
-.DS_Store
-*.swp
-*.swo
+# Additional ignores
 *.sh
 Miniconda*

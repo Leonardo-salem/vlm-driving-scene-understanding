@@ -1,6 +1,0 @@
-config
-core
-experiments
-outputs
-scripts
-tasks
