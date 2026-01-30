@@ -48,10 +48,11 @@ def run_inference_demo():
     for query in queries:
         print(f"\nQuery: {query}")
         
-        # Run tracking
+        # Run tracking with fixed parameters
         tracks = model.track_objects(
             images=images,
-            text_query=query
+            text_query=query,
+            max_new_tokens=256
         )
         
         # Print results

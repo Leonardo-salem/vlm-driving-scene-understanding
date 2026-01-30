@@ -1,0 +1,502 @@
+[
+  {
+    "sample_index": 0,
+    "command_token": "7292088026deffb23fefabfdbdf845e7",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"once the light turns green, turn left behind the silver car\"",
+    "ground_truth_bbox": [
+      260,
+      479,
+      451,
+      561
+    ],
+    "full_output_length": 24402,
+    "clean_output_length": 572,
+    "generated_text": "[{\"bbox_2d\": [260, 479, 451, 561], \"label\": \"once the light turns green, turn left behind the silver car\"}]\n\n[{\"bbox_2d\": [308, 488, 447, 548], \"label\": \"once the light turns green, turn left behind the silver car\"}]",
+    "extracted_bbox": [
+      260,
+      479,
+      451,
+      561
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 1,
+    "command_token": "94d3c90afecf10e49671a1d348296fda",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"let the red truck pass while continuing straight. also use your windshield swipers man i do not see anything anymore\"",
+    "ground_truth_bbox": [
+      572,
+      408,
+      793,
+      597
+    ],
+    "full_output_length": 24408,
+    "clean_output_length": 578,
+    "generated_text": "[{\"bbox_2d\": [572, 408, 793, 597], \"label\": \"let the red truck pass while continuing straight. also use your windshield swipers man i do not see anything anymore\"}]",
+    "extracted_bbox": [
+      572,
+      408,
+      793,
+      597
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 2,
+    "command_token": "824a9ebd3cdfa8c718c124f79287dbbf",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"allow black vehicle to pass making sure lane is clear and proceed to switch into right lane.\"",
+    "ground_truth_bbox": [
+      1085,
+      422,
+      1599,
+      788
+    ],
+    "full_output_length": 24366,
+    "clean_output_length": 533,
+    "generated_text": "[{\"bbox_2d\": [1085, 422, 1599, 788], \"label\": \"allow black vehicle to pass making sure lane is clear and proceed to switch into right lane.\"}]",
+    "extracted_bbox": [
+      1085,
+      422,
+      1599,
+      788
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 3,
+    "command_token": "42ecbdea74cdcfec4078979c1de3e221",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"switch to right lane and park on right behind parked black car.\"",
+    "ground_truth_bbox": [
+      1025,
+      463,
+      1116,
+      532
+    ],
+    "full_output_length": 24430,
+    "clean_output_length": 588,
+    "generated_text": "[{\"bbox_2d\": [1025, 463, 1116, 532], \"label\": \"switch to right lane and park on right behind parked black car.\"}]\n\n[{\"bbox_2d\": [1087, 429, 1570, 730], \"label\": \"switch to right lane and park on right behind parked black car.\"}]",
+    "extracted_bbox": [
+      1025,
+      463,
+      1116,
+      532
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 4,
+    "command_token": "7d42cc2c09d4ac22e3643c540e0eb61e",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"there is my friend in the white car. get close beside the parked white car. \"",
+    "ground_truth_bbox": [
+      984,
+      473,
+      1045,
+      519
+    ],
+    "full_output_length": 24455,
+    "clean_output_length": 625,
+    "generated_text": "[{\"bbox_2d\": [984, 473, 1045, 519], \"label\": \"there is my friend in the white car. get close beside the parked white car. \"}]\n\n[{\"bbox_2d\": [984, 473, 1045, 519], \"label\": \"there is my friend in the white car. get close beside the parked white car. \"}]",
+    "extracted_bbox": [
+      984,
+      473,
+      1045,
+      519
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 5,
+    "command_token": "16c2a7d8a3a34cfb9393c3cc780bd11e",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"could you pull up in front of that billboard? i want to see what it says.\"",
+    "ground_truth_bbox": [
+      291,
+      485,
+      353,
+      567
+    ],
+    "full_output_length": 24445,
+    "clean_output_length": 615,
+    "generated_text": "[{\"bbox_2d\": [291, 485, 353, 567], \"label\": \"could you pull up in front of that billboard? i want to see what it says.\"}]\n\n[{\"bbox_2d\": [1250, 84, 1298, 218], \"label\": \"could you pull up in front of that billboard? i want to see what it says.\"}]",
+    "extracted_bbox": [
+      291,
+      485,
+      353,
+      567
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 6,
+    "command_token": "ef5111ce6288d9b2e200fd69e254171b",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"make a you turn and follow the grey vehicle\"",
+    "ground_truth_bbox": [
+      371,
+      485,
+      584,
+      612
+    ],
+    "full_output_length": 24253,
+    "clean_output_length": 432,
+    "generated_text": "[{\"bbox_2d\": [371, 485, 584, 612], \"label\": \"make a you turn and follow the grey vehicle\"}]",
+    "extracted_bbox": [
+      371,
+      485,
+      584,
+      612
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 7,
+    "command_token": "cc214aa2ac624f400a9d6ea3ab156e63",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"drop me off by the car parked on the right and find a place to park.\"",
+    "ground_truth_bbox": [
+      959,
+      476,
+      1003,
+      518
+    ],
+    "full_output_length": 24313,
+    "clean_output_length": 483,
+    "generated_text": "[{\"bbox_2d\": [959, 476, 1003, 518], \"label\": \"drop me off by the car parked on the right and find a place to park.\"}]",
+    "extracted_bbox": [
+      959,
+      476,
+      1003,
+      518
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 8,
+    "command_token": "0c91fd02fa3fcde1f1f1aa467808f898",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"turn left after the truck has passed\"",
+    "ground_truth_bbox": [
+      0,
+      196,
+      717,
+      859
+    ],
+    "full_output_length": 24237,
+    "clean_output_length": 416,
+    "generated_text": "[{\"bbox_2d\": [0, 196, 717, 859], \"label\": \"turn left after the truck has passed\"}]",
+    "extracted_bbox": [
+      0,
+      196,
+      717,
+      859
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 9,
+    "command_token": "b02dcbf62b476519a7627506fec0d9c1",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"stop next to my colleague who is standing on the right side of the road. \"",
+    "ground_truth_bbox": [
+      1146,
+      463,
+      1178,
+      519
+    ],
+    "full_output_length": 24448,
+    "clean_output_length": 618,
+    "generated_text": "[{\"bbox_2d\": [1146, 463, 1178, 519], \"label\": \"stop next to my colleague who is standing on the right side of the road. \"}]\n\n[{\"bbox_2d\": [1146, 463, 1178, 519], \"label\": \"stop next to my colleague who is standing on the right side of the road. \"}]",
+    "extracted_bbox": [
+      1146,
+      463,
+      1178,
+      519
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 10,
+    "command_token": "ccbf4cf12760a2c4140bd1c95658bf94",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"follow the black car that is on your right\"",
+    "ground_truth_bbox": [
+      1072,
+      431,
+      1597,
+      772
+    ],
+    "full_output_length": 24253,
+    "clean_output_length": 432,
+    "generated_text": "[{\"bbox_2d\": [1072, 431, 1597, 772], \"label\": \"follow the black car that is on your right\"}]",
+    "extracted_bbox": [
+      1072,
+      431,
+      1597,
+      772
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 11,
+    "command_token": "6cf8dd8c52b196d17570bbe2f3bbd0cd",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"there is a red truck parked in a parking lot on the left hand side. get over there. \"",
+    "ground_truth_bbox": [
+      80,
+      471,
+      319,
+      545
+    ],
+    "full_output_length": 24347,
+    "clean_output_length": 514,
+    "generated_text": "[{\"bbox_2d\": [80, 471, 319, 545], \"label\": \"there is a red truck parked in a parking lot on the left hand side. get over there. \"}]",
+    "extracted_bbox": [
+      80,
+      471,
+      319,
+      545
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 12,
+    "command_token": "0eb6eb3aac6c4cb6b165559c48f8d428",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"park behind the white pickup truck on the right\"",
+    "ground_truth_bbox": [
+      972,
+      457,
+      1062,
+      536
+    ],
+    "full_output_length": 24262,
+    "clean_output_length": 441,
+    "generated_text": "[{\"bbox_2d\": [972, 457, 1062, 536], \"label\": \"park behind the white pickup truck on the right\"}]",
+    "extracted_bbox": [
+      972,
+      457,
+      1062,
+      536
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 13,
+    "command_token": "20da1c14860daa5cdd850c00b092a798",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"go around and park on the other side of the street, behind the white car.\"",
+    "ground_truth_bbox": [
+      0,
+      505,
+      162,
+      660
+    ],
+    "full_output_length": 24442,
+    "clean_output_length": 612,
+    "generated_text": "[{\"bbox_2d\": [0, 505, 162, 660], \"label\": \"go around and park on the other side of the street, behind the white car.\"}]\n\n[{\"bbox_2d\": [308, 490, 479, 567], \"label\": \"go around and park on the other side of the street, behind the white car.\"}]",
+    "extracted_bbox": [
+      0,
+      505,
+      162,
+      660
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 14,
+    "command_token": "a5e907a8f731113aa0c28e74daec820e",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"enter the parking lot coming up on the left and park beside the red car.\"",
+    "ground_truth_bbox": [
+      59,
+      473,
+      306,
+      550
+    ],
+    "full_output_length": 24439,
+    "clean_output_length": 609,
+    "generated_text": "[{\"bbox_2d\": [59, 473, 306, 550], \"label\": \"enter the parking lot coming up on the left and park beside the red car.\"}]\n\n[{\"bbox_2d\": [59, 473, 306, 550], \"label\": \"enter the parking lot coming up on the left and park beside the red car.\"}]",
+    "extracted_bbox": [
+      59,
+      473,
+      306,
+      550
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 15,
+    "command_token": "eaacfa91f841992caac7d3fbdbb6bf10",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"my friend is getting off the bus. park here on the right side of the street. \"",
+    "ground_truth_bbox": [
+      0,
+      309,
+      261,
+      702
+    ],
+    "full_output_length": 24328,
+    "clean_output_length": 498,
+    "generated_text": "[{\"bbox_2d\": [0, 309, 261, 702], \"label\": \"my friend is getting off the bus. park here on the right side of the street. \"}]",
+    "extracted_bbox": [
+      0,
+      309,
+      261,
+      702
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 16,
+    "command_token": "58737b6db234d5596592df0f6ebac841",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"park behind the white truck on the right.\"",
+    "ground_truth_bbox": [
+      1053,
+      428,
+      1234,
+      569
+    ],
+    "full_output_length": 24264,
+    "clean_output_length": 431,
+    "generated_text": "[{\"bbox_2d\": [1053, 428, 1234, 569], \"label\": \"park behind the white truck on the right.\"}]",
+    "extracted_bbox": [
+      1053,
+      428,
+      1234,
+      569
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 17,
+    "command_token": "eaf2bc86dc81a48cd405c35f295daf02",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"let me out behind that first car in the sun\"",
+    "ground_truth_bbox": [
+      928,
+      466,
+      1000,
+      518
+    ],
+    "full_output_length": 24263,
+    "clean_output_length": 433,
+    "generated_text": "[{\"bbox_2d\": [928, 466, 1000, 518], \"label\": \"let me out behind that first car in the sun\"}]",
+    "extracted_bbox": [
+      928,
+      466,
+      1000,
+      518
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 18,
+    "command_token": "b0d44f29a76fa36629a6531af0386fd1",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"turn down the street immediately after that truck on the left side of the road. \"",
+    "ground_truth_bbox": [
+      211,
+      463,
+      434,
+      567
+    ],
+    "full_output_length": 24336,
+    "clean_output_length": 506,
+    "generated_text": "[{\"bbox_2d\": [211, 463, 434, 567], \"label\": \"turn down the street immediately after that truck on the left side of the road. \"}]",
+    "extracted_bbox": [
+      211,
+      463,
+      434,
+      567
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  },
+  {
+    "sample_index": 19,
+    "command_token": "8f0bc651fd9459ea802b251ce121edae",
+    "command_text": "Identify the object referenced by this command and provide its bounding box coordinates: \"that is my uncle bob. pull over so i can say hi!\"",
+    "ground_truth_bbox": [
+      1423,
+      428,
+      1525,
+      567
+    ],
+    "full_output_length": 24265,
+    "clean_output_length": 444,
+    "generated_text": "[{\"bbox_2d\": [1423, 428, 1525, 567], \"label\": \"that is my uncle bob. pull over so i can say hi!\"}]",
+    "extracted_bbox": [
+      1423,
+      428,
+      1525,
+      567
+    ],
+    "extraction_success": true,
+    "output_contains_bbox_keyword": true,
+    "output_contains_json_brackets": true,
+    "output_contains_numbers": true,
+    "output_is_empty": false
+  }
+]
