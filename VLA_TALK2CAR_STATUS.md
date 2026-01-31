@@ -29,6 +29,45 @@
 
 ---
 
+## CRITICAL BUGS IDENTIFIED FROM DEMO VIDEO ANALYSIS
+
+After creating a demo video with 20 validation samples, we identified these **critical issues**:
+
+### Bug #1: Predicted Trajectories Don't Start at Same Point as GT
+- Ground truth trajectories all start from ego vehicle position (should be ~[0.1, 0.5] normalized)
+- **Predicted trajectories start at DIFFERENT positions**
+- This suggests the start point prediction or coordinate handling is broken
+
+### Bug #2: Predictions Are Always Curved
+- Regardless of the command (go straight, turn left, turn right, stop)
+- Model outputs a similar **curved trajectory pattern**
+- Suggests the GRU is collapsing to a mean trajectory and ignoring the command
+
+### Bug #3: Direction Confusion
+- Command "pass on the RIGHT" → Model predicts LEFT
+- Command "park on other side" → Model goes straight
+- Model doesn't understand left/right spatial language
+
+### Bug #4: Doesn't Understand Stationary Commands
+- "Wait here", "Stay stopped" → Model predicts forward movement
+- Can't output a stationary/minimal trajectory
+
+### Bug #5: Can't Do Complex Maneuvers
+- "Park in reverse" → Model goes forward
+- Roundabout navigation fails completely
+
+### Demo Video Metrics (20 samples)
+| Metric | Value |
+|--------|-------|
+| Average ADE | 18.63m |
+| Average FDE | 18.91m |
+| Best sample (321) | ADE=5.62m (simple "stop next to car") |
+| Worst sample (139) | ADE=89.74m (direction change required) |
+
+**Root Cause Hypothesis**: The model has learned a "forward curve" prior and doesn't properly ground language into trajectory space.
+
+---
+
 ## Fixes Applied in V3
 
 | Fix | Issue | Status |
