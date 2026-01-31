@@ -56,9 +56,13 @@ def parse_args():
     parser.add_argument("--num_gru_layers", type=int, default=2,
                         help="Number of GRU layers")
     parser.add_argument("--teacher_forcing_ratio", type=float, default=0.5,
-                        help="Teacher forcing ratio for autoregressive head (0.0-1.0)")
+                        help="Initial teacher forcing ratio (will decay with scheduled sampling)")
+    parser.add_argument("--tf_decay", action="store_true",
+                        help="Enable scheduled sampling (decay teacher forcing from 1.0 to 0.1)")
     parser.add_argument("--length_loss_weight", type=float, default=0.5,
                         help="Weight for trajectory length loss")
+    parser.add_argument("--endpoint_weight", type=float, default=1.0,
+                        help="Weight for endpoint/destination loss")
 
     # Training
     parser.add_argument("--epochs", type=int, default=10,
@@ -113,7 +117,7 @@ def log_message(message: str, log_file: str = None):
             f.write(f"{datetime.now().strftime('%Y-%m-%d %H:%M:%S')} - {message}\n")
 
 
-def evaluate(model, dataloader, device, log_file=None, length_loss_weight=0.5):
+def evaluate(model, dataloader, device, log_file=None, length_loss_weight=0.5, endpoint_weight=1.0):
     """Evaluate model on validation set."""
     model.eval()
     total_loss = 0
@@ -144,7 +148,8 @@ def evaluate(model, dataloader, device, log_file=None, length_loss_weight=0.5):
             # Compute metrics
             loss = model.compute_loss(
                 pred_trajectory, trajectories,
-                length_weight=length_loss_weight
+                length_weight=length_loss_weight,
+                endpoint_weight=endpoint_weight,
             )
             ade = compute_ade(pred_trajectory, trajectories)
             fde = compute_fde(pred_trajectory, trajectories)
@@ -274,6 +279,13 @@ def train(args):
         epoch_fde = 0
         num_batches = 0
 
+        # FIX #5: Scheduled sampling - decay teacher forcing over epochs
+        if args.tf_decay:
+            # Decay from 1.0 to 0.1 over training
+            current_tf_ratio = max(0.1, 1.0 - (epoch / args.epochs) * 0.9)
+        else:
+            current_tf_ratio = args.teacher_forcing_ratio
+
         pbar = tqdm(train_loader, desc=f"Epoch {epoch+1}/{args.epochs}")
         for batch_idx, batch in enumerate(pbar):
             # Move to device
@@ -292,15 +304,16 @@ def train(args):
                 pixel_values=pixel_values,
                 image_grid_thw=image_grid_thw,
                 gt_trajectory=trajectories,
-                teacher_forcing_ratio=args.teacher_forcing_ratio,
+                teacher_forcing_ratio=current_tf_ratio,
             )
 
             pred_trajectory = outputs["trajectory"]
 
-            # Compute loss (with length loss)
+            # Compute loss (with length and endpoint loss)
             loss = model.compute_loss(
                 pred_trajectory, trajectories,
-                length_weight=args.length_loss_weight
+                length_weight=args.length_loss_weight,
+                endpoint_weight=args.endpoint_weight,
             )
             loss = loss / args.gradient_accumulation_steps
 
@@ -342,7 +355,7 @@ def train(args):
 
                 # Evaluate
                 if global_step % args.eval_every == 0:
-                    val_loss, val_ade, val_fde = evaluate(model, val_loader, device, log_file, args.length_loss_weight)
+                    val_loss, val_ade, val_fde = evaluate(model, val_loader, device, log_file, args.length_loss_weight, args.endpoint_weight)
                     log_message(
                         f"Step {global_step} - Val Loss: {val_loss:.4f}, Val ADE: {val_ade:.2f}m, Val FDE: {val_fde:.2f}m",
                         log_file
@@ -385,7 +398,7 @@ def train(args):
         )
 
         # Validation at end of epoch
-        val_loss, val_ade, val_fde = evaluate(model, val_loader, device, log_file, args.length_loss_weight)
+        val_loss, val_ade, val_fde = evaluate(model, val_loader, device, log_file, args.length_loss_weight, args.endpoint_weight)
         log_message(
             f"Epoch {epoch+1} - Val Loss: {val_loss:.4f}, Val ADE: {val_ade:.2f}m, Val FDE: {val_fde:.2f}m",
             log_file

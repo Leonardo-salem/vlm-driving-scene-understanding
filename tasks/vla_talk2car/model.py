@@ -115,6 +115,10 @@ class AutoregressiveTrajectoryHead(nn.Module):
             nn.Tanh(),  # Delta in [-1, 1], scaled down
         )
 
+        # FIX #1: Initialize GRU hidden state from context
+        # Instead of zeros, prime the GRU memory with command/scene information
+        self.h_init = nn.Linear(gru_hidden_dim, gru_hidden_dim * num_gru_layers)
+
         # Scale factor for deltas (increased from 0.1 to allow longer trajectories)
         self.delta_scale = 0.3
 
@@ -143,23 +147,26 @@ class AutoregressiveTrajectoryHead(nn.Module):
         # Predict start position
         current_pos = self.start_predictor(hidden_states)  # (batch, 2)
 
-        # Initialize GRU hidden state
-        h = torch.zeros(
-            self.num_gru_layers, batch_size, self.gru_hidden_dim,
-            device=device, dtype=dtype
-        )
+        # FIX #1: Initialize GRU hidden state from context instead of zeros
+        # This primes the GRU memory with command/scene information
+        h_flat = self.h_init(context)  # (batch, gru_hidden_dim * num_layers)
+        h = h_flat.view(batch_size, self.num_gru_layers, self.gru_hidden_dim)
+        h = h.permute(1, 0, 2).contiguous()  # (num_layers, batch, gru_hidden_dim)
 
         # Collect waypoints
         waypoints = [current_pos]
 
         # Autoregressive generation
         for t in range(self.num_waypoints - 1):
-            # Teacher forcing: use GT position with some probability
+            # FIX #4: Per-sample teacher forcing instead of batch-level
+            # This provides more diverse training signal within each batch
             if gt_trajectory is not None and teacher_forcing_ratio > 0 and self.training:
-                use_teacher = torch.rand(1).item() < teacher_forcing_ratio
-                if use_teacher:
-                    # Use GT position from previous timestep
-                    current_pos = gt_trajectory[:, t, :].to(dtype)
+                # Generate per-sample mask
+                use_teacher_mask = torch.rand(batch_size, device=device) < teacher_forcing_ratio
+                use_teacher_mask = use_teacher_mask.unsqueeze(-1)  # (batch, 1)
+                gt_pos = gt_trajectory[:, t, :].to(dtype)
+                # Mix GT and predicted positions per sample
+                current_pos = torch.where(use_teacher_mask, gt_pos, current_pos)
 
             # Input: [context, current_position]
             gru_input = torch.cat([context, current_pos], dim=-1)  # (batch, gru_hidden_dim + 2)
@@ -288,16 +295,23 @@ class Qwen25VL_VLA(nn.Module):
         )
 
         # Get the last hidden state
-        # Use the last token's hidden state as the representation
         last_hidden_state = outputs.hidden_states[-1]  # (batch, seq_len, hidden_dim)
 
-        # Pool: use mean of last few tokens or just the last token
-        # Using mean pooling over all non-padded tokens
+        # CRITICAL FIX: Use last-token pooling instead of mean pooling
+        # Qwen2.5-VL is a causal (decoder-only) model - only the LAST token
+        # has seen the entire input including the full command.
+        # Mean pooling dilutes the command signal with early tokens that
+        # haven't seen the full sequence.
         if attention_mask is not None:
-            mask = attention_mask.unsqueeze(-1).float()
-            pooled = (last_hidden_state * mask).sum(dim=1) / mask.sum(dim=1).clamp(min=1e-9)
+            # Find the index of the last non-padded token for each sample
+            seq_lengths = attention_mask.sum(dim=1) - 1  # (batch,) - index of last real token
+            batch_idx = torch.arange(last_hidden_state.shape[0], device=last_hidden_state.device)
+            pooled = last_hidden_state[batch_idx, seq_lengths.long()]  # (batch, hidden_dim)
         else:
-            pooled = last_hidden_state.mean(dim=1)
+            pooled = last_hidden_state[:, -1, :]  # Just take the last token
+
+        # Cast to float32 for trajectory head (VLM outputs bfloat16)
+        pooled = pooled.float()
 
         # Predict trajectory (with optional teacher forcing for autoregressive head)
         if self.use_autoregressive and gt_trajectory is not None:
@@ -319,6 +333,7 @@ class Qwen25VL_VLA(nn.Module):
         smoothness_weight: float = 0.1,
         velocity_weight: float = 0.1,
         length_weight: float = 0.5,
+        endpoint_weight: float = 1.0,
     ) -> torch.Tensor:
         """
         Compute trajectory prediction loss with smoothness and length regularization.
@@ -328,6 +343,7 @@ class Qwen25VL_VLA(nn.Module):
         2. Smoothness loss - penalizes acceleration (reduces zigzag)
         3. Velocity matching - matches velocity profile to GT
         4. Length loss - penalizes when predicted trajectory is shorter than GT
+        5. Endpoint loss - extra emphasis on final destination (FDE)
 
         Args:
             pred_trajectory: (batch, num_waypoints, 2) predicted
@@ -336,6 +352,7 @@ class Qwen25VL_VLA(nn.Module):
             smoothness_weight: weight for acceleration penalty (default 0.1)
             velocity_weight: weight for velocity matching (default 0.1)
             length_weight: weight for trajectory length loss (default 0.5)
+            endpoint_weight: weight for endpoint/destination loss (default 1.0)
         """
         # ============================================================
         # 1. Main trajectory loss (MSE or Smooth L1)
@@ -383,13 +400,22 @@ class Qwen25VL_VLA(nn.Module):
         length_loss = length_diff.mean()
 
         # ============================================================
-        # 6. Total loss
+        # 6. FIX #3: Endpoint loss - extra emphasis on final destination
+        # ============================================================
+        endpoint_loss = nn.functional.mse_loss(
+            pred_trajectory[:, -1, :],
+            gt_trajectory[:, -1, :]
+        )
+
+        # ============================================================
+        # 7. Total loss
         # ============================================================
         total_loss = (
             main_loss +
             smoothness_weight * smoothness_loss +
             velocity_weight * velocity_loss +
-            length_weight * length_loss
+            length_weight * length_loss +
+            endpoint_weight * endpoint_loss
         )
 
         return total_loss
@@ -409,6 +435,7 @@ class Qwen25VL_VLA(nn.Module):
         smoothness_weight = kwargs.get("smoothness_weight", 0.1)
         velocity_weight = kwargs.get("velocity_weight", 0.1)
         length_weight = kwargs.get("length_weight", 0.5)
+        endpoint_weight = kwargs.get("endpoint_weight", 1.0)
 
         # Main loss
         if loss_type == "mse":
@@ -433,12 +460,19 @@ class Qwen25VL_VLA(nn.Module):
         length_diff = nn.functional.relu(gt_total_length - pred_total_length)
         length_loss = length_diff.mean()
 
+        # Endpoint loss
+        endpoint_loss = nn.functional.mse_loss(
+            pred_trajectory[:, -1, :],
+            gt_trajectory[:, -1, :]
+        )
+
         # Total
         total_loss = (
             main_loss +
             smoothness_weight * smoothness_loss +
             velocity_weight * velocity_loss +
-            length_weight * length_loss
+            length_weight * length_loss +
+            endpoint_weight * endpoint_loss
         )
 
         return {
@@ -447,6 +481,7 @@ class Qwen25VL_VLA(nn.Module):
             "smoothness_loss": smoothness_loss,
             "velocity_loss": velocity_loss,
             "length_loss": length_loss,
+            "endpoint_loss": endpoint_loss,
             "pred_length": pred_total_length.mean(),
             "gt_length": gt_total_length.mean(),
         }
