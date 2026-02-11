@@ -1,0 +1,6 @@
+### Inference: Model: qwen3-4b | Task: multitask (Unified multi-task (grounding + VQA + trajectory)) | Method: qlora ###
+
+model_name_or_path: Qwen/Qwen3-VL-4B-Instruct
+adapter_name_or_path: results/checkpoints/qwen3-4b_multitask_qlora
+template: qwen3_vl
+finetuning_type: lora

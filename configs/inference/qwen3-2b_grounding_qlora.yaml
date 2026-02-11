@@ -1,0 +1,6 @@
+### Inference: Model: qwen3-2b | Task: grounding (Visual grounding (referring object detection)) | Method: qlora ###
+
+model_name_or_path: Qwen/Qwen3-VL-2B-Instruct
+adapter_name_or_path: results/checkpoints/qwen3-2b_grounding_qlora
+template: qwen3_vl
+finetuning_type: lora

@@ -1,42 +1,44 @@
 # Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
 *.pyc
-.Python
-env/
-venv/
+*.pyo
+*.egg-info/
+.eggs/
 
-# Models and data
-*.pth
-*.safetensors
-*.bin
-outputs/models/*
-!outputs/models/.gitkeep
+# Data (134GB - too large for git)
+data/raw/
+data/processed/
 
-# Large files
-*.mp4
-*.avi
+# Results - exclude everything by default
+results/checkpoints/
+results/predictions/
+results/logs/
+results/metrics/
+results/figures/
+results/metadata/
+
+# Then selectively include best checkpoints (via git add -f)
+# These are tracked with Git LFS
+
+# OS
+.DS_Store
+Thumbs.db
 
 # IDE
 .vscode/
 .idea/
-
-# OS
-.DS_Store
 *.swp
 *.swo
 
 # Logs
 *.log
-wandb/
+nohup.out
 
-# Predictions
-outputs/predictions/*.json
-talk2car_test_predictions*.json
-failed_samples*.json
+# Jupyter
+.ipynb_checkpoints/
 
-# Additional ignores
-*.sh
-Miniconda*
+# Presentation (binary, regenerated from create_presentation.py)
+*.pptx
+
+# HuggingFace cache
+.cache/

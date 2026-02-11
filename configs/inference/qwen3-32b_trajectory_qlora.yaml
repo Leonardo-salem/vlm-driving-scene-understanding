@@ -1,0 +1,6 @@
+### Inference: Model: qwen3-32b | Task: trajectory (Scene reasoning + trajectory prediction) | Method: qlora ###
+
+model_name_or_path: Qwen/Qwen3-VL-32B-Instruct
+adapter_name_or_path: results/checkpoints/qwen3-32b_trajectory_qlora
+template: qwen3_vl
+finetuning_type: lora
