@@ -65,8 +65,6 @@ BASELINES = {
     "vqa": {"lingo_judge_accuracy": 0.544},
     "trajectory": {"ADE_3s": 0.58, "FDE_3s": 1.27},
 }
-
-
 # ─── Model Loading ──────────────────────────────────────────────────────
 
 def load_model(model_family, model_name, checkpoint_path):
@@ -96,8 +94,6 @@ def load_model(model_family, model_name, checkpoint_path):
     model = PeftModel.from_pretrained(model, checkpoint_path)
     model.eval()
     return model
-
-
 # ─── Grounding Evaluation ───────────────────────────────────────────────
 
 def eval_grounding(model, processor, data_path, images_base, min_pixels,
@@ -157,8 +153,6 @@ def eval_grounding(model, processor, data_path, images_base, min_pixels,
 
     metrics = evaluate_grounding(predictions)
     return predictions, metrics
-
-
 # ─── VQA Evaluation ─────────────────────────────────────────────────────
 
 def eval_vqa_lingojudge(model, processor, data_path, images_base, min_pixels,
@@ -176,12 +170,34 @@ def eval_vqa_lingojudge(model, processor, data_path, images_base, min_pixels,
         samples = samples[:max_samples]
     logger.info(f"Evaluating {len(samples)} VQA samples...")
 
+    # Load refs file if available (for test set where gpt field is empty)
+    refs_path = data_path.replace(".json", "_refs.json")
+    refs_by_qid = {}
+    if os.path.exists(refs_path):
+        with open(refs_path) as f:
+            refs_data = json.load(f)
+        for r in refs_data:
+            refs_by_qid[r["question_id"]] = r["references"]
+        logger.info(f"Loaded {len(refs_by_qid)} reference entries from {refs_path}")
+
     predictions = []
     for sample in tqdm(samples, desc="VQA"):
         convs = sample["conversations"]
-        human_text = convs[0]["value"].replace("<image>", "").strip()
-        gt_text = convs[1]["value"]
-        video_paths = [os.path.join(images_base, p) for p in sample["images"]]
+        # Find human and gpt messages by role (handles optional system message)
+        human_text, gt_text = "", ""
+        for c in convs:
+            if c["from"] == "human":
+                human_text = c["value"].replace("<image>", "").replace("<video>", "").strip()
+            elif c["from"] == "gpt":
+                gt_text = c["value"]
+        # Use refs file if available, otherwise fall back to gpt field
+        qid = sample.get("question_id", sample.get("id", ""))
+        references = refs_by_qid.get(qid, [gt_text] if gt_text else [""])
+        # Handle both formats: videos=[[p1,p2,...]] (v2) vs images=[p1,p2,...] (v1)
+        raw_paths = sample.get("videos", sample.get("images", []))
+        if raw_paths and isinstance(raw_paths[0], list):
+            raw_paths = raw_paths[0]  # unwrap nested list
+        video_paths = [os.path.join(images_base, p) for p in raw_paths]
 
         messages = [
             {"role": "system", "content": [{"type": "text", "text": VQA_SYSTEM_PROMPT}]},
@@ -222,13 +238,14 @@ def eval_vqa_lingojudge(model, processor, data_path, images_base, min_pixels,
             "question": human_text,
             "prediction": pred_text,
             "ground_truth": gt_text,
+            "references": references,
         })
 
     # Run Lingo-Judge
     logger.info("Running Lingo-Judge...")
     judge = LingoJudge(device="cuda:0")
     questions = [p["question"] for p in predictions]
-    references_list = [[p["ground_truth"]] for p in predictions]
+    references_list = [p["references"] for p in predictions]
     pred_texts = [p["prediction"] for p in predictions]
     lj_results = judge.evaluate(questions, references_list, pred_texts)
 
@@ -239,8 +256,6 @@ def eval_vqa_lingojudge(model, processor, data_path, images_base, min_pixels,
         "total_samples": len(predictions),
     }
     return predictions, metrics
-
-
 # ─── Trajectory Evaluation ──────────────────────────────────────────────
 
 def eval_trajectory(model, processor, data_path, images_base, min_pixels,
@@ -300,8 +315,6 @@ def eval_trajectory(model, processor, data_path, images_base, min_pixels,
 
     metrics = evaluate_trajectory(predictions)
     return predictions, metrics
-
-
 # ─── Summary ─────────────────────────────────────────────────────────────
 
 def print_summary(all_metrics, checkpoint_path, model_name):
@@ -346,8 +359,6 @@ def print_summary(all_metrics, checkpoint_path, model_name):
         print(f"  Parse rate:        {m.get('parse_success_rate', 0):.1%}")
 
     print("=" * 60)
-
-
 # ─── Main ────────────────────────────────────────────────────────────────
 
 def parse_args():
@@ -368,18 +379,18 @@ def parse_args():
     p.add_argument("--grounding_data",
                     default="data/processed/grounding_test.json")
     p.add_argument("--vqa_data",
-                    default="data/processed/vqa_val.json")
+                    default="data/processed/vqa_test.json")
     p.add_argument("--trajectory_data",
                     default="data/processed/trajectory_val.json")
     p.add_argument("--images_base", default="data/",
                     help="Base directory for image paths")
     p.add_argument("--max_samples", type=int, default=0,
                     help="Max samples per task (0 = all)")
+    p.add_argument("--trajectory_max_samples", type=int, default=500,
+                    help="Max samples for trajectory eval (0 = all)")
     p.add_argument("--min_pixels", type=int, default=200704)
     p.add_argument("--max_pixels", type=int, default=401408)
     return p.parse_args()
-
-
 def main():
     args = parse_args()
     max_samples = args.max_samples if args.max_samples > 0 else None
@@ -420,9 +431,10 @@ def main():
         logger.info(f"VQA Lingo-Judge: {metrics.get('lingo_judge_accuracy', 0):.4f}")
 
     if "trajectory" in args.tasks:
+        traj_max = args.trajectory_max_samples if args.trajectory_max_samples > 0 else None
         preds, metrics = eval_trajectory(
             model, processor, args.trajectory_data, args.images_base,
-            args.min_pixels, args.max_pixels, max_samples,
+            args.min_pixels, args.max_pixels, traj_max,
         )
         all_metrics["trajectory"] = metrics
         pred_path = os.path.join(args.output_dir, f"{checkpoint_name}_trajectory_preds.json")
@@ -438,7 +450,5 @@ def main():
 
     # Print summary
     print_summary(all_metrics, args.checkpoint, args.model_name)
-
-
 if __name__ == "__main__":
     main()
