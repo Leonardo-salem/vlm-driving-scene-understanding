@@ -196,9 +196,15 @@ value could not be reproduced at any precision. The validation log
 (`results/checkpoints/qwen3-2b_grounding_qlora/task_metrics_log.json`) shows
 `checkpoint-800` was the best 2B checkpoint at 0.7653 validation AP50, with
 later checkpoints scoring lower, so no other 2B checkpoint reaches 79.1% either.
-The correct test values are **73.52% (4-bit)** and **77.28% (bf16)**. The
-reported 79.1% appears to be the 79.12% multi-task grounding figure from
-Table 5.5 transcribed into the wrong row.
+The values reproducible today are **73.52% (4-bit)** and **77.28% (bf16)**.
+
+An earlier project README recorded this same checkpoint at **78.95%** test AP50
+with 76.53% validation AP50, which rounds to the 79.1% in the thesis. No metrics
+file for that evaluation survives, so its inference settings are unknown. Three
+figures therefore exist for the same weights on the same test split: 73.52%
+(4-bit, stored), 77.28% (bf16, re-run) and 78.95% (recorded, not reproducible).
+The spread is most plausibly explained by inference configuration rather than by
+a different checkpoint.
 
 Two consequences follow. At 77.28% the 2B model sits just below the VORAV
 leaderboard entry (77.7%) rather than above it, and the claim that Qwen3-VL-2B
@@ -253,11 +259,17 @@ python scripts/eval_trajectory.py \
 | Qwen2.5-VL-3B | `checkpoint-1900` | 0.6121 | 1.3466 | 0.612 / 1.347 | reproduced |
 | Qwen3-VL-4B | `checkpoint-1200` | 3.8327 (4-bit) | 6.7884 | 0.510 / 1.142 | **see note** |
 
-**Note.** The stored 4-bit evaluation of the Qwen3-VL-4B trajectory checkpoint
-reports ADE@3s = 3.83 m with a standard deviation of 36.2, which indicates a
-small number of extreme outliers rather than a genuine result. The reported
-0.510 m was produced by a later evaluation whose metrics file is not in this
-repository. Re-evaluate in bf16 to recover it.
+**Note.** The reported 0.510 m / 1.142 m for Qwen3-VL-4B came from a
+**50-sample** evaluation, not the 500-sample protocol used for the other two
+models. An earlier project README states this explicitly: "50-sample eval only;
+500-sample eval pending." Table 5.4 therefore compares a 50-sample result
+against two 500-sample results.
+
+The stored 500-sample 4-bit evaluation of the same checkpoint reports
+ADE@3s = 3.83 m with a standard deviation of 36.2, which indicates a small
+number of extreme outliers rather than a genuine result. A 500-sample bf16
+re-evaluation is the correct comparison; run the command above with
+`--max_samples 500`.
 
 ### 4.4 Unified multi-task model (Table 5.5)
 
