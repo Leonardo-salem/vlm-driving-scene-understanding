@@ -1,7 +1,12 @@
 """Run inference on grounding test set and compute AP50."""
 import argparse, subprocess, sys, os, json, yaml, shutil
 
-PROJECT = '.'
+# Repository root. Defaults to the parent of scripts/, so the script works
+# from any checkout; override with AD_VLM_PROJECT if running elsewhere.
+PROJECT = os.environ.get(
+    'AD_VLM_PROJECT',
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+)
 
 MODEL_REGISTRY = {
     'qwen2.5-3b': {
@@ -29,13 +34,19 @@ def main():
                         help='Checkpoint step number (e.g. 1200)')
     parser.add_argument('--batch-size', type=int, default=4,
                         help='Batch size for inference (default: 4)')
+    parser.add_argument('--precision', choices=['4bit', 'bf16'], default='4bit',
+                        help='Weight precision used at inference. 4bit loads the '
+                             'base model with bitsandbytes NF4 (matches training); '
+                             'bf16 loads full bf16 weights and scores several '
+                             'points higher (default: 4bit)')
     args = parser.parse_args()
 
     model_info = MODEL_REGISTRY[args.model]
+    suffix = '' if args.precision == '4bit' else f'_{args.precision}'
     checkpoint_path = f'results/checkpoints/{model_info["checkpoint_dir"]}/checkpoint-{args.checkpoint}'
-    pred_output = f'results/predictions/{model_info["checkpoint_dir"]}_test_step{args.checkpoint}.json'
-    metrics_output = f'results/metrics/{model_info["checkpoint_dir"]}_test_step{args.checkpoint}_metrics.json'
-    pred_tmp_dir = f'results/predictions/grounding_test_tmp_{args.model}'
+    pred_output = f'results/predictions/{model_info["checkpoint_dir"]}_test_step{args.checkpoint}{suffix}.json'
+    metrics_output = f'results/metrics/{model_info["checkpoint_dir"]}_test_step{args.checkpoint}{suffix}_metrics.json'
+    pred_tmp_dir = f'results/predictions/grounding_test_tmp_{args.model}{suffix}'
 
     # Verify checkpoint exists
     full_ckpt = os.path.join(PROJECT, checkpoint_path)
@@ -49,8 +60,6 @@ def main():
         'adapter_name_or_path': checkpoint_path,
         'template': model_info['template'],
         'finetuning_type': 'lora',
-        'quantization_bit': 4,
-        'quantization_method': 'bitsandbytes',
         'dataset_dir': 'data',
         'eval_dataset': 'grounding_test',
         'cutoff_len': 2048,
@@ -64,9 +73,13 @@ def main():
         'do_predict': True,
     }
 
+    if args.precision == '4bit':
+        infer_config['quantization_bit'] = 4
+        infer_config['quantization_method'] = 'bitsandbytes'
+
     os.makedirs(f'{PROJECT}/results/predictions', exist_ok=True)
     os.makedirs(f'{PROJECT}/results/metrics', exist_ok=True)
-    config_path = f'{PROJECT}/results/predictions/grounding_test_infer_{args.model}.yaml'
+    config_path = f'{PROJECT}/results/predictions/grounding_test_infer_{args.model}{suffix}.yaml'
     with open(config_path, 'w') as f:
         yaml.dump(infer_config, f, default_flow_style=False)
 
@@ -100,23 +113,27 @@ def main():
 
     # Run evaluation
     print('\nComputing AP50 on test set...')
-    subprocess.run(
-        ['python', 'evaluation/eval_grounding.py',
+    eval_result = subprocess.run(
+        [sys.executable, 'evaluation/eval_grounding.py',
          '--predictions', pred_output,
          '--output', metrics_output],
         cwd=PROJECT
     )
+    if eval_result.returncode != 0:
+        print(f'ERROR: AP50 computation failed with code {eval_result.returncode}')
+        sys.exit(1)
 
     # Print results
     full_metrics = os.path.join(PROJECT, metrics_output)
     if os.path.exists(full_metrics):
         metrics = json.load(open(full_metrics))
-        print(f'\n=== TEST SET RESULTS: {args.model} checkpoint-{args.checkpoint} ===')
-        print(f'AP50:           {metrics[AP50]*100:.2f}%')
-        print(f'mAP (AP50..95): {metrics[AP50_95]*100:.2f}%')
-        print(f'Mean IoU:       {metrics[mean_iou]:.4f}')
-        print(f'Parse rate:     {metrics[parse_success_rate]*100:.1f}%')
-        print(f'Total samples:  {metrics[total_samples]}')
+        print(f'\n=== TEST SET RESULTS: {args.model} checkpoint-{args.checkpoint} '
+              f'({args.precision}) ===')
+        print(f'AP50:           {metrics["AP50"] * 100:.2f}%')
+        print(f'mAP (AP50..95): {metrics["AP50_95"] * 100:.2f}%')
+        print(f'Mean IoU:       {metrics["mean_iou"]:.4f}')
+        print(f'Parse rate:     {metrics["parse_success_rate"] * 100:.1f}%')
+        print(f'Total samples:  {metrics["total_samples"]}')
     else:
         print(f'WARNING: Metrics file not found at {full_metrics}')
 

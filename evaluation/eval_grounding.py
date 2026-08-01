@@ -88,8 +88,10 @@ def evaluate_grounding(predictions):
     parse_failures = 0
 
     for pred in predictions:
-        pred_text = pred.get("prediction", "")
-        gt_text = pred.get("ground_truth", "")
+        # Accept both field namings: our own eval scripts emit
+        # prediction/ground_truth, LLaMA-Factory emits predict/label.
+        pred_text = pred.get("prediction") or pred.get("predict") or ""
+        gt_text = pred.get("ground_truth") or pred.get("label") or ""
 
         pred_bbox = parse_bbox_from_text(pred_text)
         gt_bbox = parse_bbox_from_text(gt_text)
@@ -135,6 +137,38 @@ def evaluate_grounding(predictions):
     return metrics
 
 
+def load_predictions(path):
+    """Load predictions from either a JSON array or a JSONL file.
+
+    LLaMA-Factory writes generated_predictions.jsonl (one object per line),
+    while our own eval scripts write a JSON array. Accept both.
+    """
+    with open(path, "r") as f:
+        text = f.read().strip()
+
+    if not text:
+        return []
+
+    try:
+        data = json.loads(text)
+        return data if isinstance(data, list) else [data]
+    except json.JSONDecodeError:
+        pass
+
+    records = []
+    for line_no, line in enumerate(text.splitlines(), start=1):
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            records.append(json.loads(line))
+        except json.JSONDecodeError as exc:
+            raise ValueError(
+                f"{path}: line {line_no} is neither valid JSON nor JSONL"
+            ) from exc
+    return records
+
+
 def main():
     parser = argparse.ArgumentParser(description="Evaluate visual grounding")
     parser.add_argument("--predictions", type=str, required=True,
@@ -143,8 +177,7 @@ def main():
                         help="Output path for metrics JSON")
     args = parser.parse_args()
 
-    with open(args.predictions, "r") as f:
-        predictions = json.load(f)
+    predictions = load_predictions(args.predictions)
 
     metrics = evaluate_grounding(predictions)
 
