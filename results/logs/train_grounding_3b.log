@@ -1,0 +1,1389 @@
+/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[WARNING|2026-02-06 14:43:50] llamafactory.hparams.parser:148 >> We recommend enable `upcast_layernorm` in quantized training.
+[INFO|2026-02-06 14:43:50] llamafactory.hparams.parser:465 >> Process rank: 0, world size: 1, device: cuda:0, distributed training: False, compute dtype: torch.bfloat16
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,024 >> loading file vocab.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/vocab.json
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,024 >> loading file merges.txt from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/merges.txt
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,024 >> loading file tokenizer.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/tokenizer.json
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,024 >> loading file added_tokens.json from cache at None
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,024 >> loading file special_tokens_map.json from cache at None
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,024 >> loading file tokenizer_config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,024 >> loading file chat_template.jinja from cache at None
+[INFO|tokenization_utils_base.py:2364] 2026-02-06 14:43:51,268 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|image_processing_base.py:383] 2026-02-06 14:43:51,405 >> loading configuration file preprocessor_config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/preprocessor_config.json
+[INFO|image_processing_base.py:383] 2026-02-06 14:43:51,466 >> loading configuration file preprocessor_config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/preprocessor_config.json
+[INFO|image_processing_base.py:428] 2026-02-06 14:43:51,470 >> Image processor Qwen2VLImageProcessorFast {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "disable_grouping": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_pad": null,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "pad_size": null,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_tensors": null,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,535 >> loading file vocab.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/vocab.json
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,535 >> loading file merges.txt from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/merges.txt
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,535 >> loading file tokenizer.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/tokenizer.json
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,535 >> loading file added_tokens.json from cache at None
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,535 >> loading file special_tokens_map.json from cache at None
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,535 >> loading file tokenizer_config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2095] 2026-02-06 14:43:51,536 >> loading file chat_template.jinja from cache at None
+[INFO|tokenization_utils_base.py:2364] 2026-02-06 14:43:51,747 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|video_processing_utils.py:726] 2026-02-06 14:43:51,834 >> loading configuration file video_preprocessor_config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/preprocessor_config.json
+[INFO|video_processing_utils.py:770] 2026-02-06 14:43:51,836 >> Video processor Qwen2VLVideoProcessor {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": false,
+  "fps": null,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_frames": 768,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_frames": 4,
+  "min_pixels": 3136,
+  "num_frames": null,
+  "pad_size": null,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_metadata": false,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2,
+  "video_metadata": null,
+  "video_processor_type": "Qwen2VLVideoProcessor"
+}
+
+[INFO|processing_utils.py:1116] 2026-02-06 14:43:51,986 >> loading configuration file processor_config.json from cache at None
+[INFO|processing_utils.py:1199] 2026-02-06 14:43:52,365 >> Processor Qwen2_5_VLProcessor:
+- image_processor: Qwen2VLImageProcessorFast {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "disable_grouping": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_pad": null,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "pad_size": null,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_tensors": null,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+- tokenizer: Qwen2TokenizerFast(name_or_path='Qwen/Qwen2.5-VL-3B-Instruct', vocab_size=151643, model_max_length=131072, is_fast=True, padding_side='right', truncation_side='right', special_tokens={'eos_token': '<|im_end|>', 'pad_token': '<|endoftext|>', 'additional_special_tokens': ['<|im_start|>', '<|im_end|>', '<|object_ref_start|>', '<|object_ref_end|>', '<|box_start|>', '<|box_end|>', '<|quad_start|>', '<|quad_end|>', '<|vision_start|>', '<|vision_end|>', '<|vision_pad|>', '<|image_pad|>', '<|video_pad|>']}, clean_up_tokenization_spaces=False, added_tokens_decoder={
+	151643: AddedToken("<|endoftext|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151644: AddedToken("<|im_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151645: AddedToken("<|im_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151646: AddedToken("<|object_ref_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151647: AddedToken("<|object_ref_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151648: AddedToken("<|box_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151649: AddedToken("<|box_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151650: AddedToken("<|quad_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151651: AddedToken("<|quad_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151652: AddedToken("<|vision_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151653: AddedToken("<|vision_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151654: AddedToken("<|vision_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151655: AddedToken("<|image_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151656: AddedToken("<|video_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151657: AddedToken("<tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151658: AddedToken("</tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151659: AddedToken("<|fim_prefix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151660: AddedToken("<|fim_middle|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151661: AddedToken("<|fim_suffix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151662: AddedToken("<|fim_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151663: AddedToken("<|repo_name|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151664: AddedToken("<|file_sep|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+}
+)
+- video_processor: Qwen2VLVideoProcessor {
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": false,
+  "fps": null,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_frames": 768,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_frames": 4,
+  "min_pixels": 3136,
+  "num_frames": null,
+  "pad_size": null,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5_VLProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_metadata": false,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2,
+  "video_metadata": null,
+  "video_processor_type": "Qwen2VLVideoProcessor"
+}
+
+
+{
+  "processor_class": "Qwen2_5_VLProcessor"
+}
+
+[INFO|2026-02-06 14:43:52] llamafactory.data.loader:143 >> Loading dataset processed/grounding_train.json...
+[INFO|2026-02-06 14:43:52] llamafactory.data.loader:143 >> Loading dataset processed/grounding_val.json...
+training example:
+input_ids:
+[151644, 8948, 198, 2610, 525, 264, 10950, 17847, 13, 151645, 198, 151644, 872, 198, 151652, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151653, 198, 58, 31687, 1718, 60, 95210, 279, 2701, 1633, 304, 279, 9842, 6109, 25, 2484, 2115, 311, 3735, 705, 279, 46754, 518, 279, 9131, 151645, 198, 151644, 77091, 198, 785, 13862, 1633, 374, 7407, 518, 29749, 25, 320, 18, 18, 15, 11, 220, 20, 15, 23, 701, 320, 18, 19, 21, 11, 220, 20, 20, 21, 8, 151645, 198]
+inputs:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+<|vision_start|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|vision_end|>
+[GROUNDING] Locate the following object in the driving scene: turn left to pick up the pedestrian at the corner<|im_end|>
+<|im_start|>assistant
+The referred object is located at bbox: (330, 508), (346, 556)<|im_end|>
+
+label_ids:
+[-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 785, 13862, 1633, 374, 7407, 518, 29749, 25, 320, 18, 18, 15, 11, 220, 20, 15, 23, 701, 320, 18, 19, 21, 11, 220, 20, 20, 21, 8, 151645, 198]
+labels:
+The referred object is located at bbox: (330, 508), (346, 556)<|im_end|>
+
+eval example:
+input_ids:
+[151644, 8948, 198, 2610, 525, 264, 10950, 17847, 13, 151645, 198, 151644, 872, 198, 151652, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151655, 151653, 198, 58, 31687, 1718, 60, 95210, 279, 2701, 1633, 304, 279, 9842, 6109, 25, 3055, 279, 3100, 10577, 6176, 11, 2484, 2115, 4815, 279, 14961, 1803, 151645, 198, 151644, 77091, 198, 785, 13862, 1633, 374, 7407, 518, 29749, 25, 320, 16, 21, 17, 11, 220, 20, 18, 17, 701, 320, 17, 23, 17, 11, 220, 21, 17, 18, 8, 151645, 198]
+inputs:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+<|vision_start|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|vision_end|>
+[GROUNDING] Locate the following object in the driving scene: once the light turns green, turn left behind the silver car<|im_end|>
+<|im_start|>assistant
+The referred object is located at bbox: (162, 532), (282, 623)<|im_end|>
+[INFO|configuration_utils.py:765] 2026-02-06 14:43:52,811 >> loading configuration file config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/config.json
+[INFO|configuration_utils.py:839] 2026-02-06 14:43:52,814 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "_name_or_path": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "dtype": "bfloat16",
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "layer_types": [
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": null,
+    "tie_word_embeddings": true,
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "transformers_version": "4.57.1",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+
+label_ids:
+[-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 785, 13862, 1633, 374, 7407, 518, 29749, 25, 320, 16, 21, 17, 11, 220, 20, 18, 17, 701, 320, 17, 23, 17, 11, 220, 21, 17, 18, 8, 151645, 198]
+labels:
+The referred object is located at bbox: (162, 532), (282, 623)<|im_end|>
+
+[INFO|2026-02-06 14:43:52] llamafactory.model.model_utils.kv_cache:143 >> KV cache is disabled during training.
+[WARNING|logging.py:328] 2026-02-06 14:43:52,877 >> `torch_dtype` is deprecated! Use `dtype` instead!
+[INFO|modeling_utils.py:1172] 2026-02-06 14:43:52,877 >> loading weights file model.safetensors from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/model.safetensors.index.json
+[INFO|modeling_utils.py:1243] 2026-02-06 14:43:52,878 >> Will use dtype=torch.bfloat16 as defined in model's config object
+[INFO|modeling_utils.py:2341] 2026-02-06 14:43:52,878 >> Instantiating Qwen2_5_VLForConditionalGeneration model under default dtype torch.bfloat16.
+[INFO|configuration_utils.py:986] 2026-02-06 14:43:52,880 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "eos_token_id": 151645
+}
+
+[INFO|modeling_utils.py:2341] 2026-02-06 14:43:52,896 >> Instantiating Qwen2_5_VLTextModel model under default dtype torch.bfloat16.
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.43it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.40it/s]
+[INFO|configuration_utils.py:941] 2026-02-06 14:43:54,565 >> loading configuration file generation_config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/generation_config.json
+[INFO|configuration_utils.py:986] 2026-02-06 14:43:54,565 >> Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.05,
+  "temperature": 1e-06
+}
+
+[INFO|dynamic_module_utils.py:423] 2026-02-06 14:43:54,593 >> Could not locate the custom_generate/generate.py inside Qwen/Qwen2.5-VL-3B-Instruct.
+/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/model/model_utils/checkpointing.py:48: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_fwd
+/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/model/model_utils/checkpointing.py:65: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  @torch.cuda.amp.custom_bwd
+[INFO|2026-02-06 14:43:54] llamafactory.model.model_utils.checkpointing:143 >> Gradient checkpointing enabled.
+[INFO|2026-02-06 14:43:54] llamafactory.model.model_utils.attention:143 >> Using torch SDPA for faster training and inference.
+[INFO|2026-02-06 14:43:54] llamafactory.model.adapter:143 >> Upcasting trainable params to float32.
+[INFO|2026-02-06 14:43:54] llamafactory.model.adapter:143 >> Fine-tuning method: LoRA
+[INFO|2026-02-06 14:43:54] llamafactory.model.model_utils.misc:143 >> Found linear modules: q_proj,v_proj,up_proj,k_proj,o_proj,gate_proj,down_proj
+[INFO|2026-02-06 14:43:54] llamafactory.model.model_utils.visual:143 >> Set vision model not trainable: ['visual.patch_embed', 'visual.blocks'].
+[INFO|2026-02-06 14:43:54] llamafactory.model.model_utils.visual:143 >> Set multi model projector not trainable: visual.merger.
+[INFO|2026-02-06 14:43:57] llamafactory.model.loader:143 >> trainable params: 29,933,568 || all params: 3,784,556,544 || trainable%: 0.7909
+[WARNING|trainer.py:906] 2026-02-06 14:43:57,649 >> The model is already on multiple devices. Skipping the move to device specified in `args`.
+[INFO|trainer.py:749] 2026-02-06 14:43:57,698 >> Using auto half precision backend
+[WARNING|trainer.py:982] 2026-02-06 14:43:57,699 >> The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None, 'pad_token_id': 151643}.
+[INFO|trainer.py:1335] 2026-02-06 14:43:57,958 >> skipped Embedding(151936, 2048): 296.75M params
+[INFO|trainer.py:1338] 2026-02-06 14:43:57,961 >> skipped: 296.75M params
+[INFO|trainer.py:2519] 2026-02-06 14:43:58,008 >> ***** Running training *****
+[INFO|trainer.py:2520] 2026-02-06 14:43:58,008 >>   Num examples = 8,349
+[INFO|trainer.py:2521] 2026-02-06 14:43:58,008 >>   Num Epochs = 3
+[INFO|trainer.py:2522] 2026-02-06 14:43:58,008 >>   Instantaneous batch size per device = 4
+[INFO|trainer.py:2525] 2026-02-06 14:43:58,008 >>   Total train batch size (w. parallel, distributed & accumulation) = 16
+[INFO|trainer.py:2526] 2026-02-06 14:43:58,008 >>   Gradient Accumulation steps = 4
+[INFO|trainer.py:2527] 2026-02-06 14:43:58,008 >>   Total optimization steps = 1,566
+[INFO|trainer.py:2528] 2026-02-06 14:43:58,012 >>   Number of trainable parameters = 29,933,568
+  0%|          | 0/1566 [00:00<?, ?it/s]  0%|          | 1/1566 [00:07<3:24:41,  7.85s/it]  0%|          | 2/1566 [00:14<3:05:01,  7.10s/it]  0%|          | 3/1566 [00:20<2:58:29,  6.85s/it]  0%|          | 4/1566 [00:27<2:55:32,  6.74s/it]  0%|          | 5/1566 [00:34<2:54:10,  6.69s/it]  0%|          | 6/1566 [00:40<2:53:00,  6.65s/it]  0%|          | 7/1566 [00:47<2:52:19,  6.63s/it]  1%|          | 8/1566 [00:53<2:51:50,  6.62s/it]  1%|          | 9/1566 [01:00<2:51:07,  6.59s/it]  1%|          | 10/1566 [01:07<2:50:50,  6.59s/it]                                                     1%|          | 10/1566 [01:07<2:50:50,  6.59s/it]  1%|          | 11/1566 [01:13<2:50:56,  6.60s/it]  1%|          | 12/1566 [01:20<2:50:41,  6.59s/it]  1%|          | 13/1566 [01:26<2:50:16,  6.58s/it]  1%|          | 14/1566 [01:33<2:50:00,  6.57s/it]  1%|          | 15/1566 [01:39<2:49:51,  6.57s/it]  1%|          | 16/1566 [01:46<2:49:54,  6.58s/it]  1%|          | 17/1566 [01:53<2:49:54,  6.58s/it]  1%|          | 18/1566 [01:59<2:49:40,  6.58s/it]  1%|          | 19/1566 [02:06<2:49:34,  6.58s/it]  1%|▏         | 20/1566 [02:12<2:49:11,  6.57s/it]                                                     1%|▏         | 20/1566 [02:12<2:49:11,  6.57s/it]  1%|▏         | 21/1566 [02:19<2:48:52,  6.56s/it]  1%|▏         | 22/1566 [02:26<2:50:48,  6.64s/it]  1%|▏         | 23/1566 [02:32<2:50:17,  6.62s/it]  2%|▏         | 24/1566 [02:39<2:49:45,  6.61s/it]  2%|▏         | 25/1566 [02:45<2:49:11,  6.59s/it]  2%|▏         | 26/1566 [02:52<2:48:51,  6.58s/it]  2%|▏         | 27/1566 [02:58<2:48:30,  6.57s/it]  2%|▏         | 28/1566 [03:05<2:48:50,  6.59s/it]  2%|▏         | 29/1566 [03:12<2:49:03,  6.60s/it]  2%|▏         | 30/1566 [03:18<2:48:51,  6.60s/it]                                                     2%|▏         | 30/1566 [03:18<2:48:51,  6.60s/it]  2%|▏         | 31/1566 [03:25<2:48:24,  6.58s/it]  2%|▏         | 32/1566 [03:31<2:48:09,  6.58s/it]  2%|▏         | 33/1566 [03:38<2:48:07,  6.58s/it]  2%|▏         | 34/1566 [03:45<2:48:14,  6.59s/it]  2%|▏         | 35/1566 [03:51<2:47:58,  6.58s/it]  2%|▏         | 36/1566 [03:58<2:48:48,  6.62s/it]  2%|▏         | 37/1566 [04:04<2:48:33,  6.61s/it]  2%|▏         | 38/1566 [04:11<2:48:08,  6.60s/it]  2%|▏         | 39/1566 [04:18<2:47:55,  6.60s/it]  3%|▎         | 40/1566 [04:24<2:47:32,  6.59s/it]                                                     3%|▎         | 40/1566 [04:24<2:47:32,  6.59s/it]  3%|▎         | 41/1566 [04:31<2:47:38,  6.60s/it]  3%|▎         | 42/1566 [04:37<2:47:45,  6.60s/it]  3%|▎         | 43/1566 [04:44<2:47:23,  6.59s/it]  3%|▎         | 44/1566 [04:51<2:47:28,  6.60s/it]  3%|▎         | 45/1566 [04:57<2:49:14,  6.68s/it]  3%|▎         | 46/1566 [05:04<2:48:40,  6.66s/it]  3%|▎         | 47/1566 [05:11<2:48:11,  6.64s/it]  3%|▎         | 48/1566 [05:17<2:47:36,  6.62s/it]  3%|▎         | 49/1566 [05:24<2:47:07,  6.61s/it]  3%|▎         | 50/1566 [05:31<2:47:22,  6.62s/it]                                                     3%|▎         | 50/1566 [05:31<2:47:22,  6.62s/it]  3%|▎         | 51/1566 [05:37<2:46:50,  6.61s/it]  3%|▎         | 52/1566 [05:44<2:46:21,  6.59s/it]  3%|▎         | 53/1566 [05:50<2:46:09,  6.59s/it]  3%|▎         | 54/1566 [05:57<2:46:04,  6.59s/it]  4%|▎         | 55/1566 [06:03<2:45:44,  6.58s/it]  4%|▎         | 56/1566 [06:10<2:45:57,  6.59s/it]  4%|▎         | 57/1566 [06:17<2:45:46,  6.59s/it]  4%|▎         | 58/1566 [06:23<2:45:13,  6.57s/it]  4%|▍         | 59/1566 [06:30<2:44:54,  6.57s/it]  4%|▍         | 60/1566 [06:36<2:44:56,  6.57s/it]                                                     4%|▍         | 60/1566 [06:36<2:44:56,  6.57s/it]  4%|▍         | 61/1566 [06:43<2:44:55,  6.57s/it]  4%|▍         | 62/1566 [06:49<2:44:57,  6.58s/it]  4%|▍         | 63/1566 [06:56<2:45:04,  6.59s/it]  4%|▍         | 64/1566 [07:03<2:44:41,  6.58s/it]  4%|▍         | 65/1566 [07:09<2:44:56,  6.59s/it]  4%|▍         | 66/1566 [07:16<2:44:57,  6.60s/it]  4%|▍         | 67/1566 [07:23<2:46:29,  6.66s/it]  4%|▍         | 68/1566 [07:29<2:46:21,  6.66s/it]  4%|▍         | 69/1566 [07:36<2:45:38,  6.64s/it]  4%|▍         | 70/1566 [07:43<2:45:23,  6.63s/it]                                                     4%|▍         | 70/1566 [07:43<2:45:23,  6.63s/it]  5%|▍         | 71/1566 [07:49<2:44:52,  6.62s/it]  5%|▍         | 72/1566 [07:56<2:44:22,  6.60s/it]  5%|▍         | 73/1566 [08:02<2:43:58,  6.59s/it]  5%|▍         | 74/1566 [08:09<2:43:35,  6.58s/it]  5%|▍         | 75/1566 [08:15<2:43:14,  6.57s/it]  5%|▍         | 76/1566 [08:22<2:42:54,  6.56s/it]  5%|▍         | 77/1566 [08:28<2:42:52,  6.56s/it]  5%|▍         | 78/1566 [08:35<2:42:41,  6.56s/it]  5%|▌         | 79/1566 [08:42<2:42:45,  6.57s/it]  5%|▌         | 80/1566 [08:48<2:42:42,  6.57s/it]                                                     5%|▌         | 80/1566 [08:48<2:42:42,  6.57s/it]  5%|▌         | 81/1566 [08:55<2:42:24,  6.56s/it]  5%|▌         | 82/1566 [09:01<2:42:25,  6.57s/it]  5%|▌         | 83/1566 [09:08<2:42:13,  6.56s/it]  5%|▌         | 84/1566 [09:14<2:42:12,  6.57s/it]  5%|▌         | 85/1566 [09:21<2:42:21,  6.58s/it]  5%|▌         | 86/1566 [09:28<2:42:08,  6.57s/it]  6%|▌         | 87/1566 [09:34<2:41:56,  6.57s/it]  6%|▌         | 88/1566 [09:41<2:41:58,  6.58s/it]  6%|▌         | 89/1566 [09:47<2:41:54,  6.58s/it]  6%|▌         | 90/1566 [09:54<2:43:09,  6.63s/it]                                                     6%|▌         | 90/1566 [09:54<2:43:09,  6.63s/it]  6%|▌         | 91/1566 [10:01<2:42:22,  6.61s/it]  6%|▌         | 92/1566 [10:07<2:42:04,  6.60s/it]  6%|▌         | 93/1566 [10:14<2:41:40,  6.59s/it]  6%|▌         | 94/1566 [10:20<2:41:20,  6.58s/it]  6%|▌         | 95/1566 [10:27<2:41:16,  6.58s/it]  6%|▌         | 96/1566 [10:33<2:41:03,  6.57s/it]  6%|▌         | 97/1566 [10:40<2:40:56,  6.57s/it]  6%|▋         | 98/1566 [10:47<2:40:56,  6.58s/it]  6%|▋         | 99/1566 [10:53<2:40:46,  6.58s/it]  6%|▋         | 100/1566 [11:00<2:40:39,  6.58s/it]                                                      6%|▋         | 100/1566 [11:00<2:40:39,  6.58s/it]  6%|▋         | 101/1566 [11:06<2:40:27,  6.57s/it]  7%|▋         | 102/1566 [11:13<2:40:19,  6.57s/it]  7%|▋         | 103/1566 [11:19<2:40:20,  6.58s/it]  7%|▋         | 104/1566 [11:26<2:40:11,  6.57s/it]  7%|▋         | 105/1566 [11:33<2:39:59,  6.57s/it]  7%|▋         | 106/1566 [11:39<2:40:17,  6.59s/it]  7%|▋         | 107/1566 [11:46<2:40:02,  6.58s/it]  7%|▋         | 108/1566 [11:52<2:39:58,  6.58s/it]  7%|▋         | 109/1566 [11:59<2:39:36,  6.57s/it]  7%|▋         | 110/1566 [12:05<2:39:25,  6.57s/it]                                                      7%|▋         | 110/1566 [12:05<2:39:25,  6.57s/it]  7%|▋         | 111/1566 [12:12<2:39:20,  6.57s/it]  7%|▋         | 112/1566 [12:19<2:40:43,  6.63s/it]  7%|▋         | 113/1566 [12:25<2:40:19,  6.62s/it]  7%|▋         | 114/1566 [12:32<2:39:48,  6.60s/it]  7%|▋         | 115/1566 [12:39<2:39:26,  6.59s/it]  7%|▋         | 116/1566 [12:45<2:39:14,  6.59s/it]  7%|▋         | 117/1566 [12:52<2:38:36,  6.57s/it]  8%|▊         | 118/1566 [12:58<2:38:48,  6.58s/it]  8%|▊         | 119/1566 [13:05<2:38:33,  6.57s/it]  8%|▊         | 120/1566 [13:11<2:38:41,  6.58s/it]                                                      8%|▊         | 120/1566 [13:11<2:38:41,  6.58s/it]  8%|▊         | 121/1566 [13:18<2:38:30,  6.58s/it]  8%|▊         | 122/1566 [13:25<2:38:20,  6.58s/it]  8%|▊         | 123/1566 [13:31<2:38:18,  6.58s/it]  8%|▊         | 124/1566 [13:38<2:38:18,  6.59s/it]  8%|▊         | 125/1566 [13:44<2:38:15,  6.59s/it]  8%|▊         | 126/1566 [13:51<2:38:20,  6.60s/it]  8%|▊         | 127/1566 [13:58<2:38:08,  6.59s/it]  8%|▊         | 128/1566 [14:04<2:37:51,  6.59s/it]  8%|▊         | 129/1566 [14:11<2:37:40,  6.58s/it]  8%|▊         | 130/1566 [14:17<2:37:35,  6.58s/it]                                                      8%|▊         | 130/1566 [14:17<2:37:35,  6.58s/it]  8%|▊         | 131/1566 [14:24<2:37:34,  6.59s/it]  8%|▊         | 132/1566 [14:31<2:37:36,  6.59s/it]  8%|▊         | 133/1566 [14:37<2:37:40,  6.60s/it]  9%|▊         | 134/1566 [14:44<2:37:14,  6.59s/it]  9%|▊         | 135/1566 [14:50<2:38:11,  6.63s/it]  9%|▊         | 136/1566 [14:57<2:37:35,  6.61s/it]  9%|▊         | 137/1566 [15:04<2:37:08,  6.60s/it]  9%|▉         | 138/1566 [15:10<2:37:11,  6.60s/it]  9%|▉         | 139/1566 [15:17<2:36:54,  6.60s/it]  9%|▉         | 140/1566 [15:23<2:36:40,  6.59s/it]                                                      9%|▉         | 140/1566 [15:23<2:36:40,  6.59s/it]  9%|▉         | 141/1566 [15:30<2:36:34,  6.59s/it]  9%|▉         | 142/1566 [15:37<2:36:39,  6.60s/it]  9%|▉         | 143/1566 [15:43<2:36:37,  6.60s/it]  9%|▉         | 144/1566 [15:50<2:36:26,  6.60s/it]  9%|▉         | 145/1566 [15:56<2:35:47,  6.58s/it]  9%|▉         | 146/1566 [16:03<2:35:46,  6.58s/it]  9%|▉         | 147/1566 [16:09<2:35:35,  6.58s/it]  9%|▉         | 148/1566 [16:16<2:35:38,  6.59s/it] 10%|▉         | 149/1566 [16:23<2:35:48,  6.60s/it] 10%|▉         | 150/1566 [16:29<2:35:38,  6.60s/it]                                                     10%|▉         | 150/1566 [16:29<2:35:38,  6.60s/it] 10%|▉         | 151/1566 [16:36<2:35:11,  6.58s/it] 10%|▉         | 152/1566 [16:42<2:34:59,  6.58s/it] 10%|▉         | 153/1566 [16:49<2:34:48,  6.57s/it] 10%|▉         | 154/1566 [16:55<2:34:30,  6.57s/it] 10%|▉         | 155/1566 [17:02<2:34:25,  6.57s/it] 10%|▉         | 156/1566 [17:09<2:34:35,  6.58s/it] 10%|█         | 157/1566 [17:15<2:35:54,  6.64s/it] 10%|█         | 158/1566 [17:22<2:35:17,  6.62s/it] 10%|█         | 159/1566 [17:29<2:34:35,  6.59s/it] 10%|█         | 160/1566 [17:35<2:34:15,  6.58s/it]                                                     10%|█         | 160/1566 [17:35<2:34:15,  6.58s/it] 10%|█         | 161/1566 [17:42<2:33:55,  6.57s/it] 10%|█         | 162/1566 [17:48<2:34:07,  6.59s/it] 10%|█         | 163/1566 [17:55<2:33:47,  6.58s/it] 10%|█         | 164/1566 [18:01<2:33:24,  6.57s/it] 11%|█         | 165/1566 [18:08<2:33:39,  6.58s/it] 11%|█         | 166/1566 [18:15<2:33:33,  6.58s/it] 11%|█         | 167/1566 [18:21<2:33:16,  6.57s/it] 11%|█         | 168/1566 [18:28<2:33:02,  6.57s/it] 11%|█         | 169/1566 [18:34<2:32:58,  6.57s/it] 11%|█         | 170/1566 [18:41<2:32:50,  6.57s/it]                                                     11%|█         | 170/1566 [18:41<2:32:50,  6.57s/it] 11%|█         | 171/1566 [18:47<2:32:36,  6.56s/it] 11%|█         | 172/1566 [18:54<2:32:27,  6.56s/it] 11%|█         | 173/1566 [19:00<2:32:15,  6.56s/it] 11%|█         | 174/1566 [19:07<2:32:07,  6.56s/it] 11%|█         | 175/1566 [19:14<2:32:00,  6.56s/it] 11%|█         | 176/1566 [19:20<2:31:49,  6.55s/it] 11%|█▏        | 177/1566 [19:27<2:31:47,  6.56s/it] 11%|█▏        | 178/1566 [19:33<2:31:40,  6.56s/it] 11%|█▏        | 179/1566 [19:40<2:31:39,  6.56s/it] 11%|█▏        | 180/1566 [19:47<2:33:31,  6.65s/it]                                                     11%|█▏        | 180/1566 [19:47<2:33:31,  6.65s/it] 12%|█▏        | 181/1566 [19:53<2:33:02,  6.63s/it] 12%|█▏        | 182/1566 [20:00<2:32:30,  6.61s/it] 12%|█▏        | 183/1566 [20:06<2:31:46,  6.58s/it] 12%|█▏        | 184/1566 [20:13<2:31:23,  6.57s/it] 12%|█▏        | 185/1566 [20:19<2:30:53,  6.56s/it] 12%|█▏        | 186/1566 [20:26<2:30:44,  6.55s/it] 12%|█▏        | 187/1566 [20:33<2:30:43,  6.56s/it] 12%|█▏        | 188/1566 [20:39<2:30:35,  6.56s/it] 12%|█▏        | 189/1566 [20:46<2:30:27,  6.56s/it] 12%|█▏        | 190/1566 [20:52<2:30:28,  6.56s/it]                                                     12%|█▏        | 190/1566 [20:52<2:30:28,  6.56s/it] 12%|█▏        | 191/1566 [20:59<2:30:10,  6.55s/it] 12%|█▏        | 192/1566 [21:05<2:30:06,  6.55s/it] 12%|█▏        | 193/1566 [21:12<2:30:01,  6.56s/it] 12%|█▏        | 194/1566 [21:18<2:30:04,  6.56s/it] 12%|█▏        | 195/1566 [21:25<2:29:57,  6.56s/it] 13%|█▎        | 196/1566 [21:32<2:29:55,  6.57s/it] 13%|█▎        | 197/1566 [21:38<2:30:04,  6.58s/it] 13%|█▎        | 198/1566 [21:45<2:29:49,  6.57s/it] 13%|█▎        | 199/1566 [21:51<2:29:43,  6.57s/it] 13%|█▎        | 200/1566 [21:58<2:29:52,  6.58s/it]                                                     13%|█▎        | 200/1566 [21:58<2:29:52,  6.58s/it][INFO|trainer.py:4643] 2026-02-06 15:05:56,439 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4645] 2026-02-06 15:05:56,439 >>   Num examples = 1163
+[INFO|trainer.py:4648] 2026-02-06 15:05:56,439 >>   Batch size = 4
+{'loss': 2.9533, 'grad_norm': 4.5307769775390625, 'learning_rate': 1.139240506329114e-05, 'epoch': 0.02}
+{'loss': 2.4927, 'grad_norm': 2.4068806171417236, 'learning_rate': 2.4050632911392405e-05, 'epoch': 0.04}
+{'loss': 1.5719, 'grad_norm': 1.0314431190490723, 'learning_rate': 3.670886075949367e-05, 'epoch': 0.06}
+{'loss': 0.9444, 'grad_norm': 0.4860992729663849, 'learning_rate': 4.936708860759494e-05, 'epoch': 0.08}
+{'loss': 0.762, 'grad_norm': 0.6057085990905762, 'learning_rate': 6.20253164556962e-05, 'epoch': 0.1}
+{'loss': 0.6994, 'grad_norm': 0.5962182879447937, 'learning_rate': 7.468354430379747e-05, 'epoch': 0.11}
+{'loss': 0.6457, 'grad_norm': 0.5638695359230042, 'learning_rate': 8.734177215189874e-05, 'epoch': 0.13}
+{'loss': 0.6138, 'grad_norm': 0.6634782552719116, 'learning_rate': 0.0001, 'epoch': 0.15}
+{'loss': 0.5881, 'grad_norm': 0.6056327819824219, 'learning_rate': 9.998884160675138e-05, 'epoch': 0.17}
+{'loss': 0.5747, 'grad_norm': 0.7213999629020691, 'learning_rate': 9.995537140739509e-05, 'epoch': 0.19}
+{'loss': 0.5833, 'grad_norm': 0.4960763454437256, 'learning_rate': 9.989960434087697e-05, 'epoch': 0.21}
+{'loss': 0.5601, 'grad_norm': 0.48992016911506653, 'learning_rate': 9.982156529803141e-05, 'epoch': 0.23}
+{'loss': 0.5296, 'grad_norm': 0.6534454822540283, 'learning_rate': 9.972128911047154e-05, 'epoch': 0.25}
+{'loss': 0.5329, 'grad_norm': 0.6984884738922119, 'learning_rate': 9.959882053504272e-05, 'epoch': 0.27}
+{'loss': 0.5316, 'grad_norm': 0.5621601939201355, 'learning_rate': 9.945421423384597e-05, 'epoch': 0.29}
+{'loss': 0.526, 'grad_norm': 0.6586179137229919, 'learning_rate': 9.928753474984029e-05, 'epoch': 0.31}
+{'loss': 0.5513, 'grad_norm': 0.5090751647949219, 'learning_rate': 9.909885647803483e-05, 'epoch': 0.33}
+{'loss': 0.5245, 'grad_norm': 0.40068328380584717, 'learning_rate': 9.888826363228379e-05, 'epoch': 0.34}
+{'loss': 0.5344, 'grad_norm': 0.9965328574180603, 'learning_rate': 9.865585020769866e-05, 'epoch': 0.36}
+{'loss': 0.5157, 'grad_norm': 0.5799901485443115, 'learning_rate': 9.840171993869499e-05, 'epoch': 0.38}
+
+  0%|          | 0/291 [00:00<?, ?it/s][A
+  1%|          | 2/291 [00:00<02:05,  2.29it/s][A
+  1%|          | 3/291 [00:01<02:58,  1.61it/s][A
+  1%|▏         | 4/291 [00:02<03:24,  1.40it/s][A
+  2%|▏         | 5/291 [00:03<03:39,  1.30it/s][A
+  2%|▏         | 6/291 [00:04<03:49,  1.24it/s][A
+  2%|▏         | 7/291 [00:05<03:54,  1.21it/s][A
+  3%|▎         | 8/291 [00:06<04:16,  1.10it/s][A
+  3%|▎         | 9/291 [00:07<04:13,  1.11it/s][A
+  3%|▎         | 10/291 [00:08<04:09,  1.12it/s][A
+  4%|▍         | 11/291 [00:08<04:07,  1.13it/s][A
+  4%|▍         | 12/291 [00:09<04:05,  1.14it/s][A
+  4%|▍         | 13/291 [00:10<04:03,  1.14it/s][A
+  5%|▍         | 14/291 [00:11<04:02,  1.14it/s][A
+  5%|▌         | 15/291 [00:12<04:02,  1.14it/s][A
+  5%|▌         | 16/291 [00:13<04:00,  1.14it/s][A
+  6%|▌         | 17/291 [00:14<03:59,  1.15it/s][A
+  6%|▌         | 18/291 [00:15<03:57,  1.15it/s][A
+  7%|▋         | 19/291 [00:15<03:57,  1.15it/s][A
+  7%|▋         | 20/291 [00:16<03:57,  1.14it/s][A
+  7%|▋         | 21/291 [00:17<03:56,  1.14it/s][A
+  8%|▊         | 22/291 [00:18<03:55,  1.14it/s][A
+  8%|▊         | 23/291 [00:19<03:54,  1.14it/s][A
+  8%|▊         | 24/291 [00:20<03:53,  1.14it/s][A
+  9%|▊         | 25/291 [00:21<03:52,  1.14it/s][A
+  9%|▉         | 26/291 [00:22<03:51,  1.14it/s][A
+  9%|▉         | 27/291 [00:22<03:51,  1.14it/s][A
+ 10%|▉         | 28/291 [00:23<03:50,  1.14it/s][A
+ 10%|▉         | 29/291 [00:24<03:48,  1.15it/s][A
+ 10%|█         | 30/291 [00:25<03:48,  1.14it/s][A
+ 11%|█         | 31/291 [00:26<03:47,  1.14it/s][A
+ 11%|█         | 32/291 [00:27<03:46,  1.14it/s][A
+ 11%|█▏        | 33/291 [00:28<03:44,  1.15it/s][A
+ 12%|█▏        | 34/291 [00:29<03:43,  1.15it/s][A
+ 12%|█▏        | 35/291 [00:29<03:43,  1.15it/s][A
+ 12%|█▏        | 36/291 [00:30<03:42,  1.15it/s][A
+ 13%|█▎        | 37/291 [00:31<03:41,  1.15it/s][A
+ 13%|█▎        | 38/291 [00:32<03:40,  1.15it/s][A
+ 13%|█▎        | 39/291 [00:33<03:39,  1.15it/s][A
+ 14%|█▎        | 40/291 [00:34<03:39,  1.14it/s][A
+ 14%|█▍        | 41/291 [00:35<03:38,  1.15it/s][A
+ 14%|█▍        | 42/291 [00:36<03:36,  1.15it/s][A
+ 15%|█▍        | 43/291 [00:36<03:36,  1.15it/s][A
+ 15%|█▌        | 44/291 [00:37<03:36,  1.14it/s][A
+ 15%|█▌        | 45/291 [00:38<03:35,  1.14it/s][A
+ 16%|█▌        | 46/291 [00:39<03:34,  1.14it/s][A
+ 16%|█▌        | 47/291 [00:40<03:33,  1.14it/s][A
+ 16%|█▋        | 48/291 [00:41<03:33,  1.14it/s][A
+ 17%|█▋        | 49/291 [00:42<03:32,  1.14it/s][A
+ 17%|█▋        | 50/291 [00:43<03:31,  1.14it/s][A
+ 18%|█▊        | 51/291 [00:43<03:30,  1.14it/s][A
+ 18%|█▊        | 52/291 [00:44<03:29,  1.14it/s][A
+ 18%|█▊        | 53/291 [00:45<03:28,  1.14it/s][A
+ 19%|█▊        | 54/291 [00:46<03:27,  1.14it/s][A
+ 19%|█▉        | 55/291 [00:47<03:26,  1.14it/s][A
+ 19%|█▉        | 56/291 [00:48<03:24,  1.15it/s][A
+ 20%|█▉        | 57/291 [00:49<03:24,  1.15it/s][A
+ 20%|█▉        | 58/291 [00:50<03:23,  1.14it/s][A
+ 20%|██        | 59/291 [00:50<03:23,  1.14it/s][A
+ 21%|██        | 60/291 [00:51<03:22,  1.14it/s][A
+ 21%|██        | 61/291 [00:52<03:21,  1.14it/s][A
+ 21%|██▏       | 62/291 [00:53<03:20,  1.14it/s][A
+ 22%|██▏       | 63/291 [00:54<03:19,  1.14it/s][A
+ 22%|██▏       | 64/291 [00:55<03:18,  1.14it/s][A
+ 22%|██▏       | 65/291 [00:56<03:17,  1.14it/s][A
+ 23%|██▎       | 66/291 [00:57<03:16,  1.14it/s][A
+ 23%|██▎       | 67/291 [00:57<03:15,  1.14it/s][A
+ 23%|██▎       | 68/291 [00:58<03:14,  1.15it/s][A
+ 24%|██▎       | 69/291 [00:59<03:13,  1.15it/s][A
+ 24%|██▍       | 70/291 [01:00<03:12,  1.15it/s][A
+ 24%|██▍       | 71/291 [01:01<03:11,  1.15it/s][A
+ 25%|██▍       | 72/291 [01:02<03:10,  1.15it/s][A
+ 25%|██▌       | 73/291 [01:03<03:10,  1.14it/s][A
+ 25%|██▌       | 74/291 [01:04<03:09,  1.14it/s][A
+ 26%|██▌       | 75/291 [01:04<03:08,  1.14it/s][A
+ 26%|██▌       | 76/291 [01:05<03:07,  1.15it/s][A
+ 26%|██▋       | 77/291 [01:06<03:06,  1.15it/s][A
+ 27%|██▋       | 78/291 [01:07<03:05,  1.15it/s][A
+ 27%|██▋       | 79/291 [01:08<03:04,  1.15it/s][A
+ 27%|██▋       | 80/291 [01:09<03:03,  1.15it/s][A
+ 28%|██▊       | 81/291 [01:10<03:03,  1.14it/s][A
+ 28%|██▊       | 82/291 [01:10<03:02,  1.15it/s][A
+ 29%|██▊       | 83/291 [01:11<03:01,  1.15it/s][A
+ 29%|██▉       | 84/291 [01:12<03:00,  1.15it/s][A
+ 29%|██▉       | 85/291 [01:13<02:59,  1.15it/s][A
+ 30%|██▉       | 86/291 [01:14<02:58,  1.15it/s][A
+ 30%|██▉       | 87/291 [01:15<02:57,  1.15it/s][A
+ 30%|███       | 88/291 [01:16<02:56,  1.15it/s][A
+ 31%|███       | 89/291 [01:17<02:55,  1.15it/s][A
+ 31%|███       | 90/291 [01:17<02:55,  1.15it/s][A
+ 31%|███▏      | 91/291 [01:18<02:54,  1.15it/s][A
+ 32%|███▏      | 92/291 [01:19<02:53,  1.15it/s][A
+ 32%|███▏      | 93/291 [01:20<02:52,  1.15it/s][A
+ 32%|███▏      | 94/291 [01:21<02:51,  1.15it/s][A
+ 33%|███▎      | 95/291 [01:22<02:50,  1.15it/s][A
+ 33%|███▎      | 96/291 [01:23<02:49,  1.15it/s][A
+ 33%|███▎      | 97/291 [01:24<02:49,  1.15it/s][A
+ 34%|███▎      | 98/291 [01:24<02:48,  1.14it/s][A
+ 34%|███▍      | 99/291 [01:25<02:58,  1.08it/s][A
+ 34%|███▍      | 100/291 [01:26<02:54,  1.09it/s][A
+ 35%|███▍      | 101/291 [01:27<02:51,  1.11it/s][A
+ 35%|███▌      | 102/291 [01:28<02:49,  1.12it/s][A
+ 35%|███▌      | 103/291 [01:29<02:47,  1.12it/s][A
+ 36%|███▌      | 104/291 [01:30<02:45,  1.13it/s][A
+ 36%|███▌      | 105/291 [01:31<02:43,  1.13it/s][A
+ 36%|███▋      | 106/291 [01:32<02:42,  1.14it/s][A
+ 37%|███▋      | 107/291 [01:32<02:41,  1.14it/s][A
+ 37%|███▋      | 108/291 [01:33<02:41,  1.13it/s][A
+ 37%|███▋      | 109/291 [01:34<02:40,  1.14it/s][A
+ 38%|███▊      | 110/291 [01:35<02:38,  1.14it/s][A
+ 38%|███▊      | 111/291 [01:36<02:37,  1.14it/s][A
+ 38%|███▊      | 112/291 [01:37<02:37,  1.14it/s][A
+ 39%|███▉      | 113/291 [01:38<02:36,  1.14it/s][A
+ 39%|███▉      | 114/291 [01:39<02:35,  1.14it/s][A
+ 40%|███▉      | 115/291 [01:40<02:33,  1.14it/s][A
+ 40%|███▉      | 116/291 [01:40<02:33,  1.14it/s][A
+ 40%|████      | 117/291 [01:41<02:32,  1.14it/s][A
+ 41%|████      | 118/291 [01:42<02:31,  1.14it/s][A
+ 41%|████      | 119/291 [01:43<02:30,  1.14it/s][A
+ 41%|████      | 120/291 [01:44<02:30,  1.14it/s][A
+ 42%|████▏     | 121/291 [01:45<02:28,  1.14it/s][A
+ 42%|████▏     | 122/291 [01:46<02:27,  1.14it/s][A
+ 42%|████▏     | 123/291 [01:47<02:27,  1.14it/s][A
+ 43%|████▎     | 124/291 [01:47<02:26,  1.14it/s][A
+ 43%|████▎     | 125/291 [01:48<02:25,  1.14it/s][A
+ 43%|████▎     | 126/291 [01:49<02:24,  1.14it/s][A
+ 44%|████▎     | 127/291 [01:50<02:23,  1.14it/s][A
+ 44%|████▍     | 128/291 [01:51<02:22,  1.14it/s][A
+ 44%|████▍     | 129/291 [01:52<02:21,  1.14it/s][A
+ 45%|████▍     | 130/291 [01:53<02:20,  1.14it/s][A
+ 45%|████▌     | 131/291 [01:54<02:20,  1.14it/s][A
+ 45%|████▌     | 132/291 [01:54<02:19,  1.14it/s][A
+ 46%|████▌     | 133/291 [01:55<02:17,  1.15it/s][A
+ 46%|████▌     | 134/291 [01:56<02:16,  1.15it/s][A
+ 46%|████▋     | 135/291 [01:57<02:15,  1.15it/s][A
+ 47%|████▋     | 136/291 [01:58<02:15,  1.15it/s][A
+ 47%|████▋     | 137/291 [01:59<02:14,  1.14it/s][A
+ 47%|████▋     | 138/291 [02:00<02:13,  1.14it/s][A
+ 48%|████▊     | 139/291 [02:00<02:12,  1.15it/s][A
+ 48%|████▊     | 140/291 [02:01<02:11,  1.15it/s][A
+ 48%|████▊     | 141/291 [02:02<02:10,  1.15it/s][A
+ 49%|████▉     | 142/291 [02:03<02:09,  1.15it/s][A
+ 49%|████▉     | 143/291 [02:04<02:08,  1.15it/s][A
+ 49%|████▉     | 144/291 [02:05<02:08,  1.15it/s][A
+ 50%|████▉     | 145/291 [02:06<02:07,  1.15it/s][A
+ 50%|█████     | 146/291 [02:07<02:06,  1.14it/s][A
+ 51%|█████     | 147/291 [02:07<02:05,  1.15it/s][A
+ 51%|█████     | 148/291 [02:08<02:05,  1.14it/s][A
+ 51%|█████     | 149/291 [02:09<02:04,  1.14it/s][A
+ 52%|█████▏    | 150/291 [02:10<02:03,  1.15it/s][A
+ 52%|█████▏    | 151/291 [02:11<02:02,  1.15it/s][A
+ 52%|█████▏    | 152/291 [02:12<02:01,  1.15it/s][A
+ 53%|█████▎    | 153/291 [02:13<02:00,  1.15it/s][A
+ 53%|█████▎    | 154/291 [02:14<01:59,  1.14it/s][A
+ 53%|█████▎    | 155/291 [02:14<01:59,  1.14it/s][A
+ 54%|█████▎    | 156/291 [02:15<01:58,  1.14it/s][A
+ 54%|█████▍    | 157/291 [02:16<01:57,  1.14it/s][A
+ 54%|█████▍    | 158/291 [02:17<01:56,  1.15it/s][A
+ 55%|█████▍    | 159/291 [02:18<01:55,  1.14it/s][A
+ 55%|█████▍    | 160/291 [02:19<01:54,  1.14it/s][A
+ 55%|█████▌    | 161/291 [02:20<01:53,  1.14it/s][A
+ 56%|█████▌    | 162/291 [02:21<01:52,  1.14it/s][A
+ 56%|█████▌    | 163/291 [02:21<01:52,  1.14it/s][A
+ 56%|█████▋    | 164/291 [02:22<01:51,  1.14it/s][A
+ 57%|█████▋    | 165/291 [02:23<01:50,  1.14it/s][A
+ 57%|█████▋    | 166/291 [02:24<01:49,  1.14it/s][A
+ 57%|█████▋    | 167/291 [02:25<01:48,  1.14it/s][A
+ 58%|█████▊    | 168/291 [02:26<01:47,  1.14it/s][A
+ 58%|█████▊    | 169/291 [02:27<01:46,  1.14it/s][A
+ 58%|█████▊    | 170/291 [02:28<01:45,  1.14it/s][A
+ 59%|█████▉    | 171/291 [02:28<01:44,  1.14it/s][A
+ 59%|█████▉    | 172/291 [02:29<01:44,  1.14it/s][A
+ 59%|█████▉    | 173/291 [02:30<01:43,  1.14it/s][A
+ 60%|█████▉    | 174/291 [02:31<01:42,  1.14it/s][A
+ 60%|██████    | 175/291 [02:32<01:41,  1.14it/s][A
+ 60%|██████    | 176/291 [02:33<01:40,  1.14it/s][A
+ 61%|██████    | 177/291 [02:34<01:39,  1.14it/s][A
+ 61%|██████    | 178/291 [02:35<01:39,  1.14it/s][A
+ 62%|██████▏   | 179/291 [02:35<01:38,  1.14it/s][A
+ 62%|██████▏   | 180/291 [02:36<01:37,  1.14it/s][A
+ 62%|██████▏   | 181/291 [02:37<01:36,  1.14it/s][A
+ 63%|██████▎   | 182/291 [02:38<01:35,  1.14it/s][A
+ 63%|██████▎   | 183/291 [02:39<01:35,  1.14it/s][A
+ 63%|██████▎   | 184/291 [02:40<01:34,  1.14it/s][A
+ 64%|██████▎   | 185/291 [02:41<01:32,  1.14it/s][A
+ 64%|██████▍   | 186/291 [02:42<01:31,  1.14it/s][A
+ 64%|██████▍   | 187/291 [02:43<01:31,  1.14it/s][A
+ 65%|██████▍   | 188/291 [02:43<01:30,  1.14it/s][A
+ 65%|██████▍   | 189/291 [02:44<01:29,  1.14it/s][A
+ 65%|██████▌   | 190/291 [02:45<01:33,  1.08it/s][A
+ 66%|██████▌   | 191/291 [02:46<01:31,  1.09it/s][A
+ 66%|██████▌   | 192/291 [02:47<01:29,  1.11it/s][A
+ 66%|██████▋   | 193/291 [02:48<01:27,  1.12it/s][A
+ 67%|██████▋   | 194/291 [02:49<01:25,  1.13it/s][A
+ 67%|██████▋   | 195/291 [02:50<01:24,  1.13it/s][A
+ 67%|██████▋   | 196/291 [02:51<01:23,  1.14it/s][A
+ 68%|██████▊   | 197/291 [02:51<01:22,  1.14it/s][A
+ 68%|██████▊   | 198/291 [02:52<01:21,  1.14it/s][A
+ 68%|██████▊   | 199/291 [02:53<01:20,  1.14it/s][A
+ 69%|██████▊   | 200/291 [02:54<01:19,  1.14it/s][A
+ 69%|██████▉   | 201/291 [02:55<01:18,  1.14it/s][A
+ 69%|██████▉   | 202/291 [02:56<01:17,  1.14it/s][A
+ 70%|██████▉   | 203/291 [02:57<01:17,  1.14it/s][A
+ 70%|███████   | 204/291 [02:58<01:16,  1.14it/s][A
+ 70%|███████   | 205/291 [02:58<01:15,  1.14it/s][A
+ 71%|███████   | 206/291 [02:59<01:14,  1.14it/s][A
+ 71%|███████   | 207/291 [03:00<01:13,  1.14it/s][A
+ 71%|███████▏  | 208/291 [03:01<01:12,  1.14it/s][A
+ 72%|███████▏  | 209/291 [03:02<01:11,  1.14it/s][A
+ 72%|███████▏  | 210/291 [03:03<01:10,  1.14it/s][A
+ 73%|███████▎  | 211/291 [03:04<01:10,  1.14it/s][A
+ 73%|███████▎  | 212/291 [03:05<01:09,  1.14it/s][A
+ 73%|███████▎  | 213/291 [03:05<01:08,  1.14it/s][A
+ 74%|███████▎  | 214/291 [03:06<01:07,  1.14it/s][A
+ 74%|███████▍  | 215/291 [03:07<01:06,  1.14it/s][A
+ 74%|███████▍  | 216/291 [03:08<01:05,  1.14it/s][A
+ 75%|███████▍  | 217/291 [03:09<01:04,  1.14it/s][A
+ 75%|███████▍  | 218/291 [03:10<01:03,  1.15it/s][A
+ 75%|███████▌  | 219/291 [03:11<01:02,  1.15it/s][A
+ 76%|███████▌  | 220/291 [03:12<01:01,  1.15it/s][A
+ 76%|███████▌  | 221/291 [03:12<01:00,  1.15it/s][A
+ 76%|███████▋  | 222/291 [03:13<01:00,  1.15it/s][A
+ 77%|███████▋  | 223/291 [03:14<00:59,  1.15it/s][A
+ 77%|███████▋  | 224/291 [03:15<00:58,  1.15it/s][A
+ 77%|███████▋  | 225/291 [03:16<00:57,  1.15it/s][A
+ 78%|███████▊  | 226/291 [03:17<00:56,  1.15it/s][A
+ 78%|███████▊  | 227/291 [03:18<00:55,  1.15it/s][A
+ 78%|███████▊  | 228/291 [03:19<00:54,  1.15it/s][A
+ 79%|███████▊  | 229/291 [03:19<00:54,  1.15it/s][A
+ 79%|███████▉  | 230/291 [03:20<00:53,  1.15it/s][A
+ 79%|███████▉  | 231/291 [03:21<00:52,  1.14it/s][A
+ 80%|███████▉  | 232/291 [03:22<00:51,  1.14it/s][A
+ 80%|████████  | 233/291 [03:23<00:50,  1.14it/s][A
+ 80%|████████  | 234/291 [03:24<00:49,  1.14it/s][A
+ 81%|████████  | 235/291 [03:25<00:49,  1.14it/s][A
+ 81%|████████  | 236/291 [03:26<00:48,  1.14it/s][A
+ 81%|████████▏ | 237/291 [03:26<00:47,  1.14it/s][A
+ 82%|████████▏ | 238/291 [03:27<00:46,  1.14it/s][A
+ 82%|████████▏ | 239/291 [03:28<00:45,  1.14it/s][A
+ 82%|████████▏ | 240/291 [03:29<00:44,  1.14it/s][A
+ 83%|████████▎ | 241/291 [03:30<00:43,  1.14it/s][A
+ 83%|████████▎ | 242/291 [03:31<00:42,  1.14it/s][A
+ 84%|████████▎ | 243/291 [03:32<00:41,  1.14it/s][A
+ 84%|████████▍ | 244/291 [03:33<00:41,  1.14it/s][A
+ 84%|████████▍ | 245/291 [03:33<00:40,  1.14it/s][A
+ 85%|████████▍ | 246/291 [03:34<00:39,  1.14it/s][A
+ 85%|████████▍ | 247/291 [03:35<00:38,  1.15it/s][A
+ 85%|████████▌ | 248/291 [03:36<00:37,  1.15it/s][A
+ 86%|████████▌ | 249/291 [03:37<00:36,  1.14it/s][A
+ 86%|████████▌ | 250/291 [03:38<00:35,  1.14it/s][A
+ 86%|████████▋ | 251/291 [03:39<00:35,  1.14it/s][A
+ 87%|████████▋ | 252/291 [03:40<00:34,  1.14it/s][A
+ 87%|████████▋ | 253/291 [03:40<00:33,  1.14it/s][A
+ 87%|████████▋ | 254/291 [03:41<00:32,  1.14it/s][A
+ 88%|████████▊ | 255/291 [03:42<00:31,  1.14it/s][A
+ 88%|████████▊ | 256/291 [03:43<00:30,  1.14it/s][A
+ 88%|████████▊ | 257/291 [03:44<00:29,  1.14it/s][A
+ 89%|████████▊ | 258/291 [03:45<00:28,  1.14it/s][A
+ 89%|████████▉ | 259/291 [03:46<00:28,  1.14it/s][A
+ 89%|████████▉ | 260/291 [03:47<00:27,  1.14it/s][A
+ 90%|████████▉ | 261/291 [03:47<00:26,  1.14it/s][A
+ 90%|█████████ | 262/291 [03:48<00:25,  1.14it/s][A
+ 90%|█████████ | 263/291 [03:49<00:24,  1.14it/s][A
+ 91%|█████████ | 264/291 [03:50<00:23,  1.14it/s][A
+ 91%|█████████ | 265/291 [03:51<00:22,  1.14it/s][A
+ 91%|█████████▏| 266/291 [03:52<00:21,  1.14it/s][A
+ 92%|█████████▏| 267/291 [03:53<00:20,  1.15it/s][A
+ 92%|█████████▏| 268/291 [03:54<00:20,  1.14it/s][A
+ 92%|█████████▏| 269/291 [03:54<00:19,  1.14it/s][A
+ 93%|█████████▎| 270/291 [03:55<00:18,  1.14it/s][A
+ 93%|█████████▎| 271/291 [03:56<00:17,  1.14it/s][A
+ 93%|█████████▎| 272/291 [03:57<00:16,  1.14it/s][A
+ 94%|█████████▍| 273/291 [03:58<00:15,  1.14it/s][A
+ 94%|█████████▍| 274/291 [03:59<00:14,  1.14it/s][A
+ 95%|█████████▍| 275/291 [04:00<00:14,  1.14it/s][A
+ 95%|█████████▍| 276/291 [04:01<00:13,  1.14it/s][A
+ 95%|█████████▌| 277/291 [04:01<00:12,  1.14it/s][A
+ 96%|█████████▌| 278/291 [04:02<00:11,  1.14it/s][A
+ 96%|█████████▌| 279/291 [04:03<00:10,  1.14it/s][A
+ 96%|█████████▌| 280/291 [04:04<00:09,  1.14it/s][A
+ 97%|█████████▋| 281/291 [04:05<00:08,  1.14it/s][A
+ 97%|█████████▋| 282/291 [04:06<00:08,  1.07it/s][A
+ 97%|█████████▋| 283/291 [04:07<00:07,  1.09it/s][A
+ 98%|█████████▊| 284/291 [04:08<00:06,  1.11it/s][A
+ 98%|█████████▊| 285/291 [04:09<00:05,  1.12it/s][A
+ 98%|█████████▊| 286/291 [04:10<00:04,  1.12it/s][A
+ 99%|█████████▊| 287/291 [04:10<00:03,  1.13it/s][A
+ 99%|█████████▉| 288/291 [04:11<00:02,  1.13it/s][A
+ 99%|█████████▉| 289/291 [04:12<00:01,  1.13it/s][A
+100%|█████████▉| 290/291 [04:13<00:00,  1.15it/s][A
+100%|██████████| 291/291 [04:13<00:00,  1.32it/s][A                                                    
+                                                 [A 13%|█▎        | 200/1566 [26:13<2:29:52,  6.58s/it]
+100%|██████████| 291/291 [04:13<00:00,  1.32it/s][A
+                                                 [A[INFO|trainer.py:4309] 2026-02-06 15:10:11,523 >> Saving model checkpoint to results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200
+[INFO|configuration_utils.py:765] 2026-02-06 15:10:11,680 >> loading configuration file config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/config.json
+[INFO|configuration_utils.py:839] 2026-02-06 15:10:11,683 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "dtype": "bfloat16",
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "layer_types": [
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": null,
+    "tie_word_embeddings": true,
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "transformers_version": "4.57.1",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2421] 2026-02-06 15:10:11,970 >> chat template saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/chat_template.jinja
+[INFO|tokenization_utils_base.py:2590] 2026-02-06 15:10:11,970 >> tokenizer config file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2599] 2026-02-06 15:10:11,970 >> Special tokens file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/special_tokens_map.json
+[INFO|image_processing_base.py:253] 2026-02-06 15:10:12,291 >> Image processor saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2421] 2026-02-06 15:10:12,292 >> chat template saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/chat_template.jinja
+[INFO|tokenization_utils_base.py:2590] 2026-02-06 15:10:12,292 >> tokenizer config file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2599] 2026-02-06 15:10:12,292 >> Special tokens file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/special_tokens_map.json
+[INFO|video_processing_utils.py:600] 2026-02-06 15:10:12,424 >> Video processor saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/video_preprocessor_config.json
+[INFO|processing_utils.py:814] 2026-02-06 15:10:12,424 >> chat template saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-200/chat_template.jinja
+ 13%|█▎        | 201/1566 [26:21<31:39:01, 83.47s/it] 13%|█▎        | 202/1566 [26:27<22:52:57, 60.39s/it] 13%|█▎        | 203/1566 [26:34<16:44:59, 44.24s/it] 13%|█▎        | 204/1566 [26:40<12:27:43, 32.94s/it] 13%|█▎        | 205/1566 [26:47<9:27:50, 25.03s/it]  13%|█▎        | 206/1566 [26:54<7:22:07, 19.51s/it] 13%|█▎        | 207/1566 [27:00<5:54:01, 15.63s/it] 13%|█▎        | 208/1566 [27:07<4:52:14, 12.91s/it] 13%|█▎        | 209/1566 [27:13<4:08:42, 11.00s/it] 13%|█▎        | 210/1566 [27:20<3:38:19,  9.66s/it]                                                     13%|█▎        | 210/1566 [27:20<3:38:19,  9.66s/it] 13%|█▎        | 211/1566 [27:26<3:17:03,  8.73s/it] 14%|█▎        | 212/1566 [27:33<3:02:12,  8.07s/it] 14%|█▎        | 213/1566 [27:40<2:51:52,  7.62s/it] 14%|█▎        | 214/1566 [27:46<2:44:42,  7.31s/it] 14%|█▎        | 215/1566 [27:53<2:39:33,  7.09s/it] 14%|█▍        | 216/1566 [27:59<2:35:48,  6.92s/it] 14%|█▍        | 217/1566 [28:06<2:33:04,  6.81s/it] 14%|█▍        | 218/1566 [28:12<2:31:15,  6.73s/it] 14%|█▍        | 219/1566 [28:19<2:30:07,  6.69s/it] 14%|█▍        | 220/1566 [28:26<2:30:35,  6.71s/it]                                                     14%|█▍        | 220/1566 [28:26<2:30:35,  6.71s/it] 14%|█▍        | 221/1566 [28:32<2:29:22,  6.66s/it] 14%|█▍        | 222/1566 [28:39<2:28:36,  6.63s/it] 14%|█▍        | 223/1566 [28:45<2:28:02,  6.61s/it] 14%|█▍        | 224/1566 [28:52<2:27:53,  6.61s/it] 14%|█▍        | 225/1566 [28:59<2:27:42,  6.61s/it] 14%|█▍        | 226/1566 [29:05<2:27:47,  6.62s/it] 14%|█▍        | 227/1566 [29:12<2:27:32,  6.61s/it] 15%|█▍        | 228/1566 [29:18<2:27:33,  6.62s/it] 15%|█▍        | 229/1566 [29:25<2:27:05,  6.60s/it] 15%|█▍        | 230/1566 [29:32<2:26:57,  6.60s/it]                                                     15%|█▍        | 230/1566 [29:32<2:26:57,  6.60s/it] 15%|█▍        | 231/1566 [29:38<2:26:44,  6.60s/it] 15%|█▍        | 232/1566 [29:45<2:26:39,  6.60s/it] 15%|█▍        | 233/1566 [29:51<2:26:42,  6.60s/it] 15%|█▍        | 234/1566 [29:58<2:26:37,  6.60s/it] 15%|█▌        | 235/1566 [30:05<2:26:26,  6.60s/it] 15%|█▌        | 236/1566 [30:11<2:26:32,  6.61s/it] 15%|█▌        | 237/1566 [30:18<2:26:27,  6.61s/it] 15%|█▌        | 238/1566 [30:24<2:26:09,  6.60s/it] 15%|█▌        | 239/1566 [30:31<2:25:57,  6.60s/it] 15%|█▌        | 240/1566 [30:38<2:25:41,  6.59s/it]                                                     15%|█▌        | 240/1566 [30:38<2:25:41,  6.59s/it] 15%|█▌        | 241/1566 [30:44<2:25:35,  6.59s/it] 15%|█▌        | 242/1566 [30:51<2:26:51,  6.66s/it] 16%|█▌        | 243/1566 [30:58<2:26:21,  6.64s/it] 16%|█▌        | 244/1566 [31:04<2:25:55,  6.62s/it] 16%|█▌        | 245/1566 [31:11<2:25:29,  6.61s/it] 16%|█▌        | 246/1566 [31:17<2:25:09,  6.60s/it] 16%|█▌        | 247/1566 [31:24<2:24:59,  6.60s/it] 16%|█▌        | 248/1566 [31:30<2:24:46,  6.59s/it] 16%|█▌        | 249/1566 [31:37<2:24:32,  6.59s/it] 16%|█▌        | 250/1566 [31:44<2:24:39,  6.60s/it]                                                     16%|█▌        | 250/1566 [31:44<2:24:39,  6.60s/it] 16%|█▌        | 251/1566 [31:50<2:24:49,  6.61s/it] 16%|█▌        | 252/1566 [31:57<2:24:54,  6.62s/it] 16%|█▌        | 253/1566 [32:04<2:24:41,  6.61s/it] 16%|█▌        | 254/1566 [32:10<2:24:24,  6.60s/it] 16%|█▋        | 255/1566 [32:17<2:24:25,  6.61s/it] 16%|█▋        | 256/1566 [32:23<2:24:07,  6.60s/it] 16%|█▋        | 257/1566 [32:30<2:24:23,  6.62s/it] 16%|█▋        | 258/1566 [32:37<2:23:57,  6.60s/it] 17%|█▋        | 259/1566 [32:43<2:23:38,  6.59s/it] 17%|█▋        | 260/1566 [32:50<2:23:35,  6.60s/it]                                                     17%|█▋        | 260/1566 [32:50<2:23:35,  6.60s/it] 17%|█▋        | 261/1566 [32:56<2:23:16,  6.59s/it] 17%|█▋        | 262/1566 [33:03<2:23:13,  6.59s/it] 17%|█▋        | 263/1566 [33:10<2:23:17,  6.60s/it] 17%|█▋        | 264/1566 [33:16<2:22:51,  6.58s/it] 17%|█▋        | 265/1566 [33:23<2:23:55,  6.64s/it] 17%|█▋        | 266/1566 [33:29<2:23:15,  6.61s/it] 17%|█▋        | 267/1566 [33:36<2:22:48,  6.60s/it] 17%|█▋        | 268/1566 [33:43<2:22:41,  6.60s/it] 17%|█▋        | 269/1566 [33:49<2:22:21,  6.59s/it] 17%|█▋        | 270/1566 [33:56<2:22:05,  6.58s/it]                                                     17%|█▋        | 270/1566 [33:56<2:22:05,  6.58s/it] 17%|█▋        | 271/1566 [34:02<2:22:02,  6.58s/it] 17%|█▋        | 272/1566 [34:09<2:21:48,  6.57s/it] 17%|█▋        | 273/1566 [34:15<2:21:23,  6.56s/it] 17%|█▋        | 274/1566 [34:22<2:21:06,  6.55s/it] 18%|█▊        | 275/1566 [34:29<2:21:24,  6.57s/it] 18%|█▊        | 276/1566 [34:35<2:21:08,  6.56s/it] 18%|█▊        | 277/1566 [34:42<2:21:06,  6.57s/it] 18%|█▊        | 278/1566 [34:48<2:20:45,  6.56s/it] 18%|█▊        | 279/1566 [34:55<2:20:50,  6.57s/it] 18%|█▊        | 280/1566 [35:01<2:20:45,  6.57s/it]                                                     18%|█▊        | 280/1566 [35:01<2:20:45,  6.57s/it] 18%|█▊        | 281/1566 [35:08<2:20:34,  6.56s/it] 18%|█▊        | 282/1566 [35:14<2:20:24,  6.56s/it] 18%|█▊        | 283/1566 [35:21<2:20:11,  6.56s/it] 18%|█▊        | 284/1566 [35:28<2:20:03,  6.56s/it] 18%|█▊        | 285/1566 [35:34<2:19:54,  6.55s/it] 18%|█▊        | 286/1566 [35:41<2:19:58,  6.56s/it] 18%|█▊        | 287/1566 [35:47<2:19:57,  6.57s/it] 18%|█▊        | 288/1566 [35:54<2:21:18,  6.63s/it] 18%|█▊        | 289/1566 [36:01<2:20:50,  6.62s/it] 19%|█▊        | 290/1566 [36:07<2:20:19,  6.60s/it]                                                     19%|█▊        | 290/1566 [36:07<2:20:19,  6.60s/it] 19%|█▊        | 291/1566 [36:14<2:19:57,  6.59s/it] 19%|█▊        | 292/1566 [36:20<2:19:39,  6.58s/it] 19%|█▊        | 293/1566 [36:27<2:19:30,  6.58s/it] 19%|█▉        | 294/1566 [36:33<2:19:14,  6.57s/it] 19%|█▉        | 295/1566 [36:40<2:19:01,  6.56s/it] 19%|█▉        | 296/1566 [36:47<2:18:56,  6.56s/it] 19%|█▉        | 297/1566 [36:53<2:18:48,  6.56s/it] 19%|█▉        | 298/1566 [37:00<2:18:48,  6.57s/it] 19%|█▉        | 299/1566 [37:06<2:18:35,  6.56s/it] 19%|█▉        | 300/1566 [37:13<2:18:23,  6.56s/it]                                                     19%|█▉        | 300/1566 [37:13<2:18:23,  6.56s/it] 19%|█▉        | 301/1566 [37:19<2:18:17,  6.56s/it] 19%|█▉        | 302/1566 [37:26<2:18:03,  6.55s/it] 19%|█▉        | 303/1566 [37:32<2:18:07,  6.56s/it] 19%|█▉        | 304/1566 [37:39<2:18:08,  6.57s/it] 19%|█▉        | 305/1566 [37:46<2:17:59,  6.57s/it] 20%|█▉        | 306/1566 [37:52<2:18:04,  6.57s/it] 20%|█▉        | 307/1566 [37:59<2:17:56,  6.57s/it] 20%|█▉        | 308/1566 [38:05<2:17:47,  6.57s/it] 20%|█▉        | 309/1566 [38:12<2:17:39,  6.57s/it] 20%|█▉        | 310/1566 [38:19<2:18:40,  6.62s/it]                                                     20%|█▉        | 310/1566 [38:19<2:18:40,  6.62s/it] 20%|█▉        | 311/1566 [38:25<2:18:13,  6.61s/it] 20%|█▉        | 312/1566 [38:32<2:17:50,  6.59s/it] 20%|█▉        | 313/1566 [38:38<2:17:26,  6.58s/it] 20%|██        | 314/1566 [38:45<2:17:29,  6.59s/it] 20%|██        | 315/1566 [38:51<2:17:15,  6.58s/it] 20%|██        | 316/1566 [38:58<2:17:17,  6.59s/it] 20%|██        | 317/1566 [39:05<2:17:01,  6.58s/it] 20%|██        | 318/1566 [39:11<2:16:50,  6.58s/it] 20%|██        | 319/1566 [39:18<2:16:47,  6.58s/it] 20%|██        | 320/1566 [39:24<2:16:28,  6.57s/it]                                                     20%|██        | 320/1566 [39:24<2:16:28,  6.57s/it] 20%|██        | 321/1566 [39:31<2:16:33,  6.58s/it] 21%|██        | 322/1566 [39:38<2:16:33,  6.59s/it] 21%|██        | 323/1566 [39:44<2:16:19,  6.58s/it] 21%|██        | 324/1566 [39:51<2:16:03,  6.57s/it] 21%|██        | 325/1566 [39:57<2:16:02,  6.58s/it] 21%|██        | 326/1566 [40:04<2:16:03,  6.58s/it] 21%|██        | 327/1566 [40:10<2:15:52,  6.58s/it] 21%|██        | 328/1566 [40:17<2:15:46,  6.58s/it] 21%|██        | 329/1566 [40:24<2:15:31,  6.57s/it] 21%|██        | 330/1566 [40:30<2:15:15,  6.57s/it]                                                     21%|██        | 330/1566 [40:30<2:15:15,  6.57s/it] 21%|██        | 331/1566 [40:37<2:15:10,  6.57s/it] 21%|██        | 332/1566 [40:43<2:15:05,  6.57s/it] 21%|██▏       | 333/1566 [40:50<2:16:12,  6.63s/it] 21%|██▏       | 334/1566 [40:57<2:16:04,  6.63s/it] 21%|██▏       | 335/1566 [41:03<2:15:38,  6.61s/it] 21%|██▏       | 336/1566 [41:10<2:15:26,  6.61s/it] 22%|██▏       | 337/1566 [41:16<2:15:06,  6.60s/it] 22%|██▏       | 338/1566 [41:23<2:14:51,  6.59s/it] 22%|██▏       | 339/1566 [41:30<2:14:36,  6.58s/it] 22%|██▏       | 340/1566 [41:36<2:14:32,  6.58s/it]                                                     22%|██▏       | 340/1566 [41:36<2:14:32,  6.58s/it] 22%|██▏       | 341/1566 [41:43<2:14:24,  6.58s/it] 22%|██▏       | 342/1566 [41:49<2:14:26,  6.59s/it] 22%|██▏       | 343/1566 [41:56<2:14:05,  6.58s/it] 22%|██▏       | 344/1566 [42:02<2:13:58,  6.58s/it] 22%|██▏       | 345/1566 [42:09<2:13:58,  6.58s/it] 22%|██▏       | 346/1566 [42:16<2:14:20,  6.61s/it] 22%|██▏       | 347/1566 [42:22<2:14:23,  6.61s/it] 22%|██▏       | 348/1566 [42:29<2:13:44,  6.59s/it] 22%|██▏       | 349/1566 [42:35<2:13:22,  6.58s/it] 22%|██▏       | 350/1566 [42:42<2:13:27,  6.58s/it]                                                     22%|██▏       | 350/1566 [42:42<2:13:27,  6.58s/it] 22%|██▏       | 351/1566 [42:49<2:12:57,  6.57s/it] 22%|██▏       | 352/1566 [42:55<2:12:55,  6.57s/it] 23%|██▎       | 353/1566 [43:02<2:12:52,  6.57s/it] 23%|██▎       | 354/1566 [43:08<2:12:55,  6.58s/it] 23%|██▎       | 355/1566 [43:15<2:13:11,  6.60s/it] 23%|██▎       | 356/1566 [43:22<2:14:21,  6.66s/it] 23%|██▎       | 357/1566 [43:28<2:14:07,  6.66s/it] 23%|██▎       | 358/1566 [43:35<2:13:39,  6.64s/it] 23%|██▎       | 359/1566 [43:42<2:15:26,  6.73s/it] 23%|██▎       | 360/1566 [43:49<2:14:31,  6.69s/it]                                                     23%|██▎       | 360/1566 [43:49<2:14:31,  6.69s/it] 23%|██▎       | 361/1566 [43:55<2:13:47,  6.66s/it] 23%|██▎       | 362/1566 [44:02<2:13:11,  6.64s/it] 23%|██▎       | 363/1566 [44:08<2:12:48,  6.62s/it] 23%|██▎       | 364/1566 [44:15<2:12:30,  6.61s/it] 23%|██▎       | 365/1566 [44:22<2:13:10,  6.65s/it] 23%|██▎       | 366/1566 [44:28<2:12:35,  6.63s/it] 23%|██▎       | 367/1566 [44:35<2:12:08,  6.61s/it] 23%|██▎       | 368/1566 [44:41<2:11:52,  6.60s/it] 24%|██▎       | 369/1566 [44:48<2:11:32,  6.59s/it] 24%|██▎       | 370/1566 [44:54<2:11:06,  6.58s/it]                                                     24%|██▎       | 370/1566 [44:54<2:11:06,  6.58s/it] 24%|██▎       | 371/1566 [45:01<2:10:53,  6.57s/it] 24%|██▍       | 372/1566 [45:08<2:10:53,  6.58s/it] 24%|██▍       | 373/1566 [45:14<2:10:41,  6.57s/it] 24%|██▍       | 374/1566 [45:21<2:10:30,  6.57s/it] 24%|██▍       | 375/1566 [45:27<2:10:19,  6.57s/it] 24%|██▍       | 376/1566 [45:34<2:10:13,  6.57s/it] 24%|██▍       | 377/1566 [45:40<2:09:58,  6.56s/it] 24%|██▍       | 378/1566 [45:47<2:10:59,  6.62s/it] 24%|██▍       | 379/1566 [45:54<2:10:35,  6.60s/it] 24%|██▍       | 380/1566 [46:00<2:10:14,  6.59s/it]                                                     24%|██▍       | 380/1566 [46:00<2:10:14,  6.59s/it] 24%|██▍       | 381/1566 [46:07<2:10:00,  6.58s/it] 24%|██▍       | 382/1566 [46:13<2:09:43,  6.57s/it] 24%|██▍       | 383/1566 [46:20<2:09:40,  6.58s/it] 25%|██▍       | 384/1566 [46:27<2:09:23,  6.57s/it] 25%|██▍       | 385/1566 [46:33<2:09:00,  6.55s/it] 25%|██▍       | 386/1566 [46:40<2:09:04,  6.56s/it] 25%|██▍       | 387/1566 [46:46<2:08:54,  6.56s/it] 25%|██▍       | 388/1566 [46:53<2:08:50,  6.56s/it] 25%|██▍       | 389/1566 [46:59<2:08:37,  6.56s/it] 25%|██▍       | 390/1566 [47:06<2:08:25,  6.55s/it]                                                     25%|██▍       | 390/1566 [47:06<2:08:25,  6.55s/it] 25%|██▍       | 391/1566 [47:12<2:08:32,  6.56s/it] 25%|██▌       | 392/1566 [47:19<2:08:32,  6.57s/it] 25%|██▌       | 393/1566 [47:26<2:08:17,  6.56s/it] 25%|██▌       | 394/1566 [47:32<2:08:11,  6.56s/it] 25%|██▌       | 395/1566 [47:39<2:07:57,  6.56s/it] 25%|██▌       | 396/1566 [47:45<2:07:55,  6.56s/it] 25%|██▌       | 397/1566 [47:52<2:07:53,  6.56s/it] 25%|██▌       | 398/1566 [47:58<2:07:50,  6.57s/it] 25%|██▌       | 399/1566 [48:05<2:07:35,  6.56s/it] 26%|██▌       | 400/1566 [48:12<2:07:25,  6.56s/it]                                                     26%|██▌       | 400/1566 [48:12<2:07:25,  6.56s/it][INFO|trainer.py:4643] 2026-02-06 15:32:10,028 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4645] 2026-02-06 15:32:10,028 >>   Num examples = 1163
+[INFO|trainer.py:4648] 2026-02-06 15:32:10,028 >>   Batch size = 4
+{'eval_loss': 0.5330479741096497, 'eval_runtime': 255.0857, 'eval_samples_per_second': 4.559, 'eval_steps_per_second': 1.141, 'epoch': 0.38}
+{'loss': 0.5076, 'grad_norm': 0.6405141353607178, 'learning_rate': 9.812598625269185e-05, 'epoch': 0.4}
+{'loss': 0.5229, 'grad_norm': 0.33414363861083984, 'learning_rate': 9.78287722194853e-05, 'epoch': 0.42}
+{'loss': 0.5142, 'grad_norm': 0.5160984396934509, 'learning_rate': 9.751021049631778e-05, 'epoch': 0.44}
+{'loss': 0.4914, 'grad_norm': 0.7300313711166382, 'learning_rate': 9.717044326866854e-05, 'epoch': 0.46}
+{'loss': 0.5123, 'grad_norm': 0.38958027958869934, 'learning_rate': 9.680962218679113e-05, 'epoch': 0.48}
+{'loss': 0.5065, 'grad_norm': 0.5144897699356079, 'learning_rate': 9.642790829802652e-05, 'epoch': 0.5}
+{'loss': 0.5128, 'grad_norm': 0.41982054710388184, 'learning_rate': 9.602547197492186e-05, 'epoch': 0.52}
+{'loss': 0.4969, 'grad_norm': 0.4632357656955719, 'learning_rate': 9.560249283918724e-05, 'epoch': 0.54}
+{'loss': 0.4914, 'grad_norm': 0.4045010805130005, 'learning_rate': 9.515915968152389e-05, 'epoch': 0.56}
+{'loss': 0.5045, 'grad_norm': 0.41705000400543213, 'learning_rate': 9.469567037736038e-05, 'epoch': 0.57}
+{'loss': 0.4984, 'grad_norm': 0.4608256220817566, 'learning_rate': 9.42122317985336e-05, 'epoch': 0.59}
+{'loss': 0.5027, 'grad_norm': 0.4680224061012268, 'learning_rate': 9.370905972095452e-05, 'epoch': 0.61}
+{'loss': 0.4879, 'grad_norm': 0.4254876971244812, 'learning_rate': 9.318637872829966e-05, 'epoch': 0.63}
+{'loss': 0.502, 'grad_norm': 0.6344121098518372, 'learning_rate': 9.26444221117714e-05, 'epoch': 0.65}
+{'loss': 0.4911, 'grad_norm': 0.546730637550354, 'learning_rate': 9.20834317659718e-05, 'epoch': 0.67}
+{'loss': 0.4896, 'grad_norm': 0.5107540488243103, 'learning_rate': 9.150365808093635e-05, 'epoch': 0.69}
+{'loss': 0.4962, 'grad_norm': 0.40042948722839355, 'learning_rate': 9.090535983037593e-05, 'epoch': 0.71}
+{'loss': 0.4922, 'grad_norm': 0.49076390266418457, 'learning_rate': 9.028880405617696e-05, 'epoch': 0.73}
+{'loss': 0.4911, 'grad_norm': 0.4435787498950958, 'learning_rate': 8.965426594921094e-05, 'epoch': 0.75}
+{'loss': 0.4947, 'grad_norm': 0.45872148871421814, 'learning_rate': 8.900202872650705e-05, 'epoch': 0.77}
+
+  0%|          | 0/291 [00:00<?, ?it/s][A
+  1%|          | 2/291 [00:01<02:32,  1.89it/s][A
+  1%|          | 3/291 [00:01<03:12,  1.49it/s][A
+  1%|▏         | 4/291 [00:02<03:33,  1.34it/s][A
+  2%|▏         | 5/291 [00:03<03:45,  1.27it/s][A
+  2%|▏         | 6/291 [00:04<03:52,  1.22it/s][A
+  2%|▏         | 7/291 [00:05<03:56,  1.20it/s][A
+  3%|▎         | 8/291 [00:06<03:59,  1.18it/s][A
+  3%|▎         | 9/291 [00:07<04:00,  1.17it/s][A
+  3%|▎         | 10/291 [00:08<04:02,  1.16it/s][A
+  4%|▍         | 11/291 [00:08<04:01,  1.16it/s][A
+  4%|▍         | 12/291 [00:09<04:01,  1.15it/s][A
+  4%|▍         | 13/291 [00:10<04:01,  1.15it/s][A
+  5%|▍         | 14/291 [00:11<04:00,  1.15it/s][A
+  5%|▌         | 15/291 [00:12<03:59,  1.15it/s][A
+  5%|▌         | 16/291 [00:13<03:58,  1.15it/s][A
+  6%|▌         | 17/291 [00:14<03:57,  1.15it/s][A
+  6%|▌         | 18/291 [00:14<03:56,  1.15it/s][A
+  7%|▋         | 19/291 [00:15<03:56,  1.15it/s][A
+  7%|▋         | 20/291 [00:16<03:55,  1.15it/s][A
+  7%|▋         | 21/291 [00:17<03:54,  1.15it/s][A
+  8%|▊         | 22/291 [00:18<03:54,  1.15it/s][A
+  8%|▊         | 23/291 [00:19<03:54,  1.14it/s][A
+  8%|▊         | 24/291 [00:20<03:53,  1.14it/s][A
+  9%|▊         | 25/291 [00:21<03:52,  1.14it/s][A
+  9%|▉         | 26/291 [00:21<03:51,  1.14it/s][A
+  9%|▉         | 27/291 [00:22<03:51,  1.14it/s][A
+ 10%|▉         | 28/291 [00:23<03:49,  1.15it/s][A
+ 10%|▉         | 29/291 [00:24<03:48,  1.14it/s][A
+ 10%|█         | 30/291 [00:25<03:47,  1.15it/s][A
+ 11%|█         | 31/291 [00:26<03:46,  1.15it/s][A
+ 11%|█         | 32/291 [00:27<03:46,  1.15it/s][A
+ 11%|█▏        | 33/291 [00:28<03:44,  1.15it/s][A
+ 12%|█▏        | 34/291 [00:28<03:43,  1.15it/s][A
+ 12%|█▏        | 35/291 [00:29<03:42,  1.15it/s][A
+ 12%|█▏        | 36/291 [00:30<03:42,  1.15it/s][A
+ 13%|█▎        | 37/291 [00:31<03:41,  1.15it/s][A
+ 13%|█▎        | 38/291 [00:32<03:39,  1.15it/s][A
+ 13%|█▎        | 39/291 [00:33<03:39,  1.15it/s][A
+ 14%|█▎        | 40/291 [00:34<03:38,  1.15it/s][A
+ 14%|█▍        | 41/291 [00:35<03:37,  1.15it/s][A
+ 14%|█▍        | 42/291 [00:35<03:35,  1.15it/s][A
+ 15%|█▍        | 43/291 [00:36<03:34,  1.15it/s][A
+ 15%|█▌        | 44/291 [00:37<03:34,  1.15it/s][A
+ 15%|█▌        | 45/291 [00:38<03:34,  1.15it/s][A
+ 16%|█▌        | 46/291 [00:39<03:33,  1.15it/s][A
+ 16%|█▌        | 47/291 [00:40<03:32,  1.15it/s][A
+ 16%|█▋        | 48/291 [00:41<03:31,  1.15it/s][A
+ 17%|█▋        | 49/291 [00:41<03:31,  1.15it/s][A
+ 17%|█▋        | 50/291 [00:42<03:30,  1.15it/s][A
+ 18%|█▊        | 51/291 [00:43<03:28,  1.15it/s][A
+ 18%|█▊        | 52/291 [00:44<03:28,  1.15it/s][A
+ 18%|█▊        | 53/291 [00:45<03:27,  1.14it/s][A
+ 19%|█▊        | 54/291 [00:46<03:26,  1.15it/s][A
+ 19%|█▉        | 55/291 [00:47<03:26,  1.15it/s][A
+ 19%|█▉        | 56/291 [00:48<03:25,  1.15it/s][A
+ 20%|█▉        | 57/291 [00:48<03:23,  1.15it/s][A
+ 20%|█▉        | 58/291 [00:49<03:22,  1.15it/s][A
+ 20%|██        | 59/291 [00:50<03:22,  1.15it/s][A
+ 21%|██        | 60/291 [00:51<03:21,  1.15it/s][A
+ 21%|██        | 61/291 [00:52<03:20,  1.15it/s][A
+ 21%|██▏       | 62/291 [00:53<03:19,  1.15it/s][A
+ 22%|██▏       | 63/291 [00:54<03:18,  1.15it/s][A
+ 22%|██▏       | 64/291 [00:55<03:17,  1.15it/s][A
+ 22%|██▏       | 65/291 [00:55<03:17,  1.15it/s][A
+ 23%|██▎       | 66/291 [00:56<03:16,  1.15it/s][A
+ 23%|██▎       | 67/291 [00:57<03:15,  1.15it/s][A
+ 23%|██▎       | 68/291 [00:58<03:14,  1.14it/s][A
+ 24%|██▎       | 69/291 [00:59<03:13,  1.15it/s][A
+ 24%|██▍       | 70/291 [01:00<03:12,  1.15it/s][A
+ 24%|██▍       | 71/291 [01:01<03:10,  1.15it/s][A
+ 25%|██▍       | 72/291 [01:02<03:09,  1.16it/s][A
+ 25%|██▌       | 73/291 [01:02<03:09,  1.15it/s][A
+ 25%|██▌       | 74/291 [01:03<03:08,  1.15it/s][A
+ 26%|██▌       | 75/291 [01:04<03:07,  1.15it/s][A
+ 26%|██▌       | 76/291 [01:05<03:06,  1.15it/s][A
+ 26%|██▋       | 77/291 [01:06<03:05,  1.15it/s][A
+ 27%|██▋       | 78/291 [01:07<03:04,  1.15it/s][A
+ 27%|██▋       | 79/291 [01:08<03:03,  1.15it/s][A
+ 27%|██▋       | 80/291 [01:08<03:03,  1.15it/s][A
+ 28%|██▊       | 81/291 [01:09<03:02,  1.15it/s][A
+ 28%|██▊       | 82/291 [01:10<03:01,  1.15it/s][A
+ 29%|██▊       | 83/291 [01:11<03:00,  1.15it/s][A
+ 29%|██▉       | 84/291 [01:12<03:00,  1.15it/s][A
+ 29%|██▉       | 85/291 [01:13<03:00,  1.14it/s][A
+ 30%|██▉       | 86/291 [01:14<02:58,  1.15it/s][A
+ 30%|██▉       | 87/291 [01:15<02:58,  1.15it/s][A
+ 30%|███       | 88/291 [01:15<02:57,  1.15it/s][A
+ 31%|███       | 89/291 [01:16<02:56,  1.15it/s][A
+ 31%|███       | 90/291 [01:17<02:55,  1.15it/s][A
+ 31%|███▏      | 91/291 [01:18<02:54,  1.15it/s][A
+ 32%|███▏      | 92/291 [01:19<02:53,  1.15it/s][A
+ 32%|███▏      | 93/291 [01:20<02:52,  1.14it/s][A
+ 32%|███▏      | 94/291 [01:21<02:51,  1.15it/s][A
+ 33%|███▎      | 95/291 [01:22<03:01,  1.08it/s][A
+ 33%|███▎      | 96/291 [01:23<02:57,  1.10it/s][A
+ 33%|███▎      | 97/291 [01:23<02:54,  1.11it/s][A
+ 34%|███▎      | 98/291 [01:24<02:52,  1.12it/s][A
+ 34%|███▍      | 99/291 [01:25<02:50,  1.13it/s][A
+ 34%|███▍      | 100/291 [01:26<02:48,  1.13it/s][A
+ 35%|███▍      | 101/291 [01:27<02:46,  1.14it/s][A
+ 35%|███▌      | 102/291 [01:28<02:45,  1.14it/s][A
+ 35%|███▌      | 103/291 [01:29<02:44,  1.14it/s][A
+ 36%|███▌      | 104/291 [01:30<02:43,  1.14it/s][A
+ 36%|███▌      | 105/291 [01:30<02:43,  1.14it/s][A
+ 36%|███▋      | 106/291 [01:31<02:41,  1.14it/s][A
+ 37%|███▋      | 107/291 [01:32<02:40,  1.14it/s][A
+ 37%|███▋      | 108/291 [01:33<02:39,  1.14it/s][A
+ 37%|███▋      | 109/291 [01:34<02:39,  1.14it/s][A
+ 38%|███▊      | 110/291 [01:35<02:38,  1.14it/s][A
+ 38%|███▊      | 111/291 [01:36<02:37,  1.14it/s][A
+ 38%|███▊      | 112/291 [01:37<02:36,  1.14it/s][A
+ 39%|███▉      | 113/291 [01:37<02:35,  1.15it/s][A
+ 39%|███▉      | 114/291 [01:38<02:34,  1.15it/s][A
+ 40%|███▉      | 115/291 [01:39<02:33,  1.15it/s][A
+ 40%|███▉      | 116/291 [01:40<02:32,  1.15it/s][A
+ 40%|████      | 117/291 [01:41<02:31,  1.15it/s][A
+ 41%|████      | 118/291 [01:42<02:30,  1.15it/s][A
+ 41%|████      | 119/291 [01:43<02:29,  1.15it/s][A
+ 41%|████      | 120/291 [01:44<02:28,  1.15it/s][A
+ 42%|████▏     | 121/291 [01:44<02:28,  1.15it/s][A
+ 42%|████▏     | 122/291 [01:45<02:27,  1.15it/s][A
+ 42%|████▏     | 123/291 [01:46<02:26,  1.14it/s][A
+ 43%|████▎     | 124/291 [01:47<02:26,  1.14it/s][A
+ 43%|████▎     | 125/291 [01:48<02:25,  1.14it/s][A
+ 43%|████▎     | 126/291 [01:49<02:24,  1.14it/s][A
+ 44%|████▎     | 127/291 [01:50<02:23,  1.14it/s][A
+ 44%|████▍     | 128/291 [01:51<02:22,  1.14it/s][A
+ 44%|████▍     | 129/291 [01:51<02:21,  1.14it/s][A
+ 45%|████▍     | 130/291 [01:52<02:20,  1.14it/s][A
+ 45%|████▌     | 131/291 [01:53<02:19,  1.14it/s][A
+ 45%|████▌     | 132/291 [01:54<02:18,  1.15it/s][A
+ 46%|████▌     | 133/291 [01:55<02:17,  1.15it/s][A
+ 46%|████▌     | 134/291 [01:56<02:17,  1.14it/s][A
+ 46%|████▋     | 135/291 [01:57<02:16,  1.15it/s][A
+ 47%|████▋     | 136/291 [01:58<02:15,  1.15it/s][A
+ 47%|████▋     | 137/291 [01:58<02:14,  1.14it/s][A
+ 47%|████▋     | 138/291 [01:59<02:13,  1.14it/s][A
+ 48%|████▊     | 139/291 [02:00<02:12,  1.14it/s][A
+ 48%|████▊     | 140/291 [02:01<02:11,  1.15it/s][A
+ 48%|████▊     | 141/291 [02:02<02:10,  1.15it/s][A
+ 49%|████▉     | 142/291 [02:03<02:10,  1.14it/s][A
+ 49%|████▉     | 143/291 [02:04<02:08,  1.15it/s][A
+ 49%|████▉     | 144/291 [02:05<02:07,  1.15it/s][A
+ 50%|████▉     | 145/291 [02:05<02:06,  1.15it/s][A
+ 50%|█████     | 146/291 [02:06<02:05,  1.15it/s][A
+ 51%|█████     | 147/291 [02:07<02:05,  1.15it/s][A
+ 51%|█████     | 148/291 [02:08<02:04,  1.15it/s][A
+ 51%|█████     | 149/291 [02:09<02:03,  1.15it/s][A
+ 52%|█████▏    | 150/291 [02:10<02:02,  1.15it/s][A
+ 52%|█████▏    | 151/291 [02:11<02:01,  1.15it/s][A
+ 52%|█████▏    | 152/291 [02:11<02:01,  1.14it/s][A
+ 53%|█████▎    | 153/291 [02:12<02:00,  1.14it/s][A
+ 53%|█████▎    | 154/291 [02:13<01:59,  1.14it/s][A
+ 53%|█████▎    | 155/291 [02:14<01:58,  1.15it/s][A
+ 54%|█████▎    | 156/291 [02:15<01:57,  1.15it/s][A
+ 54%|█████▍    | 157/291 [02:16<01:56,  1.15it/s][A
+ 54%|█████▍    | 158/291 [02:17<01:55,  1.15it/s][A
+ 55%|█████▍    | 159/291 [02:18<01:54,  1.15it/s][A
+ 55%|█████▍    | 160/291 [02:18<01:53,  1.15it/s][A
+ 55%|█████▌    | 161/291 [02:19<01:53,  1.15it/s][A
+ 56%|█████▌    | 162/291 [02:20<01:52,  1.15it/s][A
+ 56%|█████▌    | 163/291 [02:21<01:51,  1.14it/s][A
+ 56%|█████▋    | 164/291 [02:22<01:50,  1.14it/s][A
+ 57%|█████▋    | 165/291 [02:23<01:50,  1.14it/s][A
+ 57%|█████▋    | 166/291 [02:24<01:49,  1.14it/s][A
+ 57%|█████▋    | 167/291 [02:25<01:48,  1.15it/s][A
+ 58%|█████▊    | 168/291 [02:25<01:47,  1.15it/s][A
+ 58%|█████▊    | 169/291 [02:26<01:46,  1.15it/s][A
+ 58%|█████▊    | 170/291 [02:27<01:45,  1.15it/s][A
+ 59%|█████▉    | 171/291 [02:28<01:44,  1.15it/s][A
+ 59%|█████▉    | 172/291 [02:29<01:43,  1.15it/s][A
+ 59%|█████▉    | 173/291 [02:30<01:43,  1.15it/s][A
+ 60%|█████▉    | 174/291 [02:31<01:42,  1.14it/s][A
+ 60%|██████    | 175/291 [02:32<01:42,  1.14it/s][A
+ 60%|██████    | 176/291 [02:32<01:41,  1.13it/s][A
+ 61%|██████    | 177/291 [02:33<01:40,  1.13it/s][A
+ 61%|██████    | 178/291 [02:34<01:39,  1.13it/s][A
+ 62%|██████▏   | 179/291 [02:35<01:39,  1.13it/s][A
+ 62%|██████▏   | 180/291 [02:36<01:38,  1.13it/s][A
+ 62%|██████▏   | 181/291 [02:37<01:37,  1.13it/s][A
+ 63%|██████▎   | 182/291 [02:38<01:36,  1.13it/s][A
+ 63%|██████▎   | 183/291 [02:39<01:36,  1.12it/s][A
+ 63%|██████▎   | 184/291 [02:40<01:35,  1.12it/s][A
+ 64%|██████▎   | 185/291 [02:40<01:33,  1.13it/s][A
+ 64%|██████▍   | 186/291 [02:42<01:39,  1.06it/s][A
+ 64%|██████▍   | 187/291 [02:42<01:36,  1.08it/s][A
+ 65%|██████▍   | 188/291 [02:43<01:34,  1.09it/s][A
+ 65%|██████▍   | 189/291 [02:44<01:32,  1.10it/s][A
+ 65%|██████▌   | 190/291 [02:45<01:31,  1.11it/s][A
+ 66%|██████▌   | 191/291 [02:46<01:29,  1.12it/s][A
+ 66%|██████▌   | 192/291 [02:47<01:28,  1.12it/s][A
+ 66%|██████▋   | 193/291 [02:48<01:27,  1.12it/s][A
+ 67%|██████▋   | 194/291 [02:49<01:26,  1.13it/s][A
+ 67%|██████▋   | 195/291 [02:49<01:25,  1.13it/s][A
+ 67%|██████▋   | 196/291 [02:50<01:23,  1.13it/s][A
+ 68%|██████▊   | 197/291 [02:51<01:22,  1.13it/s][A
+ 68%|██████▊   | 198/291 [02:52<01:22,  1.13it/s][A
+ 68%|██████▊   | 199/291 [02:53<01:21,  1.13it/s][A
+ 69%|██████▊   | 200/291 [02:54<01:20,  1.13it/s][A
+ 69%|██████▉   | 201/291 [02:55<01:19,  1.13it/s][A
+ 69%|██████▉   | 202/291 [02:56<01:19,  1.13it/s][A
+ 70%|██████▉   | 203/291 [02:57<01:18,  1.13it/s][A
+ 70%|███████   | 204/291 [02:57<01:16,  1.13it/s][A
+ 70%|███████   | 205/291 [02:58<01:15,  1.14it/s][A
+ 71%|███████   | 206/291 [02:59<01:14,  1.14it/s][A
+ 71%|███████   | 207/291 [03:00<01:14,  1.13it/s][A
+ 71%|███████▏  | 208/291 [03:01<01:12,  1.14it/s][A
+ 72%|███████▏  | 209/291 [03:02<01:12,  1.14it/s][A
+ 72%|███████▏  | 210/291 [03:03<01:10,  1.14it/s][A
+ 73%|███████▎  | 211/291 [03:04<01:10,  1.14it/s][A
+ 73%|███████▎  | 212/291 [03:04<01:09,  1.14it/s][A
+ 73%|███████▎  | 213/291 [03:05<01:08,  1.13it/s][A
+ 74%|███████▎  | 214/291 [03:06<01:07,  1.14it/s][A
+ 74%|███████▍  | 215/291 [03:07<01:06,  1.13it/s][A
+ 74%|███████▍  | 216/291 [03:08<01:06,  1.13it/s][A
+ 75%|███████▍  | 217/291 [03:09<01:05,  1.14it/s][A
+ 75%|███████▍  | 218/291 [03:10<01:04,  1.14it/s][A
+ 75%|███████▌  | 219/291 [03:11<01:03,  1.13it/s][A
+ 76%|███████▌  | 220/291 [03:12<01:02,  1.13it/s][A
+ 76%|███████▌  | 221/291 [03:12<01:01,  1.13it/s][A
+ 76%|███████▋  | 222/291 [03:13<01:00,  1.13it/s][A
+ 77%|███████▋  | 223/291 [03:14<01:00,  1.13it/s][A
+ 77%|███████▋  | 224/291 [03:15<00:59,  1.13it/s][A
+ 77%|███████▋  | 225/291 [03:16<00:58,  1.13it/s][A
+ 78%|███████▊  | 226/291 [03:17<00:57,  1.13it/s][A
+ 78%|███████▊  | 227/291 [03:18<00:56,  1.14it/s][A
+ 78%|███████▊  | 228/291 [03:19<00:55,  1.14it/s][A
+ 79%|███████▊  | 229/291 [03:19<00:54,  1.14it/s][A
+ 79%|███████▉  | 230/291 [03:20<00:53,  1.14it/s][A
+ 79%|███████▉  | 231/291 [03:21<00:55,  1.09it/s][A
+ 80%|███████▉  | 232/291 [03:22<00:55,  1.06it/s][A
+ 80%|████████  | 233/291 [03:23<00:56,  1.04it/s][A
+ 80%|████████  | 234/291 [03:24<00:55,  1.02it/s][A
+ 81%|████████  | 235/291 [03:25<00:55,  1.02it/s][A
+ 81%|████████  | 236/291 [03:26<00:54,  1.01it/s][A
+ 81%|████████▏ | 237/291 [03:27<00:51,  1.04it/s][A
+ 82%|████████▏ | 238/291 [03:28<00:49,  1.07it/s][A
+ 82%|████████▏ | 239/291 [03:29<00:47,  1.09it/s][A
+ 82%|████████▏ | 240/291 [03:30<00:46,  1.11it/s][A
+ 83%|████████▎ | 241/291 [03:31<00:44,  1.12it/s][A
+ 83%|████████▎ | 242/291 [03:32<00:43,  1.13it/s][A
+ 84%|████████▎ | 243/291 [03:33<00:42,  1.13it/s][A
+ 84%|████████▍ | 244/291 [03:33<00:41,  1.14it/s][A
+ 84%|████████▍ | 245/291 [03:34<00:40,  1.14it/s][A
+ 85%|████████▍ | 246/291 [03:35<00:39,  1.14it/s][A
+ 85%|████████▍ | 247/291 [03:36<00:38,  1.14it/s][A
+ 85%|████████▌ | 248/291 [03:37<00:37,  1.14it/s][A
+ 86%|████████▌ | 249/291 [03:38<00:36,  1.14it/s][A
+ 86%|████████▌ | 250/291 [03:39<00:35,  1.14it/s][A
+ 86%|████████▋ | 251/291 [03:40<00:35,  1.14it/s][A
+ 87%|████████▋ | 252/291 [03:40<00:34,  1.14it/s][A
+ 87%|████████▋ | 253/291 [03:41<00:33,  1.15it/s][A
+ 87%|████████▋ | 254/291 [03:42<00:32,  1.14it/s][A
+ 88%|████████▊ | 255/291 [03:43<00:31,  1.14it/s][A
+ 88%|████████▊ | 256/291 [03:44<00:30,  1.14it/s][A
+ 88%|████████▊ | 257/291 [03:45<00:29,  1.14it/s][A
+ 89%|████████▊ | 258/291 [03:46<00:28,  1.14it/s][A
+ 89%|████████▉ | 259/291 [03:47<00:28,  1.14it/s][A
+ 89%|████████▉ | 260/291 [03:47<00:27,  1.14it/s][A
+ 90%|████████▉ | 261/291 [03:48<00:26,  1.14it/s][A
+ 90%|█████████ | 262/291 [03:49<00:25,  1.14it/s][A
+ 90%|█████████ | 263/291 [03:50<00:24,  1.13it/s][A
+ 91%|█████████ | 264/291 [03:51<00:23,  1.13it/s][A
+ 91%|█████████ | 265/291 [03:52<00:22,  1.13it/s][A
+ 91%|█████████▏| 266/291 [03:53<00:22,  1.13it/s][A
+ 92%|█████████▏| 267/291 [03:54<00:21,  1.13it/s][A
+ 92%|█████████▏| 268/291 [03:54<00:20,  1.13it/s][A
+ 92%|█████████▏| 269/291 [03:55<00:19,  1.13it/s][A
+ 93%|█████████▎| 270/291 [03:56<00:18,  1.13it/s][A
+ 93%|█████████▎| 271/291 [03:57<00:17,  1.13it/s][A
+ 93%|█████████▎| 272/291 [03:58<00:16,  1.13it/s][A
+ 94%|█████████▍| 273/291 [03:59<00:15,  1.13it/s][A
+ 94%|█████████▍| 274/291 [04:00<00:15,  1.13it/s][A
+ 95%|█████████▍| 275/291 [04:01<00:14,  1.13it/s][A
+ 95%|█████████▍| 276/291 [04:02<00:13,  1.13it/s][A
+ 95%|█████████▌| 277/291 [04:03<00:13,  1.06it/s][A
+ 96%|█████████▌| 278/291 [04:04<00:12,  1.08it/s][A
+ 96%|█████████▌| 279/291 [04:04<00:11,  1.09it/s][A
+ 96%|█████████▌| 280/291 [04:05<00:10,  1.10it/s][A
+ 97%|█████████▋| 281/291 [04:06<00:08,  1.11it/s][A
+ 97%|█████████▋| 282/291 [04:07<00:08,  1.12it/s][A
+ 97%|█████████▋| 283/291 [04:08<00:07,  1.13it/s][A
+ 98%|█████████▊| 284/291 [04:09<00:06,  1.13it/s][A
+ 98%|█████████▊| 285/291 [04:10<00:05,  1.13it/s][A
+ 98%|█████████▊| 286/291 [04:11<00:04,  1.13it/s][A
+ 99%|█████████▊| 287/291 [04:11<00:03,  1.13it/s][A
+ 99%|█████████▉| 288/291 [04:12<00:02,  1.13it/s][A
+ 99%|█████████▉| 289/291 [04:13<00:01,  1.13it/s][A
+100%|█████████▉| 290/291 [04:14<00:00,  1.15it/s][A
+100%|██████████| 291/291 [04:15<00:00,  1.30it/s][A                                                    
+                                                 [A 26%|██▌       | 400/1566 [52:28<2:07:25,  6.56s/it]
+100%|██████████| 291/291 [04:15<00:00,  1.30it/s][A
+                                                 [A[INFO|trainer.py:4309] 2026-02-06 15:36:26,220 >> Saving model checkpoint to results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400
+[INFO|configuration_utils.py:765] 2026-02-06 15:36:26,370 >> loading configuration file config.json from cache at /home/ubuntu/.cache/huggingface/hub/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots/66285546d2b821cf421d4f5eb2576359d3770cd3/config.json
+[INFO|configuration_utils.py:839] 2026-02-06 15:36:26,373 >> Model config Qwen2_5_VLConfig {
+  "architectures": [
+    "Qwen2_5_VLForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 2048,
+  "image_token_id": 151655,
+  "initializer_range": 0.02,
+  "intermediate_size": 11008,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 70,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 2,
+  "rms_norm_eps": 1e-06,
+  "rope_scaling": {
+    "mrope_section": [
+      16,
+      24,
+      24
+    ],
+    "rope_type": "default",
+    "type": "default"
+  },
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "text_config": {
+    "architectures": [
+      "Qwen2_5_VLForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 151643,
+    "dtype": "bfloat16",
+    "eos_token_id": 151645,
+    "hidden_act": "silu",
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 11008,
+    "layer_types": [
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 128000,
+    "max_window_layers": 70,
+    "model_type": "qwen2_5_vl_text",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 2,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "sliding_window": null,
+    "tie_word_embeddings": true,
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vision_token_id": 151654,
+    "vocab_size": 151936
+  },
+  "transformers_version": "4.57.1",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "video_token_id": 151656,
+  "vision_config": {
+    "depth": 32,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "in_channels": 3,
+    "in_chans": 3,
+    "initializer_range": 0.02,
+    "intermediate_size": 3420,
+    "model_type": "qwen2_5_vl",
+    "num_heads": 16,
+    "out_hidden_size": 2048,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "temporal_patch_size": 2,
+    "tokens_per_second": 2,
+    "window_size": 112
+  },
+  "vision_end_token_id": 151653,
+  "vision_start_token_id": 151652,
+  "vision_token_id": 151654,
+  "vocab_size": 151936
+}
+
+[INFO|tokenization_utils_base.py:2421] 2026-02-06 15:36:26,599 >> chat template saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/chat_template.jinja
+[INFO|tokenization_utils_base.py:2590] 2026-02-06 15:36:26,600 >> tokenizer config file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2599] 2026-02-06 15:36:26,600 >> Special tokens file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/special_tokens_map.json
+[INFO|image_processing_base.py:253] 2026-02-06 15:36:26,933 >> Image processor saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2421] 2026-02-06 15:36:26,934 >> chat template saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/chat_template.jinja
+[INFO|tokenization_utils_base.py:2590] 2026-02-06 15:36:26,934 >> tokenizer config file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2599] 2026-02-06 15:36:26,935 >> Special tokens file saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/special_tokens_map.json
+[INFO|video_processing_utils.py:600] 2026-02-06 15:36:27,073 >> Video processor saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/video_preprocessor_config.json
+[INFO|processing_utils.py:814] 2026-02-06 15:36:27,073 >> chat template saved in results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400/chat_template.jinja
+ 26%|██▌       | 401/1566 [52:36<27:06:59, 83.79s/it] 26%|██▌       | 402/1566 [52:42<19:36:39, 60.65s/it] 26%|██▌       | 403/1566 [52:49<14:21:19, 44.44s/it] 26%|██▌       | 404/1566 [52:55<10:40:52, 33.09s/it] 26%|██▌       | 405/1566 [53:02<8:06:29, 25.14s/it]  26%|██▌       | 406/1566 [53:09<6:18:38, 19.58s/it] 26%|██▌       | 407/1566 [53:15<5:03:08, 15.69s/it] 26%|██▌       | 408/1566 [53:22<4:10:13, 12.97s/it] 26%|██▌       | 409/1566 [53:28<3:33:22, 11.07s/it] 26%|██▌       | 410/1566 [53:35<3:07:31,  9.73s/it]                                                     26%|██▌       | 410/1566 [53:35<3:07:31,  9.73s/it] 26%|██▌       | 411/1566 [53:42<2:49:13,  8.79s/it] 26%|██▋       | 412/1566 [53:48<2:36:27,  8.13s/it] 26%|██▋       | 413/1566 [53:55<2:27:40,  7.68s/it] 26%|██▋       | 414/1566 [54:02<2:21:24,  7.37s/it] 27%|██▋       | 415/1566 [54:08<2:16:58,  7.14s/it] 27%|██▋       | 416/1566 [54:15<2:13:49,  6.98s/it] 27%|██▋       | 417/1566 [54:21<2:11:43,  6.88s/it] 27%|██▋       | 418/1566 [54:28<2:10:04,  6.80s/it] 27%|██▋       | 419/1566 [54:35<2:10:08,  6.81s/it] 27%|██▋       | 420/1566 [54:41<2:08:46,  6.74s/it]                                                     27%|██▋       | 420/1566 [54:41<2:08:46,  6.74s/it] 27%|██▋       | 421/1566 [54:48<2:07:57,  6.71s/it] 27%|██▋       | 422/1566 [54:55<2:06:54,  6.66s/it] 27%|██▋       | 423/1566 [55:01<2:06:21,  6.63s/it] 27%|██▋       | 424/1566 [55:08<2:05:55,  6.62s/it] 27%|██▋       | 425/1566 [55:14<2:05:28,  6.60s/it] 27%|██▋       | 426/1566 [55:21<2:05:05,  6.58s/it] 27%|██▋       | 427/1566 [55:27<2:04:48,  6.58s/it] 27%|██▋       | 428/1566 [55:34<2:04:35,  6.57s/it] 27%|██▋       | 429/1566 [55:41<2:04:43,  6.58s/it] 27%|██▋       | 430/1566 [55:47<2:04:28,  6.57s/it]                                                     27%|██▋       | 430/1566 [55:47<2:04:28,  6.57s/it] 28%|██▊       | 431/1566 [55:54<2:04:10,  6.56s/it] 28%|██▊       | 432/1566 [56:00<2:04:01,  6.56s/it] 28%|██▊       | 433/1566 [56:07<2:03:54,  6.56s/it] 28%|██▊       | 434/1566 [56:13<2:03:44,  6.56s/it] 28%|██▊       | 435/1566 [56:20<2:03:41,  6.56s/it] 28%|██▊       | 436/1566 [56:26<2:03:42,  6.57s/it] 28%|██▊       | 437/1566 [56:33<2:03:35,  6.57s/it] 28%|██▊       | 438/1566 [56:40<2:04:02,  6.60s/it] 28%|██▊       | 439/1566 [56:46<2:03:54,  6.60s/it] 28%|██▊       | 440/1566 [56:53<2:03:37,  6.59s/it]                                                     28%|██▊       | 440/1566 [56:53<2:03:37,  6.59s/it] 28%|██▊       | 441/1566 [56:59<2:03:21,  6.58s/it] 28%|██▊       | 442/1566 [57:06<2:04:11,  6.63s/it] 28%|██▊       | 443/1566 [57:13<2:03:35,  6.60s/it] 28%|██▊       | 444/1566 [57:19<2:03:10,  6.59s/it] 28%|██▊       | 445/1566 [57:26<2:03:13,  6.60s/it] 28%|██▊       | 446/1566 [57:32<2:03:06,  6.60s/it] 29%|██▊       | 447/1566 [57:39<2:03:00,  6.60s/it] 29%|██▊       | 448/1566 [57:46<2:03:03,  6.60s/it] 29%|██▊       | 449/1566 [57:52<2:02:47,  6.60s/it] 29%|██▊       | 450/1566 [57:59<2:02:37,  6.59s/it]                                                     29%|██▊       | 450/1566 [57:59<2:02:37,  6.59s/it] 29%|██▉       | 451/1566 [58:05<2:02:33,  6.59s/it] 29%|██▉       | 452/1566 [58:12<2:02:38,  6.61s/it] 29%|██▉       | 453/1566 [58:19<2:02:32,  6.61s/it] 29%|██▉       | 454/1566 [58:25<2:02:30,  6.61s/it] 29%|██▉       | 455/1566 [58:32<2:02:33,  6.62s/it] 29%|██▉       | 456/1566 [58:39<2:02:26,  6.62s/it] 29%|██▉       | 457/1566 [58:45<2:02:21,  6.62s/it] 29%|██▉       | 458/1566 [58:52<2:02:07,  6.61s/it] 29%|██▉       | 459/1566 [58:59<2:02:54,  6.66s/it] 29%|██▉       | 460/1566 [59:05<2:02:23,  6.64s/it]                                                     29%|██▉       | 460/1566 [59:05<2:02:23,  6.64s/it] 29%|██▉       | 461/1566 [59:12<2:02:05,  6.63s/it] 30%|██▉       | 462/1566 [59:18<2:02:04,  6.63s/it] 30%|██▉       | 463/1566 [59:25<2:01:58,  6.64s/it] 30%|██▉       | 464/1566 [59:32<2:02:53,  6.69s/it] 30%|██▉       | 465/1566 [59:38<2:02:18,  6.67s/it] 30%|██▉       | 466/1566 [59:45<2:02:04,  6.66s/it] 30%|██▉       | 467/1566 [59:52<2:01:28,  6.63s/it] 30%|██▉       | 468/1566 [59:58<2:01:23,  6.63s/it] 30%|██▉       | 469/1566 [1:00:05<2:01:14,  6.63s/it]

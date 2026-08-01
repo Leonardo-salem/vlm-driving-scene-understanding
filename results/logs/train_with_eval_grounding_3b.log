@@ -1,0 +1,57 @@
+/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/jieba/_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Traceback (most recent call last):
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/bin/llamafactory-cli", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/cli.py", line 24, in main
+    launcher.launch()
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/launcher.py", line 157, in launch
+    run_exp()
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/train/tuner.py", line 126, in run_exp
+    _training_function(config={"args": args, "callbacks": callbacks})
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/train/tuner.py", line 55, in _training_function
+    model_args, data_args, training_args, finetuning_args, generating_args = get_train_args(args)
+                                                                             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/hparams/parser.py", line 257, in get_train_args
+    model_args, data_args, training_args, finetuning_args, generating_args = _parse_train_args(args)
+                                                                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/hparams/parser.py", line 211, in _parse_train_args
+    return _parse_args(parser, args, allow_extra_keys=allow_extra_keys)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/llamafactory/hparams/parser.py", line 90, in _parse_args
+    return parser.parse_dict(args, allow_extra_keys=allow_extra_keys)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/miniconda3-persistent/envs/ad-vlm/lib/python3.11/site-packages/transformers/hf_argparser.py", line 383, in parse_dict
+    raise ValueError(f"Some keys are not used by the HfArgumentParser: {sorted(unused_keys)}")
+ValueError: Some keys are not used by the HfArgumentParser: ['--max_steps', '--resume_from_checkpoint', '600', 'early_stopping_patience', 'results/checkpoints/qwen2']
+
+============================================================
+Training with Task-Specific Evaluation
+============================================================
+Config:       configs/experiments/qwen2.5-3b_grounding_qlora.yaml
+Task:         grounding
+Total steps:  1566
+Eval every:   200 steps
+Patience:     5 evals
+Output:       results/checkpoints/qwen2.5-3b_grounding_qlora
+============================================================
+
+Resuming from step 400, best AP50 = 0.6905 at step 400
+
+============================================================
+Training: max_steps=600, resume=results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400
+============================================================
+
+ERROR: Training failed at step 600
+
+============================================================
+TRAINING COMPLETE
+============================================================
+Best AP50: 0.6905 at step 400
+Best checkpoint: results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-400
+
+All evaluations:
+  Step   400: AP50 = 0.6905
+
+Metrics log saved to: results/checkpoints/qwen2.5-3b_grounding_qlora/task_metrics_log.json

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "talk2car_1e023448a8da8b9e8d18fbd563c0ffc8",
+    "prediction": "The referred object is located at bbox: (501, 489), (562, 573)",
+    "ground_truth": "The referred object is located at bbox: (529, 498), (552, 537)"
+  },
+  {
+    "id": "talk2car_37a3107309316b03a9a4f381b723f4f6",
+    "prediction": "The referred object is located at bbox: (0, 512), (38, 649)",
+    "ground_truth": "The referred object is located at bbox: (363, 514), (374, 560)"
+  },
+  {
+    "id": "talk2car_ea8b053465d1415a8e6282a1df39ed38",
+    "prediction": "The referred object is located at bbox: (162, 198), (374, 705)",
+    "ground_truth": "The referred object is located at bbox: (170, 171), (432, 729)"
+  },
+  {
+    "id": "talk2car_956acfdbe65c96f1a81cebde703052e6",
+    "prediction": "The referred object is located at bbox: (68, 504), (123, 619)",
+    "ground_truth": "The referred object is located at bbox: (261, 518), (277, 583)"
+  },
+  {
+    "id": "talk2car_363c08352e2638038115e8b6ee6c5888",
+    "prediction": "The referred object is located at bbox: (548, 501), (602, 579)",
+    "ground_truth": "The referred object is located at bbox: (534, 514), (586, 586)"
+  },
+  {
+    "id": "talk2car_a146e59c3d7b58702483449b8d685d11",
+    "prediction": "The referred object is located at bbox: (549, 501), (602, 578)",
+    "ground_truth": "The referred object is located at bbox: (534, 514), (586, 586)"
+  },
+  {
+    "id": "talk2car_73a9e9315471d73b7d4d0e7d97f8b4fb",
+    "prediction": "The referred object is located at bbox: (0, 489), (231, 999)",
+    "ground_truth": "The referred object is located at bbox: (0, 522), (242, 896)"
+  },
+  {
+    "id": "talk2car_c1e0068aa91c70eeaabbc4d900e45f4c",
+    "prediction": "The referred object is located at bbox: (0, 498), (123, 876)",
+    "ground_truth": "The referred object is located at bbox: (0, 539), (123, 927)"
+  },
+  {
+    "id": "talk2car_bf11bf9e8266f6a9545095bb3f3c008c",
+    "prediction": "The referred object is located at bbox: (578, 492), (639, 580)",
+    "ground_truth": "The referred object is located at bbox: (567, 524), (642, 620)"
+  },
+  {
+    "id": "talk2car_daa5ad5dd45176dbf951a78cce4c27ea",
+    "prediction": "The referred object is located at bbox: (0, 452), (238, 999)",
+    "ground_truth": "The referred object is located at bbox: (0, 480), (268, 870)"
+  },
+  {
+    "id": "talk2car_87246b8c84e1c0ab19b6c1c61b7055d0",
+    "prediction": "The referred object is located at bbox: (0, 12), (374, 999)",
+    "ground_truth": "The referred object is located at bbox: (0, 0), (387, 999)"
+  },
+  {
+    "id": "talk2car_766aa2705bc5d31bb648819231a63a7e",
+    "prediction": "The referred object is located at bbox: (41, 462), (280, 795)",
+    "ground_truth": "The referred object is located at bbox: (181, 513), (352, 702)"
+  },
+  {
+    "id": "talk2car_06e77958b2d1bf18c1fcfbd1a034b9aa",
+    "prediction": "The referred object is located at bbox: (162, 189), (370, 645)",
+    "ground_truth": "The referred object is located at bbox: (170, 171), (432, 729)"
+  },
+  {
+    "id": "talk2car_4fddfd4d94ba713c70ba318002b35625",
+    "prediction": "The referred object is located at bbox: (0, 472), (239, 861)",
+    "ground_truth": "The referred object is located at bbox: (52, 506), (308, 761)"
+  },
+  {
+    "id": "talk2car_8b230ed6589a7ee5dc6014a7e42ced3d",
+    "prediction": "The referred object is located at bbox: (321, 348), (450, 609)",
+    "ground_truth": "The referred object is located at bbox: (340, 341), (462, 633)"
+  },
+  {
+    "id": "talk2car_e7d1b9b831bbfce58f718280be0d31c7",
+    "prediction": "The referred object is located at bbox: (598, 472), (693, 580)",
+    "ground_truth": "The referred object is located at bbox: (605, 518), (712, 646)"
+  },
+  {
+    "id": "talk2car_a632cb2f0b6c4ea4260e64f8053939e2",
+    "prediction": "The referred object is located at bbox: (214, 508), (236, 579)",
+    "ground_truth": "The referred object is located at bbox: (223, 519), (242, 594)"
+  },
+  {
+    "id": "talk2car_a86c4b072260f4c1820ea92bca5187f7",
+    "prediction": "The referred object is located at bbox: (360, 412), (458, 679)",
+    "ground_truth": "The referred object is located at bbox: (373, 371), (472, 614)"
+  },
+  {
+    "id": "talk2car_98fe463b4f6e50db9307af1f85416ca4",
+    "prediction": "The referred object is located at bbox: (589, 472), (613, 520)",
+    "ground_truth": "The referred object is located at bbox: (0, 551), (46, 929)"
+  },
+  {
+    "id": "talk2car_4c7bf79ac218f57f17197befb57664ca",
+    "prediction": "The referred object is located at bbox: (148, 502), (306, 619)",
+    "ground_truth": "The referred object is located at bbox: (118, 518), (303, 643)"
+  },
+  {
+    "id": "talk2car_c6aadcc1a23e1dd567c49ec2bdd9d8bd",
+    "prediction": "The referred object is located at bbox: (231, 508), (264, 619)",
+    "ground_truth": "The referred object is located at bbox: (226, 546), (261, 671)"
+  },
+  {
+    "id": "talk2car_63dc6b5b74925a6784d31263f7d99d32",
+    "prediction": "The referred object is located at bbox: (372, 501), (468, 609)",
+    "ground_truth": "The referred object is located at bbox: (391, 529), (482, 640)"
+  },
+  {
+    "id": "talk2car_0470e08a64e7b387e447c085c3ac625d",
+    "prediction": "The referred object is located at bbox: (658, 470), (721, 639)",
+    "ground_truth": "The referred object is located at bbox: (647, 538), (721, 758)"
+  },
+  {
+    "id": "talk2car_7f17b218beb044d4a84f7267db5af104",
+    "prediction": "The referred object is located at bbox: (698, 470), (771, 692)",
+    "ground_truth": "The referred object is located at bbox: (688, 544), (775, 776)"
+  },
+  {
+    "id": "talk2car_44bcab94942786d7c32e19b3a3f73e69",
+    "prediction": "The referred object is located at bbox: (419, 502), (468, 573)",
+    "ground_truth": "The referred object is located at bbox: (441, 528), (496, 598)"
+  },
+  {
+    "id": "talk2car_ed85135d0fce120b7903b45dbcda5f5b",
+    "prediction": "The referred object is located at bbox: (548, 512), (576, 560)",
+    "ground_truth": "The referred object is located at bbox: (544, 516), (581, 568)"
+  },
+  {
+    "id": "talk2car_2d36b6af5e41c89ab5d8fdcfc231fb2e",
+    "prediction": "The referred object is located at bbox: (658, 472), (730, 691)",
+    "ground_truth": "The referred object is located at bbox: (646, 531), (720, 751)"
+  },
+  {
+    "id": "talk2car_3cbfed354577b8e1b2763a41168c4287",
+    "prediction": "The referred object is located at bbox: (702, 514), (736, 589)",
+    "ground_truth": "The referred object is located at bbox: (891, 481), (936, 619)"
+  },
+  {
+    "id": "talk2car_bd2a591e392ac5987466fc1da2f3b5cc",
+    "prediction": "The referred object is located at bbox: (872, 501), (903, 648)",
+    "ground_truth": "The referred object is located at bbox: (0, 530), (38, 622)"
+  },
+  {
+    "id": "talk2car_fb5193e2cbea7d4fc8f87812608b2122",
+    "prediction": "The referred object is located at bbox: (238, 514), (309, 607)",
+    "ground_truth": "The referred object is located at bbox: (569, 506), (591, 536)"
+  },
+  {
+    "id": "talk2car_61271db4c38c66004ac59b2cf81a9364",
+    "prediction": "The referred object is located at bbox: (659, 482), (713, 660)",
+    "ground_truth": "The referred object is located at bbox: (648, 529), (721, 751)"
+  },
+  {
+    "id": "talk2car_9b67a52fa51c59cf4dbf65e0a33ae454",
+    "prediction": "The referred object is located at bbox: (658, 490), (721, 739)",
+    "ground_truth": "The referred object is located at bbox: (648, 529), (721, 751)"
+  },
+  {
+    "id": "talk2car_6da9f9a4b87ad583f6e8c2cc953a62be",
+    "prediction": "The referred object is located at bbox: (742, 501), (839, 769)",
+    "ground_truth": "The referred object is located at bbox: (731, 540), (852, 820)"
+  },
+  {
+    "id": "talk2car_d9fe93a5e81aea32ea13f05b9ec1d160",
+    "prediction": "The referred object is located at bbox: (439, 512), (480, 576)",
+    "ground_truth": "The referred object is located at bbox: (393, 528), (478, 631)"
+  },
+  {
+    "id": "talk2car_1873dca9a60ca150a722de3baa688ba4",
+    "prediction": "The referred object is located at bbox: (29, 514), (160, 638)",
+    "ground_truth": "The referred object is located at bbox: (24, 546), (152, 649)"
+  },
+  {
+    "id": "talk2car_27d40c418ad2c2ba0c01da305da56fb0",
+    "prediction": "The referred object is located at bbox: (438, 512), (509, 607)",
+    "ground_truth": "The referred object is located at bbox: (546, 506), (592, 571)"
+  },
+  {
+    "id": "talk2car_447b5a615fd4179d3d729a2f7a59bb75",
+    "prediction": "The referred object is located at bbox: (508, 492), (576, 583)",
+    "ground_truth": "The referred object is located at bbox: (510, 502), (569, 590)"
+  },
+  {
+    "id": "talk2car_3d34eaa028268e98e8d0dd0b8ddeb51a",
+    "prediction": "The referred object is located at bbox: (658, 470), (723, 619)",
+    "ground_truth": "The referred object is located at bbox: (647, 538), (721, 758)"
+  },
+  {
+    "id": "talk2car_8ceb770c4fdb1b7bd23d16d8d816be6a",
+    "prediction": "The referred object is located at bbox: (368, 502), (471, 609)",
+    "ground_truth": "The referred object is located at bbox: (391, 529), (482, 640)"
+  },
+  {
+    "id": "talk2car_0bf412b4aa5312cd68d97f17cba69ab6",
+    "prediction": "The referred object is located at bbox: (659, 470), (721, 638)",
+    "ground_truth": "The referred object is located at bbox: (647, 538), (721, 758)"
+  },
+  {
+    "id": "talk2car_5a1e2af11e57c07454a3af79f08edf17",
+    "prediction": "The referred object is located at bbox: (689, 512), (740, 638)",
+    "ground_truth": "The referred object is located at bbox: (762, 550), (824, 801)"
+  },
+  {
+    "id": "talk2car_8b1b56320db2f4996769826ba7491c5b",
+    "prediction": "The referred object is located at bbox: (142, 508), (239, 607)",
+    "ground_truth": "The referred object is located at bbox: (136, 509), (235, 596)"
+  },
+  {
+    "id": "talk2car_25edb7153673cc064349f8e08bbbb2ae",
+    "prediction": "The referred object is located at bbox: (862, 451), (903, 578)",
+    "ground_truth": "The referred object is located at bbox: (885, 446), (941, 613)"
+  },
+  {
+    "id": "talk2car_c33a805d0e6cafdeb0fae67f47481a97",
+    "prediction": "The referred object is located at bbox: (689, 472), (753, 660)",
+    "ground_truth": "The referred object is located at bbox: (681, 542), (758, 768)"
+  },
+  {
+    "id": "talk2car_37178aba5ff0c3c515c7764b7e2da205",
+    "prediction": "The referred object is located at bbox: (382, 471), (450, 569)",
+    "ground_truth": "The referred object is located at bbox: (404, 521), (486, 621)"
+  },
+  {
+    "id": "talk2car_c99283b23b69034113c2ee11354597e3",
+    "prediction": "The referred object is located at bbox: (280, 461), (539, 979)",
+    "ground_truth": "The referred object is located at bbox: (300, 531), (582, 962)"
+  },
+  {
+    "id": "talk2car_62d502f92e372118124a2274b8237b36",
+    "prediction": "The referred object is located at bbox: (342, 518), (360, 609)",
+    "ground_truth": "The referred object is located at bbox: (338, 509), (365, 619)"
+  },
+  {
+    "id": "talk2car_049bb9f4844ac62175517d4847ae8e3f",
+    "prediction": "The referred object is located at bbox: (201, 498), (236, 657)",
+    "ground_truth": "The referred object is located at bbox: (201, 474), (252, 669)"
+  },
+  {
+    "id": "talk2car_cc85d8fb68f32f892b7b092d485cbca2",
+    "prediction": "The referred object is located at bbox: (102, 538), (174, 769)",
+    "ground_truth": "The referred object is located at bbox: (71, 470), (193, 858)"
+  },
+  {
+    "id": "talk2car_c6c258dc716d96d35668321642a449af",
+    "prediction": "The referred object is located at bbox: (289, 460), (573, 881)",
+    "ground_truth": "The referred object is located at bbox: (324, 521), (605, 950)"
+  }
+]

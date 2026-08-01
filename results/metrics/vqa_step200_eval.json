@@ -1,0 +1,10 @@
+{
+  "checkpoint": "results/checkpoints/qwen2.5-3b_vqa_qlora/checkpoint-200",
+  "step": 200,
+  "val_lingo_judge_accuracy": 0.418,
+  "val_lingo_judge_correct": 836,
+  "val_lingo_judge_total": 2000,
+  "val_mean_score": -0.23663908219523727,
+  "inference_min": 21.7,
+  "scoring_min": 0.5
+}

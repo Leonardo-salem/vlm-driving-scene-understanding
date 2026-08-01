@@ -1,0 +1,16 @@
+[22:16:12] INFO: Loading Qwen/Qwen3-VL-2B-Instruct (qwen3-vl)...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[22:16:35] INFO: Loaded 413829 training samples
+Warning: The following arguments do not match the ones in the `trainer_state.json` within the checkpoint directory: 
+	save_steps: 20 (from args) != 50 (from trainer_state.json)
+trainable params: 17,661,952 || all params: 2,145,193,984 || trainable%: 0.8233
+  0%|          | 0/120 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+ 84%|████████▍ | 101/120 [00:11<00:02,  8.92it/s] 85%|████████▌ | 102/120 [00:19<00:04,  4.37it/s] 86%|████████▌ | 103/120 [00:28<00:06,  2.54it/s] 87%|████████▋ | 104/120 [00:37<00:10,  1.58it/s] 88%|████████▊ | 105/120 [00:46<00:14,  1.07it/s] 88%|████████▊ | 106/120 [00:55<00:18,  1.33s/it] 89%|████████▉ | 107/120 [01:04<00:24,  1.86s/it] 90%|█████████ | 108/120 [01:13<00:29,  2.48s/it] 91%|█████████ | 109/120 [01:21<00:34,  3.17s/it] 92%|█████████▏| 110/120 [01:31<00:40,  4.06s/it]                                                  92%|█████████▏| 110/120 [01:31<00:40,  4.06s/it] 92%|█████████▎| 111/120 [01:40<00:44,  4.90s/it] 93%|█████████▎| 112/120 [01:50<00:45,  5.73s/it] 94%|█████████▍| 113/120 [01:59<00:45,  6.48s/it] 95%|█████████▌| 114/120 [02:08<00:42,  7.12s/it] 96%|█████████▌| 115/120 [02:17<00:37,  7.53s/it] 97%|█████████▋| 116/120 [02:26<00:31,  7.91s/it] 98%|█████████▊| 117/120 [02:35<00:24,  8.28s/it] 98%|█████████▊| 118/120 [02:44<00:17,  8.52s/it] 99%|█████████▉| 119/120 [02:53<00:08,  8.73s/it]100%|██████████| 120/120 [03:03<00:00,  8.94s/it]                                                 100%|██████████| 120/120 [03:03<00:00,  8.94s/it]                                                 100%|██████████| 120/120 [03:03<00:00,  8.94s/it]100%|██████████| 120/120 [03:03<00:00,  1.53s/it]
+[22:19:40] INFO: Done. Checkpoints at results/checkpoints/qwen3-2b-vqa
+{'loss': 1.1338, 'grad_norm': 1.7788645029067993, 'learning_rate': 4.4047857328388457e-07, 'epoch': 0.0}
+{'loss': 1.0279, 'grad_norm': 1.6184431314468384, 'learning_rate': 3.6671377671604337e-09, 'epoch': 0.0}
+{'train_runtime': 183.8559, 'train_samples_per_second': 10.443, 'train_steps_per_second': 0.653, 'train_loss': 0.1801461696624756, 'epoch': 0.0}

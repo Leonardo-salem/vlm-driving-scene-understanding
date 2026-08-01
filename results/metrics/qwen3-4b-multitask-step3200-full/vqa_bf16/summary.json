@@ -1,0 +1,8 @@
+[
+  {
+    "checkpoint": "checkpoint-3200",
+    "score": 58.4,
+    "predictions_csv": "results/metrics/qwen3-4b-multitask-step3200-full/vqa_bf16/checkpoint-3200_predictions.csv",
+    "step": 0
+  }
+]

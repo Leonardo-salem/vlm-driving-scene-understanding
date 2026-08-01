@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Thinking",
+  "fine_tuned": false,
+  "enable_thinking": true,
+  "total_samples": 10,
+  "correct": 0,
+  "accuracy": 0.0,
+  "thinking_blocks_found": 10
+}

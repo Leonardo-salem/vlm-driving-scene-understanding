@@ -1,0 +1,19 @@
+[
+  {
+    "task": "grounding",
+    "checkpoint": "results/checkpoints/qwen3-2b_grounding_qlora/checkpoint-800",
+    "num_samples": 2447,
+    "warmup": 0,
+    "latency_mean_s": 0.9184366176697933,
+    "latency_std_s": 0.034639777001342624,
+    "latency_min_s": 0.7892175239994685,
+    "latency_max_s": 1.6636065249995227,
+    "latency_median_s": 0.9186422540005879,
+    "tokens_mean": 32.674703718839396,
+    "tokens_std": 0.7528895868276284,
+    "gpu": "NVIDIA L40",
+    "gpu_memory_gb": "47.6",
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "quantization": "bf16"
+  }
+]

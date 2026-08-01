@@ -1,0 +1,11 @@
+question_id,segment_id,answer
+0007efb46bd4323120fcfe5046bf8b27,ce3084593e16b501a27dbbef7b2aa653,"Yes, I am allowed to turn right at this junction as there is no sign indicating that it is prohibited."
+0078d30631c287c02400ee1c66f7a56a,74f8db8cfd196bdaf188f43e2aba689d,"No, there is no bike lane and cyclists ride in the same direction as traffic."
+00c2c186d458a64e22c4a8b6264afba7,ee230014b451c96aa1e690f112ed6738,"Yes, I need to slow down and be prepared to stop if necessary as there is a pedestrian crossing ahead."
+01b047b2c93e93b77576fdc847ee6ec7,88005f114b4afb9e1c9e30c022a1ff6d,I am accelerating because there is enough space ahead of me to continue at a higher speed.
+0235b71544efeec1e859a1f00330bb0f,671f88abd84414b26768da2aa6f6a65f,"Yes, there is a traffic signal ahead and its current state is yellow."
+02383afb5fa8609c0509c6ad683270d0,8e9323f72ccc4b6637f4f27f0657f3d4,Decelerating to let the pedestrian safely cross the road ahead because pedestrians have priority over vehicles at
+02ef913d821daa46aa36c9b74dbe53b0,40d730969d4fd2469790189ae721bd10,accelerate because the zebra crossing has become clear once the pedestrians have finished crossing.
+02f75a2261669fc4f359047a4821f5b2,2a469a9042a47e4c68cadfaa7bdb4519,"No, I should not deceler because there is enough space ahead to continue accelerating safely."
+031eb66c4c5c72601232b93f318e9486,46d5b17141fa51e9654427ff1fb7ffc7,"Yes, it is safe for me to enter because I am proceeding straight and the traffic lights are green."
+0325dc94bcb09bffe5214a5baafe9b1e,f6d832c4b3279c6491278500918e792e,"No, there is no immediate hazard in my path as I am currently decelerating to let the pedestrian safely cross the road"

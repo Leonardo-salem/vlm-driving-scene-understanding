@@ -1,0 +1,40 @@
+{
+  "grounding": {
+    "total_samples": 50,
+    "parse_failures": 0,
+    "parse_success_rate": 1.0,
+    "AP50": 0.6,
+    "AP50_95": 0.22999999999999998,
+    "mean_iou": 0.4735665087828296,
+    "median_iou": 0.5278553583463026,
+    "AP55": 0.46,
+    "AP60": 0.42,
+    "AP65": 0.32,
+    "AP70": 0.18,
+    "AP75": 0.12,
+    "AP80": 0.1,
+    "AP85": 0.06,
+    "AP90": 0.04,
+    "AP95": 0.0
+  },
+  "vqa": {
+    "lingo_judge_accuracy": 0.54,
+    "lingo_judge_correct": 27,
+    "lingo_judge_total": 50,
+    "total_samples": 50
+  },
+  "trajectory": {
+    "total_samples": 50,
+    "valid_samples": 50,
+    "parse_failures": 0,
+    "parse_success_rate": 1.0,
+    "ADE_1s": 0.20801828038090342,
+    "ADE_2s": 0.4490246149360874,
+    "ADE_3s": 0.7706853569694472,
+    "FDE_3s": 1.616478203345748,
+    "ADE_1s_std": 0.20184613251356484,
+    "ADE_2s_std": 0.43793403389221447,
+    "ADE_3s_std": 0.7649211210272767,
+    "FDE_3s_std": 1.6887327254802937
+  }
+}

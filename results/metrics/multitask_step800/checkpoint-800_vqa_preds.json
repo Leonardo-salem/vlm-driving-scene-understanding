@@ -1,0 +1,302 @@
+[
+  {
+    "id": "lingoqa_action_936b9b12c96e12d2178dd11462f56566",
+    "question": "[VQA] How should you react to the oncoming lane?",
+    "prediction": "I should maintain my position in the left lane and avoid any potential collisions with other vehicles or pedestrians in that lane.",
+    "ground_truth": "You should keep a safe distance from the oncoming lane to safely turn right at the intersection."
+  },
+  {
+    "id": "lingoqa_action_a8eafea1a812f5ce30cf05d953842570",
+    "question": "[VQA] What is the color of the traffic lights?",
+    "prediction": "The traffic lights are green.",
+    "ground_truth": "The traffic lights are green."
+  },
+  {
+    "id": "lingoqa_action_2dcb43260366a4fde0e16af57de5495d",
+    "question": "[VQA] What are you paying attention to and why?",
+    "prediction": "I am paying attention the car ahead of me because I need to maintain my speed and position in relation to it.",
+    "ground_truth": "I am paying attention to the parked vehicle on the left that I am overtaking to ensure that it is safe to overtake at this time."
+  },
+  {
+    "id": "lingoqa_scenery_27d46eec47f0b0ef918901632bbf9760",
+    "question": "[VQA] Is there a pedestrian trying to cross the street?",
+    "prediction": "No, there is no pedestrian trying or attempting to cross at this time.",
+    "ground_truth": "Yes, there is a pedestrian on the right who seems to want to cross the street."
+  },
+  {
+    "id": "lingoqa_scenery_13c00cfc8f41f399e1e4466d81952cf3",
+    "question": "[VQA] Can you describe the pedestrians you see?",
+    "prediction": "I can see two pedestrians walking in opposite directions, one wearing black and the other wearing white.",
+    "ground_truth": "There is one pedestrian on the left sidewalk in black clothes, two on the left, one in a blue dress and one in a grey jacket, and three pedestrians crossed the street at the zebra crossing and are now on the right sidewalk."
+  },
+  {
+    "id": "lingoqa_scenery_c7761e9ffa3a8c2eca4bcf56a99b6f83",
+    "question": "[VQA] What type of buildings do you observe on the left?",
+    "prediction": "I see shops and houses on the right side, as well as a pub on the far left.",
+    "ground_truth": "On the left side, there is a white restaurant named \"the pavilion\"."
+  },
+  {
+    "id": "lingoqa_action_7feee7a4b08ccb19872fb3dedb3d2e93",
+    "question": "[VQA] How should you adapt your speed in this situation?",
+    "prediction": "I should be stopping because of the upcoming turn and to safely navigate the intersection.",
+    "ground_truth": "I should be stopping completely because of the pedestrian crossing the road ahead, to ensure their safety and avoid any potential accidents."
+  },
+  {
+    "id": "lingoqa_scenery_923156de2953b10fcfd1e9b1c282c202",
+    "question": "[VQA] Can you spot any pedestrians on the sidewalks or crossing the road?",
+    "prediction": "No, there are no pedestrians on either sidewalk or crossing my lane.",
+    "ground_truth": "No, there are no pedestrians on the sidewalks or crossing the road."
+  },
+  {
+    "id": "lingoqa_scenery_c466f317230fec6c864d5e53e56c4d4d",
+    "question": "[VQA] Are there any pedestrians on the left sidewalk?",
+    "prediction": "No, there is no one walking on the sidewalk on my left.",
+    "ground_truth": "No, there are no pedestrians on the left sidewalk."
+  },
+  {
+    "id": "lingoqa_action_eea7955516a37549de0ce12652bc4604",
+    "question": "[VQA] What is your current driving action and it's justification?",
+    "prediction": "I am accelerating because there is enough space to continue ahead.",
+    "ground_truth": "I am accelerating to turn left because the traffic lights are green and it is safe to do so."
+  },
+  {
+    "id": "lingoqa_action_5eef92e5315f66dbca8f595da4ce63b9",
+    "question": "[VQA] What is your current lane position and why?",
+    "prediction": "My current lane is positioned to the right of my intended lane because I am steering right to keep a safe distance from the adjacent lane on the left.",
+    "ground_truth": "My current lane position is in the left lane, and I am correctly centered in the lane to maintain a safe distance from the adjacent lane on the right."
+  },
+  {
+    "id": "lingoqa_scenery_05abbce6643dc58567f560c91657e9f8",
+    "question": "[VQA] What action are you currently taking as the driver?",
+    "prediction": "I am currently driving straight at a moderate speed and maintaining my position in the lane to be correctly centered between the adjacent lanes.",
+    "ground_truth": "I am going straight as the road is clear."
+  },
+  {
+    "id": "lingoqa_action_e93d1ddc23ce16f91849f1feb09f497f",
+    "question": "[VQA] How should you adapt your speed in this situation?",
+    "prediction": "I should be decelerating to safely navigate the traffic ahead and avoid any potential hazards or collisions.",
+    "ground_truth": "I should be accelerating since the zebra crossing is clear."
+  },
+  {
+    "id": "lingoqa_action_052a84b4f7f10caf1bd8267e2e1b44f5",
+    "question": "[VQA] What would happen if you were to veer right in this situation?",
+    "prediction": "If I were to be veering right, I would not keep a safe distance from the adjacent lane on the right and could potentially collide with it or other vehicles.",
+    "ground_truth": "If I were to veer right in this situation, I would not keep a safe distance from the cycle lane on the right."
+  },
+  {
+    "id": "lingoqa_action_7d720ab559ea3ec935e6705b0b0366a3",
+    "question": "[VQA] Why can you accelerate in this situation?",
+    "prediction": "I can accelerate because there is enough space to continue ahead and it is safe to do so.",
+    "ground_truth": "I can accelerate in this situation because the pedestrians have finished crossing the zebra crossing and it is now clear."
+  },
+  {
+    "id": "lingoqa_action_a4dd565bded2fef7487195b5f0eefbbe",
+    "question": "[VQA] What is the reason for decelerating?",
+    "prediction": "The reason for me to be decelerated is that there is a pedestrian crossing the road ahead and I need to let them cross safely.",
+    "ground_truth": "The reason for decelerating is to let the pedestrian safely cross the zebra crossing ahead."
+  },
+  {
+    "id": "lingoqa_scenery_a21f3c8ff279c9a9c8e6418a0192a154",
+    "question": "[VQA] What color is the sedan behind the black one in the adjacent lane?",
+    "prediction": "The sedan behind my black car in the opposite lane is white.",
+    "ground_truth": "The sedan behind the black one in the adjacent lane is white."
+  },
+  {
+    "id": "lingoqa_scenery_808ed2041997ac69a1d0d3c2a46c948f",
+    "question": "[VQA] Are there any indications or signs written on the road?",
+    "prediction": "No, there are no indications or directions written on this road.",
+    "ground_truth": "No, there are no signs or indications written on the road."
+  },
+  {
+    "id": "lingoqa_scenery_db4b3788730bf8b7f071b2565a287031",
+    "question": "[VQA] If there were an emergency vehicle approaching, what would you do?",
+    "prediction": "If there was an emergency car approaching, I would slow down and let it pass safely.",
+    "ground_truth": "Given the clear conditions and light traffic, I would steer slightly right to create space and stop to allow the vehicle to pass."
+  },
+  {
+    "id": "lingoqa_action_a8b5c433ccea7ca700fb59dbe90532ff",
+    "question": "[VQA] What are you paying attention to and why?",
+    "prediction": "I am paying attention the bus lane because I need to keep clear of it while driving in the left lane.",
+    "ground_truth": "I am paying attention to the cyclist I am overtaking to ensure that it is safe to overtake at this time."
+  },
+  {
+    "id": "lingoqa_action_b396b0d497f9ec263ae353f67d91be85",
+    "question": "[VQA] Should you stop or brake in this situation?",
+    "prediction": "I should be decelerating to safely navigate the traffic ahead and avoid any potential hazards.",
+    "ground_truth": "I should be stopping in this situation because of the slow truck ahead."
+  },
+  {
+    "id": "lingoqa_scenery_e2d5d9eb955d228714d10fcd017bcb52",
+    "question": "[VQA] What is the layout of the road ahead?",
+    "prediction": "The road ahead has one lane in each direction and it is clear.",
+    "ground_truth": "There is a divider on a traffic island on the right, separating my lane from the lane on the right."
+  },
+  {
+    "id": "lingoqa_action_ee2ffb85860d5583ed6bbf90fa2bfbcd",
+    "question": "[VQA] What is causing you to steer right in this situation?",
+    "prediction": "The cyclist on the left is causing me to steer slightly right in order to maintain a safe distance and avoid any potential collision.",
+    "ground_truth": "The cyclist on the left is causing me to steer right in this situation to maintain a safe distance from them while driving."
+  },
+  {
+    "id": "lingoqa_action_c7d240f3f58ba4f88f76be784365b2fc",
+    "question": "[VQA] What is the color of the traffic lights?",
+    "prediction": "The traffic lights are green.",
+    "ground_truth": "The traffic lights are green."
+  },
+  {
+    "id": "lingoqa_scenery_0158ab81227f7a08049e3508e7d07420",
+    "question": "[VQA] What can you anticipate if the traffic light changes to green?",
+    "prediction": "If the traffic lights change to green, I would accelerate and continue driving in my lane.",
+    "ground_truth": "If the traffic light changes to green, I should be able to proceed forward safely as there are no obstacles or hazards visible and no other traffic present."
+  },
+  {
+    "id": "lingoqa_scenery_22c9fc1eeb03730907f763b4041ae0ac",
+    "question": "[VQA] How many cyclists can you see?",
+    "prediction": "I can see one cyclist, who is riding in my lane and wearing black clothes.",
+    "ground_truth": "I see one cyclist."
+  },
+  {
+    "id": "lingoqa_action_2a90d978101aff0e1bbdeee159bdb127",
+    "question": "[VQA] Is it safe to steer left in this situation?",
+    "prediction": "No, it is not safe to turn left because there might be pedestrians or other obstacles on the left that I need to avoid.",
+    "ground_truth": "No, it is not safe to steer left in this situation because there is a cycle lane on the left that I need to maintain a safe distance from."
+  },
+  {
+    "id": "lingoqa_action_4624f91c9d00e31ed79e389b14b26b4d",
+    "question": "[VQA] Is it safe for you to accelerate in this situation?",
+    "prediction": "No, it is not safe for me to accelerate because I need to maintain my current speed and position to safely navigate the traffic ahead of me.",
+    "ground_truth": "No, it is not safe for me to accelerate in this situation because a vehicle is merging into the lane ahead of me, and I need to decelerate to let it merge safely."
+  },
+  {
+    "id": "lingoqa_action_8d87fd25591b1387fb03076fd7ee1bb5",
+    "question": "[VQA] What would happen if you were to veer right in this situation?",
+    "prediction": "If I were to be veering right, I would not keep a safe distance from the adjacent lane on the right and could potentially collide with it.",
+    "ground_truth": "If I were to veer right in this situation, I would not keep a safe distance from the kerb on the right and could potentially collide with it."
+  },
+  {
+    "id": "lingoqa_scenery_c0ff5fdc4bcefaef4ea3872f52336155",
+    "question": "[VQA] What is the color of the truck that is ahead of you?",
+    "prediction": "The truck ahead of me is blue and white.",
+    "ground_truth": "The truck that is ahead of me is blue."
+  },
+  {
+    "id": "lingoqa_action_489fe689667f50267b2dbd8c46f0e89c",
+    "question": "[VQA] Why are you steering left in this situation?",
+    "prediction": "I am steering left to keep a safe distance from the cycle lane on the right and avoid any potential hazards or obstacles that may be present.",
+    "ground_truth": "I am steering left in this situation to avoid any object or vehicle in the adjacent lane on the right and to maintain my lane position."
+  },
+  {
+    "id": "lingoqa_scenery_36ac806cad5591821d1bb33540cf3730",
+    "question": "[VQA] Where are the parked cars?",
+    "prediction": "There are no parked cars in this area.",
+    "ground_truth": "There are no parked cars on either side of the road."
+  },
+  {
+    "id": "lingoqa_scenery_c8fb7ac84dc385eae7b2aa4467f20245",
+    "question": "[VQA] Are there any pedestrians crossing the road?",
+    "prediction": "No, there are no pedestrians crossing or waiting to cross at this time.",
+    "ground_truth": "No, there are no pedestrians crossing the road."
+  },
+  {
+    "id": "lingoqa_action_72ac51bc24c300458abcc46d43175dd5",
+    "question": "[VQA] What are you paying attention to and why?",
+    "prediction": "I am paying attention the traffic ahead of me because I need to ensure that it is safe to accelerate.",
+    "ground_truth": "I am paying attention to the parked vehicle on the left to ensure it is safe to overtake at this time."
+  },
+  {
+    "id": "lingoqa_action_da38d76f4a6a9105ff2f16aa799d4a61",
+    "question": "[VQA] What hazard should you be aware of and why?",
+    "prediction": "I should be aware that there is a pedestrian crossing ahead, which requires me to slow down and stop if necessary to ensure their safety.",
+    "ground_truth": "You should be aware of all the other road users and obstacles and make sure to keep a safe distance from them to safely turn right at the intersection."
+  },
+  {
+    "id": "lingoqa_action_19a077fdb6acfc8a93f3b3f3ed266a1d",
+    "question": "[VQA] Why are you decelerating in this situation?",
+    "prediction": "I am deceleration to keep clear of the pedestrian crossing ahead and safely turn right at the intersection.",
+    "ground_truth": "I am decelerating to keep a safe distance from the pedestrian on the road."
+  },
+  {
+    "id": "lingoqa_action_e3a4c94efa8f477959c79176bc3710e4",
+    "question": "[VQA] What kind of vehicle are you following?",
+    "prediction": "I am not following any other vehicles.",
+    "ground_truth": "I am following a car ahead."
+  },
+  {
+    "id": "lingoqa_scenery_ef873847d1d9c85a2bc1a6aea22e74b5",
+    "question": "[VQA] Is there any truck or bus in the current view?",
+    "prediction": "No, there is no truck or a bus in my current view.",
+    "ground_truth": "No, there are no trucks or buses in the current view."
+  },
+  {
+    "id": "lingoqa_scenery_3f9ed14727051a5c564fc7f137e680c4",
+    "question": "[VQA] Is there any traffic ahead in your lane?",
+    "prediction": "No, there is no traffic ahead of me in my lane.",
+    "ground_truth": "There is no traffic ahead in my lane."
+  },
+  {
+    "id": "lingoqa_action_f569b68a7286acc86371eb08faf33c6d",
+    "question": "[VQA] Is it safe for you to steer right in this situation?",
+    "prediction": "No, it is not safe to steer left or right because there might be other vehicles or pedestrians that I need to avoid.",
+    "ground_truth": "No, it is not safe for me to steer right in this situation because I need to maintain my current lane position to go straight at the upcoming intersection."
+  },
+  {
+    "id": "lingoqa_action_e8644774691408ee1d341067190a0daf",
+    "question": "[VQA] Why are you steering left in this situation?",
+    "prediction": "I am steering left to keep a safe distance from the bus lane on the right and avoid any potential hazards or obstacles that may be present.",
+    "ground_truth": "I am steering left to keep a safe distance from the bus lane on the right."
+  },
+  {
+    "id": "lingoqa_scenery_be3fdbba8c6177e6c50ca203dd29057d",
+    "question": "[VQA] How many vehicles are parked on the left of the road?",
+    "prediction": "There is one vehicle, a blue sedan, parked on my left.",
+    "ground_truth": "There is one vehicle, a blue SUV, parked on the left of the road."
+  },
+  {
+    "id": "lingoqa_scenery_3846c1beba3a98d8b5df96e3ae8abfc9",
+    "question": "[VQA] Is there traffic in the opposite direction in the adjacent lane to your right?",
+    "prediction": "Yes, there is traffic in that direction because I can see a black SUV and a white van in the same lane as me.",
+    "ground_truth": "No, there is no traffic in the opposite direction in the adjacent lane to my right."
+  },
+  {
+    "id": "lingoqa_action_450e94768f4698d278c6e06243fe1bca",
+    "question": "[VQA] Is it safe for you to accelerate in this situation?",
+    "prediction": "No, it is not safe for me to accelerate because I need to maintain my current speed and position to safely navigate the traffic ahead of me.",
+    "ground_truth": "No, it is not safe for me to accelerate in this situation because there is a bicycle ahead of me, and I need to match their speed for safety reasons."
+  },
+  {
+    "id": "lingoqa_scenery_0f13e7c88a9a1e0a2dc8f8b4ab3cf17b",
+    "question": "[VQA] Is anyone crossing the road?",
+    "prediction": "No, there is no one crossing the street at this moment.",
+    "ground_truth": "No, there are no pedestrians crossing the road."
+  },
+  {
+    "id": "lingoqa_scenery_fb57bf01cb9727b994db466b25bc5c9b",
+    "question": "[VQA] What type of buildings are on the left?",
+    "prediction": "There is a row of houses with brick facades and white roofs on the right side of the road, which I am currently following.",
+    "ground_truth": "I observe a row of houses on my left."
+  },
+  {
+    "id": "lingoqa_scenery_26d748906d7ca75ce690d61a16909434",
+    "question": "[VQA] Are there any motorcyclists coming from the opposite direction?",
+    "prediction": "No, there are no motorcyclist coming from that direction.",
+    "ground_truth": "No, there aren't any motorcyclists coming from the opposite direction."
+  },
+  {
+    "id": "lingoqa_scenery_10a96c65e6c6dfe36c6f6831ebbfd8af",
+    "question": "[VQA] Is there any traffic in the opposite direction in the lane to your right?",
+    "prediction": "No, there is no traffic in my lane or the adjacent one to my left.",
+    "ground_truth": "No, there is no traffic in the opposite direction in the adjacent lane to my right."
+  },
+  {
+    "id": "lingoqa_action_3c8d44af590cfc872b50668cca260d85",
+    "question": "[VQA] What are you paying attention to and why?",
+    "prediction": "I am paying attention the pedestrians crossing the road ahead because I need to ensure their safety while making a right turn at the intersection.",
+    "ground_truth": "I am paying attention to the pedestrian crossing the road ahead because I want to ensure their safety."
+  },
+  {
+    "id": "lingoqa_action_53d58245fb6fb6a233ea6d49febcf01c",
+    "question": "[VQA] What are your current lane position and why?",
+    "prediction": "I am positioned to the right of my lane because I need to keep a safe distance from the bus lane on the left.",
+    "ground_truth": "I am positioned to the left of my lane to be correctly centered in the lane and to keep a safe distance from the adjacent lane on the right."
+  }
+]

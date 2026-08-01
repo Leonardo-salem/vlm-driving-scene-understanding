@@ -1,0 +1,8 @@
+[
+  {
+    "checkpoint": "qwen3-8b-vqa-dpo",
+    "score": 68.4,
+    "predictions_csv": "results/metrics/qwen3-8b-vqa-dpo-full/qwen3-8b-vqa-dpo_predictions.csv",
+    "step": 0
+  }
+]

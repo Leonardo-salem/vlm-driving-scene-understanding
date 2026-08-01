@@ -1,0 +1,695 @@
+=== Evaluating VQA checkpoint-50 (50 samples) ===
+[11:33:53] INFO: Loaded 500 eval questions
+[11:33:53] INFO: Limited to 50 samples
+[11:33:53] INFO: Evaluating checkpoint-50...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:33:53] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:10<00:10, 10.53s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.28s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:18<00:00,  9.47s/it]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:34,  1.93s/it]Generating:   4%|▍         | 2/50 [00:02<00:59,  1.23s/it]Generating:   6%|▌         | 3/50 [00:04<01:08,  1.45s/it]Generating:   8%|▊         | 4/50 [00:05<00:59,  1.29s/it]Generating:  10%|█         | 5/50 [00:06<00:49,  1.10s/it]Generating:  12%|█▏        | 6/50 [00:06<00:40,  1.08it/s]Generating:  14%|█▍        | 7/50 [00:07<00:35,  1.22it/s]Generating:  16%|█▌        | 8/50 [00:08<00:42,  1.01s/it]Generating:  18%|█▊        | 9/50 [00:10<00:45,  1.10s/it]Generating:  20%|██        | 10/50 [00:11<00:44,  1.12s/it]Generating:  22%|██▏       | 11/50 [00:12<00:39,  1.01s/it]Generating:  24%|██▍       | 12/50 [00:12<00:35,  1.06it/s]Generating:  26%|██▌       | 13/50 [00:13<00:31,  1.17it/s]Generating:  28%|██▊       | 14/50 [00:14<00:28,  1.25it/s]Generating:  30%|███       | 15/50 [00:15<00:29,  1.19it/s]Generating:  32%|███▏      | 16/50 [00:16<00:31,  1.07it/s]Generating:  34%|███▍      | 17/50 [00:17<00:36,  1.09s/it]Generating:  36%|███▌      | 18/50 [00:18<00:31,  1.01it/s]Generating:  38%|███▊      | 19/50 [00:19<00:31,  1.03s/it]Generating:  40%|████      | 20/50 [00:20<00:34,  1.14s/it]Generating:  42%|████▏     | 21/50 [00:22<00:33,  1.16s/it]Generating:  44%|████▍     | 22/50 [00:22<00:29,  1.06s/it]Generating:  46%|████▌     | 23/50 [00:24<00:28,  1.07s/it]Generating:  48%|████▊     | 24/50 [00:24<00:24,  1.06it/s]Generating:  50%|█████     | 25/50 [00:25<00:24,  1.01it/s]Generating:  52%|█████▏    | 26/50 [00:26<00:20,  1.19it/s]Generating:  54%|█████▍    | 27/50 [00:27<00:20,  1.12it/s]Generating:  56%|█████▌    | 28/50 [00:28<00:19,  1.13it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:17,  1.19it/s]Generating:  60%|██████    | 30/50 [00:29<00:16,  1.20it/s]Generating:  62%|██████▏   | 31/50 [00:30<00:14,  1.33it/s]Generating:  64%|██████▍   | 32/50 [00:32<00:19,  1.07s/it]Generating:  66%|██████▌   | 33/50 [00:33<00:19,  1.15s/it]Generating:  68%|██████▊   | 34/50 [00:34<00:17,  1.07s/it]Generating:  70%|███████   | 35/50 [00:35<00:16,  1.11s/it]Generating:  72%|███████▏  | 36/50 [00:37<00:18,  1.31s/it]Generating:  74%|███████▍  | 37/50 [00:38<00:16,  1.25s/it]Generating:  76%|███████▌  | 38/50 [00:39<00:14,  1.18s/it]Generating:  78%|███████▊  | 39/50 [00:40<00:10,  1.01it/s]Generating:  80%|████████  | 40/50 [00:40<00:09,  1.02it/s]Generating:  82%|████████▏ | 41/50 [00:41<00:08,  1.05it/s]Generating:  84%|████████▍ | 42/50 [00:42<00:07,  1.13it/s]Generating:  86%|████████▌ | 43/50 [00:43<00:05,  1.18it/s]Generating:  88%|████████▊ | 44/50 [00:44<00:05,  1.11it/s]Generating:  90%|█████████ | 45/50 [00:45<00:05,  1.07s/it]Generating:  92%|█████████▏| 46/50 [00:46<00:03,  1.03it/s]Generating:  94%|█████████▍| 47/50 [00:47<00:03,  1.07s/it]Generating:  96%|█████████▌| 48/50 [00:49<00:02,  1.10s/it]Generating:  98%|█████████▊| 49/50 [00:49<00:00,  1.07it/s]Generating: 100%|██████████| 50/50 [00:50<00:00,  1.13it/s]Generating: 100%|██████████| 50/50 [00:50<00:00,  1.01s/it]
+[11:35:07] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-50/checkpoint-50_predictions.csv
+[11:35:07] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-50/checkpoint-50_predictions.csv
+[11:35:22] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 60.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:19,  2.51 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:12,  3.73 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:09,  5.05 examples/s]
+Map:  24%|██▍       | 12/50 [00:01<00:02, 18.15 examples/s]
+Map:  40%|████      | 20/50 [00:01<00:01, 29.55 examples/s]
+Map:  56%|█████▌    | 28/50 [00:01<00:00, 38.24 examples/s]
+Map:  72%|███████▏  | 36/50 [00:01<00:00, 45.30 examples/s]
+Map:  88%|████████▊ | 44/50 [00:01<00:00, 51.03 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 31.46 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 11422.40 examples/s]
+
+[11:35:22] INFO:   checkpoint-50: 60.0%
+[11:35:22] INFO: 
+==================================================
+[11:35:22] INFO: RESULTS
+[11:35:22] INFO: ==================================================
+[11:35:22] INFO:   checkpoint-50: 60.0%
+[11:35:22] INFO: 
+Best: checkpoint-50 (60.0%)
+=== Done checkpoint-50 ===
+=== Evaluating VQA checkpoint-100 (50 samples) ===
+[11:35:29] INFO: Loaded 500 eval questions
+[11:35:29] INFO: Limited to 50 samples
+[11:35:29] INFO: Evaluating checkpoint-100...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:35:29] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.11it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:35,  1.96s/it]Generating:   4%|▍         | 2/50 [00:02<00:58,  1.23s/it]Generating:   6%|▌         | 3/50 [00:03<00:54,  1.16s/it]Generating:   8%|▊         | 4/50 [00:04<00:49,  1.07s/it]Generating:  10%|█         | 5/50 [00:05<00:42,  1.06it/s]Generating:  12%|█▏        | 6/50 [00:05<00:35,  1.25it/s]Generating:  14%|█▍        | 7/50 [00:06<00:30,  1.40it/s]Generating:  16%|█▌        | 8/50 [00:07<00:35,  1.17it/s]Generating:  18%|█▊        | 9/50 [00:08<00:40,  1.01it/s]Generating:  20%|██        | 10/50 [00:09<00:38,  1.05it/s]Generating:  22%|██▏       | 11/50 [00:10<00:32,  1.19it/s]Generating:  24%|██▍       | 12/50 [00:11<00:31,  1.21it/s]Generating:  26%|██▌       | 13/50 [00:11<00:27,  1.35it/s]Generating:  28%|██▊       | 14/50 [00:12<00:26,  1.37it/s]Generating:  30%|███       | 15/50 [00:13<00:27,  1.29it/s]Generating:  32%|███▏      | 16/50 [00:14<00:29,  1.15it/s]Generating:  34%|███▍      | 17/50 [00:15<00:34,  1.05s/it]Generating:  36%|███▌      | 18/50 [00:16<00:34,  1.07s/it]Generating:  38%|███▊      | 19/50 [00:18<00:34,  1.12s/it]Generating:  40%|████      | 20/50 [00:19<00:34,  1.16s/it]Generating:  42%|████▏     | 21/50 [00:20<00:32,  1.12s/it]Generating:  44%|████▍     | 22/50 [00:21<00:30,  1.07s/it]Generating:  46%|████▌     | 23/50 [00:22<00:27,  1.00s/it]Generating:  48%|████▊     | 24/50 [00:22<00:23,  1.13it/s]Generating:  50%|█████     | 25/50 [00:23<00:22,  1.09it/s]Generating:  52%|█████▏    | 26/50 [00:24<00:19,  1.22it/s]Generating:  54%|█████▍    | 27/50 [00:25<00:20,  1.14it/s]Generating:  56%|█████▌    | 28/50 [00:26<00:19,  1.16it/s]Generating:  58%|█████▊    | 29/50 [00:26<00:16,  1.24it/s]Generating:  60%|██████    | 30/50 [00:27<00:15,  1.27it/s]Generating:  62%|██████▏   | 31/50 [00:28<00:14,  1.33it/s]Generating:  64%|██████▍   | 32/50 [00:29<00:15,  1.13it/s]Generating:  66%|██████▌   | 33/50 [00:30<00:13,  1.24it/s]Generating:  68%|██████▊   | 34/50 [00:30<00:12,  1.27it/s]Generating:  70%|███████   | 35/50 [00:32<00:13,  1.12it/s]Generating:  72%|███████▏  | 36/50 [00:33<00:14,  1.04s/it]Generating:  74%|███████▍  | 37/50 [00:34<00:13,  1.05s/it]Generating:  76%|███████▌  | 38/50 [00:35<00:11,  1.03it/s]Generating:  78%|███████▊  | 39/50 [00:35<00:09,  1.14it/s]Generating:  80%|████████  | 40/50 [00:37<00:09,  1.09it/s]Generating:  82%|████████▏ | 41/50 [00:37<00:07,  1.15it/s]Generating:  84%|████████▍ | 42/50 [00:38<00:06,  1.24it/s]Generating:  86%|████████▌ | 43/50 [00:39<00:05,  1.31it/s]Generating:  88%|████████▊ | 44/50 [00:39<00:04,  1.30it/s]Generating:  90%|█████████ | 45/50 [00:40<00:03,  1.27it/s]Generating:  92%|█████████▏| 46/50 [00:41<00:02,  1.38it/s]Generating:  94%|█████████▍| 47/50 [00:42<00:02,  1.19it/s]Generating:  96%|█████████▌| 48/50 [00:43<00:01,  1.15it/s]Generating:  98%|█████████▊| 49/50 [00:43<00:00,  1.33it/s]Generating: 100%|██████████| 50/50 [00:44<00:00,  1.39it/s]Generating: 100%|██████████| 50/50 [00:44<00:00,  1.12it/s]
+[11:36:20] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-100/checkpoint-100_predictions.csv
+[11:36:20] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-100/checkpoint-100_predictions.csv
+[11:36:33] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 52.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:18,  2.64 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:10,  4.52 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.43 examples/s]
+Map:  22%|██▏       | 11/50 [00:00<00:02, 17.45 examples/s]
+Map:  38%|███▊      | 19/50 [00:01<00:01, 28.78 examples/s]
+Map:  54%|█████▍    | 27/50 [00:01<00:00, 37.62 examples/s]
+Map:  70%|███████   | 35/50 [00:01<00:00, 44.39 examples/s]
+Map:  86%|████████▌ | 43/50 [00:01<00:00, 49.43 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 52.60 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 31.78 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 13950.32 examples/s]
+
+[11:36:33] INFO:   checkpoint-100: 52.0%
+[11:36:33] INFO: 
+==================================================
+[11:36:33] INFO: RESULTS
+[11:36:33] INFO: ==================================================
+[11:36:33] INFO:   checkpoint-100: 52.0%
+[11:36:33] INFO: 
+Best: checkpoint-100 (52.0%)
+=== Done checkpoint-100 ===
+=== Evaluating VQA checkpoint-150 (50 samples) ===
+[11:36:40] INFO: Loaded 500 eval questions
+[11:36:40] INFO: Limited to 50 samples
+[11:36:40] INFO: Evaluating checkpoint-150...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:36:40] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:25,  1.74s/it]Generating:   4%|▍         | 2/50 [00:02<01:03,  1.31s/it]Generating:   6%|▌         | 3/50 [00:03<00:57,  1.23s/it]Generating:   8%|▊         | 4/50 [00:04<00:47,  1.03s/it]Generating:  10%|█         | 5/50 [00:05<00:41,  1.08it/s]Generating:  12%|█▏        | 6/50 [00:05<00:35,  1.26it/s]Generating:  14%|█▍        | 7/50 [00:06<00:30,  1.41it/s]Generating:  16%|█▌        | 8/50 [00:07<00:35,  1.19it/s]Generating:  18%|█▊        | 9/50 [00:08<00:40,  1.02it/s]Generating:  20%|██        | 10/50 [00:09<00:40,  1.00s/it]Generating:  22%|██▏       | 11/50 [00:10<00:35,  1.09it/s]Generating:  24%|██▍       | 12/50 [00:11<00:33,  1.13it/s]Generating:  26%|██▌       | 13/50 [00:12<00:31,  1.16it/s]Generating:  28%|██▊       | 14/50 [00:13<00:30,  1.16it/s]Generating:  30%|███       | 15/50 [00:13<00:29,  1.17it/s]Generating:  32%|███▏      | 16/50 [00:15<00:34,  1.03s/it]Generating:  34%|███▍      | 17/50 [00:17<00:44,  1.36s/it]Generating:  36%|███▌      | 18/50 [00:18<00:41,  1.31s/it]Generating:  38%|███▊      | 19/50 [00:19<00:40,  1.29s/it]Generating:  40%|████      | 20/50 [00:21<00:37,  1.25s/it]Generating:  42%|████▏     | 21/50 [00:22<00:33,  1.16s/it]Generating:  44%|████▍     | 22/50 [00:23<00:30,  1.10s/it]Generating:  46%|████▌     | 23/50 [00:23<00:27,  1.02s/it]Generating:  48%|████▊     | 24/50 [00:24<00:23,  1.10it/s]Generating:  50%|█████     | 25/50 [00:25<00:23,  1.08it/s]Generating:  52%|█████▏    | 26/50 [00:26<00:20,  1.19it/s]Generating:  54%|█████▍    | 27/50 [00:27<00:20,  1.12it/s]Generating:  56%|█████▌    | 28/50 [00:27<00:18,  1.21it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:15,  1.36it/s]Generating:  60%|██████    | 30/50 [00:29<00:14,  1.33it/s]Generating:  62%|██████▏   | 31/50 [00:29<00:13,  1.44it/s]Generating:  64%|██████▍   | 32/50 [00:30<00:15,  1.17it/s]Generating:  66%|██████▌   | 33/50 [00:31<00:13,  1.26it/s]Generating:  68%|██████▊   | 34/50 [00:32<00:13,  1.22it/s]Generating:  70%|███████   | 35/50 [00:33<00:13,  1.08it/s]Generating:  72%|███████▏  | 36/50 [00:35<00:17,  1.26s/it]Generating:  74%|███████▍  | 37/50 [00:36<00:16,  1.24s/it]Generating:  76%|███████▌  | 38/50 [00:37<00:13,  1.11s/it]Generating:  78%|███████▊  | 39/50 [00:38<00:10,  1.02it/s]Generating:  80%|████████  | 40/50 [00:39<00:10,  1.02s/it]Generating:  82%|████████▏ | 41/50 [00:40<00:08,  1.04it/s]Generating:  84%|████████▍ | 42/50 [00:40<00:06,  1.15it/s]Generating:  86%|████████▌ | 43/50 [00:41<00:05,  1.23it/s]Generating:  88%|████████▊ | 44/50 [00:42<00:04,  1.30it/s]Generating:  90%|█████████ | 45/50 [00:43<00:04,  1.23it/s]Generating:  92%|█████████▏| 46/50 [00:43<00:03,  1.30it/s]Generating:  94%|█████████▍| 47/50 [00:45<00:02,  1.11it/s]Generating:  96%|█████████▌| 48/50 [00:46<00:01,  1.08it/s]Generating:  98%|█████████▊| 49/50 [00:46<00:00,  1.14it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.23it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.05it/s]
+[11:37:33] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-150/checkpoint-150_predictions.csv
+[11:37:33] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-150/checkpoint-150_predictions.csv
+[11:37:46] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 60.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:18,  2.65 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:10,  4.66 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.40 examples/s]
+Map:  24%|██▍       | 12/50 [00:00<00:02, 18.88 examples/s]
+Map:  40%|████      | 20/50 [00:01<00:00, 30.02 examples/s]
+Map:  56%|█████▌    | 28/50 [00:01<00:00, 39.02 examples/s]
+Map:  72%|███████▏  | 36/50 [00:01<00:00, 45.84 examples/s]
+Map:  88%|████████▊ | 44/50 [00:01<00:00, 51.62 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 32.74 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 17461.72 examples/s]
+
+[11:37:46] INFO:   checkpoint-150: 60.0%
+[11:37:46] INFO: 
+==================================================
+[11:37:46] INFO: RESULTS
+[11:37:46] INFO: ==================================================
+[11:37:46] INFO:   checkpoint-150: 60.0%
+[11:37:46] INFO: 
+Best: checkpoint-150 (60.0%)
+=== Done checkpoint-150 ===
+=== Evaluating VQA checkpoint-200 (50 samples) ===
+[11:37:52] INFO: Loaded 500 eval questions
+[11:37:52] INFO: Limited to 50 samples
+[11:37:52] INFO: Evaluating checkpoint-200...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:37:53] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.18it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:02<01:41,  2.06s/it]Generating:   4%|▍         | 2/50 [00:03<01:07,  1.41s/it]Generating:   6%|▌         | 3/50 [00:04<00:59,  1.28s/it]Generating:   8%|▊         | 4/50 [00:04<00:48,  1.06s/it]Generating:  10%|█         | 5/50 [00:05<00:43,  1.04it/s]Generating:  12%|█▏        | 6/50 [00:06<00:35,  1.22it/s]Generating:  14%|█▍        | 7/50 [00:06<00:31,  1.38it/s]Generating:  16%|█▌        | 8/50 [00:07<00:35,  1.18it/s]Generating:  18%|█▊        | 9/50 [00:09<00:40,  1.01it/s]Generating:  20%|██        | 10/50 [00:10<00:38,  1.03it/s]Generating:  22%|██▏       | 11/50 [00:10<00:35,  1.11it/s]Generating:  24%|██▍       | 12/50 [00:11<00:32,  1.16it/s]Generating:  26%|██▌       | 13/50 [00:12<00:28,  1.29it/s]Generating:  28%|██▊       | 14/50 [00:12<00:27,  1.31it/s]Generating:  30%|███       | 15/50 [00:13<00:27,  1.27it/s]Generating:  32%|███▏      | 16/50 [00:15<00:35,  1.05s/it]Generating:  34%|███▍      | 17/50 [00:17<00:44,  1.35s/it]Generating:  36%|███▌      | 18/50 [00:18<00:41,  1.31s/it]Generating:  38%|███▊      | 19/50 [00:19<00:40,  1.30s/it]Generating:  40%|████      | 20/50 [00:21<00:38,  1.29s/it]Generating:  42%|████▏     | 21/50 [00:22<00:34,  1.20s/it]Generating:  44%|████▍     | 22/50 [00:23<00:30,  1.09s/it]Generating:  46%|████▌     | 23/50 [00:23<00:27,  1.03s/it]Generating:  48%|████▊     | 24/50 [00:24<00:23,  1.10it/s]Generating:  50%|█████     | 25/50 [00:25<00:23,  1.08it/s]Generating:  52%|█████▏    | 26/50 [00:26<00:19,  1.24it/s]Generating:  54%|█████▍    | 27/50 [00:26<00:18,  1.22it/s]Generating:  56%|█████▌    | 28/50 [00:27<00:16,  1.33it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:14,  1.40it/s]Generating:  60%|██████    | 30/50 [00:28<00:14,  1.35it/s]Generating:  62%|██████▏   | 31/50 [00:29<00:13,  1.40it/s]Generating:  64%|██████▍   | 32/50 [00:30<00:15,  1.16it/s]Generating:  66%|██████▌   | 33/50 [00:31<00:13,  1.25it/s]Generating:  68%|██████▊   | 34/50 [00:32<00:12,  1.26it/s]Generating:  70%|███████   | 35/50 [00:33<00:13,  1.12it/s]Generating:  72%|███████▏  | 36/50 [00:34<00:14,  1.00s/it]Generating:  74%|███████▍  | 37/50 [00:35<00:13,  1.02s/it]Generating:  76%|███████▌  | 38/50 [00:36<00:11,  1.06it/s]Generating:  78%|███████▊  | 39/50 [00:37<00:09,  1.18it/s]Generating:  80%|████████  | 40/50 [00:37<00:08,  1.16it/s]Generating:  82%|████████▏ | 41/50 [00:38<00:08,  1.12it/s]Generating:  84%|████████▍ | 42/50 [00:39<00:06,  1.21it/s]Generating:  86%|████████▌ | 43/50 [00:40<00:05,  1.26it/s]Generating:  88%|████████▊ | 44/50 [00:40<00:04,  1.34it/s]Generating:  90%|█████████ | 45/50 [00:41<00:03,  1.26it/s]Generating:  92%|█████████▏| 46/50 [00:42<00:02,  1.35it/s]Generating:  94%|█████████▍| 47/50 [00:43<00:02,  1.14it/s]Generating:  96%|█████████▌| 48/50 [00:44<00:01,  1.10it/s]Generating:  98%|█████████▊| 49/50 [00:45<00:00,  1.26it/s]Generating: 100%|██████████| 50/50 [00:45<00:00,  1.32it/s]Generating: 100%|██████████| 50/50 [00:45<00:00,  1.09it/s]
+[11:38:44] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-200/checkpoint-200_predictions.csv
+[11:38:44] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-200/checkpoint-200_predictions.csv
+[11:38:57] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 60.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:16,  2.92 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:09,  4.97 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.50 examples/s]
+Map:  22%|██▏       | 11/50 [00:00<00:02, 17.79 examples/s]
+Map:  38%|███▊      | 19/50 [00:01<00:01, 29.93 examples/s]
+Map:  54%|█████▍    | 27/50 [00:01<00:00, 39.98 examples/s]
+Map:  70%|███████   | 35/50 [00:01<00:00, 47.86 examples/s]
+Map:  86%|████████▌ | 43/50 [00:01<00:00, 53.93 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 58.03 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 34.15 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 17634.98 examples/s]
+
+[11:38:58] INFO:   checkpoint-200: 60.0%
+[11:38:58] INFO: 
+==================================================
+[11:38:58] INFO: RESULTS
+[11:38:58] INFO: ==================================================
+[11:38:58] INFO:   checkpoint-200: 60.0%
+[11:38:58] INFO: 
+Best: checkpoint-200 (60.0%)
+=== Done checkpoint-200 ===
+=== Evaluating VQA checkpoint-250 (50 samples) ===
+[11:39:04] INFO: Loaded 500 eval questions
+[11:39:04] INFO: Limited to 50 samples
+[11:39:04] INFO: Evaluating checkpoint-250...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:39:04] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.15it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:25,  1.75s/it]Generating:   4%|▍         | 2/50 [00:02<01:02,  1.31s/it]Generating:   6%|▌         | 3/50 [00:03<00:55,  1.17s/it]Generating:   8%|▊         | 4/50 [00:04<00:50,  1.10s/it]Generating:  10%|█         | 5/50 [00:05<00:43,  1.03it/s]Generating:  12%|█▏        | 6/50 [00:06<00:36,  1.20it/s]Generating:  14%|█▍        | 7/50 [00:06<00:31,  1.36it/s]Generating:  16%|█▌        | 8/50 [00:07<00:35,  1.20it/s]Generating:  18%|█▊        | 9/50 [00:09<00:41,  1.00s/it]Generating:  20%|██        | 10/50 [00:10<00:41,  1.03s/it]Generating:  22%|██▏       | 11/50 [00:10<00:35,  1.09it/s]Generating:  24%|██▍       | 12/50 [00:11<00:32,  1.18it/s]Generating:  26%|██▌       | 13/50 [00:12<00:31,  1.19it/s]Generating:  28%|██▊       | 14/50 [00:13<00:32,  1.10it/s]Generating:  30%|███       | 15/50 [00:14<00:30,  1.16it/s]Generating:  32%|███▏      | 16/50 [00:15<00:36,  1.09s/it]Generating:  34%|███▍      | 17/50 [00:17<00:43,  1.33s/it]Generating:  36%|███▌      | 18/50 [00:18<00:42,  1.32s/it]Generating:  38%|███▊      | 19/50 [00:20<00:40,  1.30s/it]Generating:  40%|████      | 20/50 [00:21<00:36,  1.23s/it]Generating:  42%|████▏     | 21/50 [00:22<00:32,  1.14s/it]Generating:  44%|████▍     | 22/50 [00:23<00:29,  1.07s/it]Generating:  46%|████▌     | 23/50 [00:24<00:28,  1.06s/it]Generating:  48%|████▊     | 24/50 [00:24<00:24,  1.08it/s]Generating:  50%|█████     | 25/50 [00:25<00:24,  1.04it/s]Generating:  52%|█████▏    | 26/50 [00:26<00:22,  1.05it/s]Generating:  54%|█████▍    | 27/50 [00:27<00:21,  1.07it/s]Generating:  56%|█████▌    | 28/50 [00:28<00:18,  1.19it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:15,  1.32it/s]Generating:  60%|██████    | 30/50 [00:29<00:15,  1.31it/s]Generating:  62%|██████▏   | 31/50 [00:30<00:14,  1.33it/s]Generating:  64%|██████▍   | 32/50 [00:31<00:15,  1.15it/s]Generating:  66%|██████▌   | 33/50 [00:32<00:14,  1.21it/s]Generating:  68%|██████▊   | 34/50 [00:32<00:12,  1.25it/s]Generating:  70%|███████   | 35/50 [00:33<00:12,  1.17it/s]Generating:  72%|███████▏  | 36/50 [00:35<00:16,  1.15s/it]Generating:  74%|███████▍  | 37/50 [00:36<00:15,  1.17s/it]Generating:  76%|███████▌  | 38/50 [00:37<00:12,  1.04s/it]Generating:  78%|███████▊  | 39/50 [00:38<00:10,  1.04it/s]Generating:  80%|████████  | 40/50 [00:39<00:09,  1.07it/s]Generating:  82%|████████▏ | 41/50 [00:40<00:08,  1.06it/s]Generating:  84%|████████▍ | 42/50 [00:41<00:07,  1.10it/s]Generating:  86%|████████▌ | 43/50 [00:41<00:05,  1.18it/s]Generating:  88%|████████▊ | 44/50 [00:42<00:05,  1.17it/s]Generating:  90%|█████████ | 45/50 [00:43<00:04,  1.13it/s]Generating:  92%|█████████▏| 46/50 [00:44<00:03,  1.24it/s]Generating:  94%|█████████▍| 47/50 [00:45<00:02,  1.08it/s]Generating:  96%|█████████▌| 48/50 [00:46<00:01,  1.06it/s]Generating:  98%|█████████▊| 49/50 [00:47<00:00,  1.04it/s]Generating: 100%|██████████| 50/50 [00:48<00:00,  1.12it/s]Generating: 100%|██████████| 50/50 [00:48<00:00,  1.04it/s]
+[11:39:58] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-250/checkpoint-250_predictions.csv
+[11:39:58] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-250/checkpoint-250_predictions.csv
+[11:40:11] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 54.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:16,  2.92 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:09,  4.94 examples/s]
+Map:  10%|█         | 5/50 [00:00<00:06,  7.41 examples/s]
+Map:  26%|██▌       | 13/50 [00:00<00:01, 21.38 examples/s]
+Map:  42%|████▏     | 21/50 [00:01<00:00, 33.01 examples/s]
+Map:  58%|█████▊    | 29/50 [00:01<00:00, 42.43 examples/s]
+Map:  74%|███████▍  | 37/50 [00:01<00:00, 49.53 examples/s]
+Map:  90%|█████████ | 45/50 [00:01<00:00, 54.40 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 35.03 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 17353.35 examples/s]
+
+[11:40:11] INFO:   checkpoint-250: 54.0%
+[11:40:11] INFO: 
+==================================================
+[11:40:11] INFO: RESULTS
+[11:40:11] INFO: ==================================================
+[11:40:11] INFO:   checkpoint-250: 54.0%
+[11:40:11] INFO: 
+Best: checkpoint-250 (54.0%)
+=== Done checkpoint-250 ===
+=== Evaluating VQA checkpoint-300 (50 samples) ===
+[11:40:18] INFO: Loaded 500 eval questions
+[11:40:18] INFO: Limited to 50 samples
+[11:40:18] INFO: Evaluating checkpoint-300...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:40:18] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.14it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:26,  1.77s/it]Generating:   4%|▍         | 2/50 [00:02<01:03,  1.33s/it]Generating:   6%|▌         | 3/50 [00:03<00:57,  1.23s/it]Generating:   8%|▊         | 4/50 [00:04<00:49,  1.08s/it]Generating:  10%|█         | 5/50 [00:05<00:43,  1.04it/s]Generating:  12%|█▏        | 6/50 [00:06<00:39,  1.12it/s]Generating:  14%|█▍        | 7/50 [00:06<00:34,  1.26it/s]Generating:  16%|█▌        | 8/50 [00:07<00:37,  1.11it/s]Generating:  18%|█▊        | 9/50 [00:09<00:41,  1.02s/it]Generating:  20%|██        | 10/50 [00:10<00:41,  1.05s/it]Generating:  22%|██▏       | 11/50 [00:11<00:39,  1.01s/it]Generating:  24%|██▍       | 12/50 [00:12<00:36,  1.05it/s]Generating:  26%|██▌       | 13/50 [00:12<00:34,  1.09it/s]Generating:  28%|██▊       | 14/50 [00:14<00:34,  1.04it/s]Generating:  30%|███       | 15/50 [00:14<00:31,  1.10it/s]Generating:  32%|███▏      | 16/50 [00:16<00:33,  1.01it/s]Generating:  34%|███▍      | 17/50 [00:17<00:34,  1.04s/it]Generating:  36%|███▌      | 18/50 [00:18<00:33,  1.06s/it]Generating:  38%|███▊      | 19/50 [00:19<00:34,  1.13s/it]Generating:  40%|████      | 20/50 [00:20<00:32,  1.09s/it]Generating:  42%|████▏     | 21/50 [00:21<00:30,  1.04s/it]Generating:  44%|████▍     | 22/50 [00:22<00:30,  1.08s/it]Generating:  46%|████▌     | 23/50 [00:23<00:30,  1.12s/it]Generating:  48%|████▊     | 24/50 [00:24<00:26,  1.00s/it]Generating:  50%|█████     | 25/50 [00:25<00:25,  1.00s/it]Generating:  52%|█████▏    | 26/50 [00:26<00:21,  1.11it/s]Generating:  54%|█████▍    | 27/50 [00:27<00:22,  1.04it/s]Generating:  56%|█████▌    | 28/50 [00:27<00:18,  1.17it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:16,  1.30it/s]Generating:  60%|██████    | 30/50 [00:29<00:18,  1.06it/s]Generating:  62%|██████▏   | 31/50 [00:30<00:17,  1.06it/s]Generating:  64%|██████▍   | 32/50 [00:31<00:18,  1.00s/it]Generating:  66%|██████▌   | 33/50 [00:32<00:15,  1.12it/s]Generating:  68%|██████▊   | 34/50 [00:33<00:13,  1.16it/s]Generating:  70%|███████   | 35/50 [00:34<00:13,  1.07it/s]Generating:  72%|███████▏  | 36/50 [00:36<00:16,  1.16s/it]Generating:  74%|███████▍  | 37/50 [00:37<00:15,  1.16s/it]Generating:  76%|███████▌  | 38/50 [00:38<00:12,  1.01s/it]Generating:  78%|███████▊  | 39/50 [00:38<00:09,  1.10it/s]Generating:  80%|████████  | 40/50 [00:39<00:09,  1.10it/s]Generating:  82%|████████▏ | 41/50 [00:40<00:08,  1.07it/s]Generating:  84%|████████▍ | 42/50 [00:41<00:07,  1.07it/s]Generating:  86%|████████▌ | 43/50 [00:42<00:06,  1.16it/s]Generating:  88%|████████▊ | 44/50 [00:42<00:05,  1.20it/s]Generating:  90%|█████████ | 45/50 [00:43<00:04,  1.16it/s]Generating:  92%|█████████▏| 46/50 [00:44<00:03,  1.22it/s]Generating:  94%|█████████▍| 47/50 [00:45<00:02,  1.05it/s]Generating:  96%|█████████▌| 48/50 [00:46<00:01,  1.03it/s]Generating:  98%|█████████▊| 49/50 [00:47<00:00,  1.20it/s]Generating: 100%|██████████| 50/50 [00:48<00:00,  1.28it/s]Generating: 100%|██████████| 50/50 [00:48<00:00,  1.04it/s]
+[11:41:12] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-300/checkpoint-300_predictions.csv
+[11:41:12] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-300/checkpoint-300_predictions.csv
+[11:41:24] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 54.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:19,  2.49 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:08,  5.86 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.34 examples/s]
+Map:  24%|██▍       | 12/50 [00:00<00:01, 20.02 examples/s]
+Map:  40%|████      | 20/50 [00:01<00:00, 31.35 examples/s]
+Map:  56%|█████▌    | 28/50 [00:01<00:00, 40.15 examples/s]
+Map:  72%|███████▏  | 36/50 [00:01<00:00, 47.48 examples/s]
+Map:  88%|████████▊ | 44/50 [00:01<00:00, 53.16 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 33.30 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 16725.03 examples/s]
+
+[11:41:24] INFO:   checkpoint-300: 54.0%
+[11:41:24] INFO: 
+==================================================
+[11:41:24] INFO: RESULTS
+[11:41:24] INFO: ==================================================
+[11:41:24] INFO:   checkpoint-300: 54.0%
+[11:41:24] INFO: 
+Best: checkpoint-300 (54.0%)
+=== Done checkpoint-300 ===
+=== Evaluating VQA checkpoint-400 (50 samples) ===
+[11:41:31] INFO: Loaded 500 eval questions
+[11:41:31] INFO: Limited to 50 samples
+[11:41:31] INFO: Evaluating checkpoint-400...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:41:31] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.18it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:27,  1.79s/it]Generating:   4%|▍         | 2/50 [00:02<00:53,  1.11s/it]Generating:   6%|▌         | 3/50 [00:03<00:53,  1.14s/it]Generating:   8%|▊         | 4/50 [00:04<00:51,  1.11s/it]Generating:  10%|█         | 5/50 [00:05<00:44,  1.01it/s]Generating:  12%|█▏        | 6/50 [00:06<00:46,  1.06s/it]Generating:  14%|█▍        | 7/50 [00:07<00:41,  1.04it/s]Generating:  16%|█▌        | 8/50 [00:08<00:39,  1.05it/s]Generating:  18%|█▊        | 9/50 [00:09<00:41,  1.01s/it]Generating:  20%|██        | 10/50 [00:10<00:42,  1.06s/it]Generating:  22%|██▏       | 11/50 [00:11<00:36,  1.08it/s]Generating:  24%|██▍       | 12/50 [00:11<00:32,  1.17it/s]Generating:  26%|██▌       | 13/50 [00:12<00:32,  1.15it/s]Generating:  28%|██▊       | 14/50 [00:14<00:34,  1.04it/s]Generating:  30%|███       | 15/50 [00:14<00:31,  1.09it/s]Generating:  32%|███▏      | 16/50 [00:15<00:31,  1.06it/s]Generating:  34%|███▍      | 17/50 [00:17<00:33,  1.02s/it]Generating:  36%|███▌      | 18/50 [00:18<00:33,  1.05s/it]Generating:  38%|███▊      | 19/50 [00:19<00:33,  1.09s/it]Generating:  40%|████      | 20/50 [00:20<00:34,  1.16s/it]Generating:  42%|████▏     | 21/50 [00:21<00:31,  1.09s/it]Generating:  44%|████▍     | 22/50 [00:22<00:30,  1.10s/it]Generating:  46%|████▌     | 23/50 [00:23<00:28,  1.06s/it]Generating:  48%|████▊     | 24/50 [00:24<00:24,  1.07it/s]Generating:  50%|█████     | 25/50 [00:25<00:23,  1.05it/s]Generating:  52%|█████▏    | 26/50 [00:26<00:24,  1.01s/it]Generating:  54%|█████▍    | 27/50 [00:27<00:22,  1.01it/s]Generating:  56%|█████▌    | 28/50 [00:28<00:19,  1.13it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:17,  1.17it/s]Generating:  60%|██████    | 30/50 [00:29<00:16,  1.24it/s]Generating:  62%|██████▏   | 31/50 [00:30<00:15,  1.23it/s]Generating:  64%|██████▍   | 32/50 [00:31<00:16,  1.08it/s]Generating:  66%|██████▌   | 33/50 [00:32<00:14,  1.18it/s]Generating:  68%|██████▊   | 34/50 [00:33<00:13,  1.17it/s]Generating:  70%|███████   | 35/50 [00:34<00:14,  1.05it/s]Generating:  72%|███████▏  | 36/50 [00:36<00:17,  1.25s/it]Generating:  74%|███████▍  | 37/50 [00:37<00:16,  1.23s/it]Generating:  76%|███████▌  | 38/50 [00:38<00:12,  1.07s/it]Generating:  78%|███████▊  | 39/50 [00:38<00:10,  1.02it/s]Generating:  80%|████████  | 40/50 [00:39<00:09,  1.05it/s]Generating:  82%|████████▏ | 41/50 [00:40<00:07,  1.15it/s]Generating:  84%|████████▍ | 42/50 [00:41<00:06,  1.21it/s]Generating:  86%|████████▌ | 43/50 [00:41<00:05,  1.26it/s]Generating:  88%|████████▊ | 44/50 [00:42<00:04,  1.24it/s]Generating:  90%|█████████ | 45/50 [00:43<00:04,  1.19it/s]Generating:  92%|█████████▏| 46/50 [00:44<00:03,  1.27it/s]Generating:  94%|█████████▍| 47/50 [00:45<00:02,  1.13it/s]Generating:  96%|█████████▌| 48/50 [00:46<00:01,  1.10it/s]Generating:  98%|█████████▊| 49/50 [00:46<00:00,  1.26it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.33it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.05it/s]
+[11:42:25] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-400/checkpoint-400_predictions.csv
+[11:42:25] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-400/checkpoint-400_predictions.csv
+[11:42:37] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 54.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:17,  2.78 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:07,  6.13 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.47 examples/s]
+Map:  24%|██▍       | 12/50 [00:00<00:01, 20.42 examples/s]
+Map:  40%|████      | 20/50 [00:01<00:00, 32.40 examples/s]
+Map:  56%|█████▌    | 28/50 [00:01<00:00, 41.95 examples/s]
+Map:  72%|███████▏  | 36/50 [00:01<00:00, 48.93 examples/s]
+Map:  88%|████████▊ | 44/50 [00:01<00:00, 52.55 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 33.89 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 15360.38 examples/s]
+
+[11:42:37] INFO:   checkpoint-400: 54.0%
+[11:42:37] INFO: 
+==================================================
+[11:42:37] INFO: RESULTS
+[11:42:37] INFO: ==================================================
+[11:42:37] INFO:   checkpoint-400: 54.0%
+[11:42:37] INFO: 
+Best: checkpoint-400 (54.0%)
+=== Done checkpoint-400 ===
+=== Evaluating VQA checkpoint-500 (50 samples) ===
+[11:42:44] INFO: Loaded 500 eval questions
+[11:42:44] INFO: Limited to 50 samples
+[11:42:44] INFO: Evaluating checkpoint-500...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:42:44] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.18it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.10it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:25,  1.75s/it]Generating:   4%|▍         | 2/50 [00:02<00:55,  1.15s/it]Generating:   6%|▌         | 3/50 [00:03<00:53,  1.14s/it]Generating:   8%|▊         | 4/50 [00:04<00:48,  1.05s/it]Generating:  10%|█         | 5/50 [00:05<00:41,  1.07it/s]Generating:  12%|█▏        | 6/50 [00:06<00:44,  1.01s/it]Generating:  14%|█▍        | 7/50 [00:07<00:43,  1.00s/it]Generating:  16%|█▌        | 8/50 [00:08<00:42,  1.00s/it]Generating:  18%|█▊        | 9/50 [00:09<00:44,  1.09s/it]Generating:  20%|██        | 10/50 [00:10<00:43,  1.08s/it]Generating:  22%|██▏       | 11/50 [00:11<00:36,  1.08it/s]Generating:  24%|██▍       | 12/50 [00:11<00:31,  1.20it/s]Generating:  26%|██▌       | 13/50 [00:13<00:34,  1.08it/s]Generating:  28%|██▊       | 14/50 [00:14<00:35,  1.02it/s]Generating:  30%|███       | 15/50 [00:14<00:32,  1.09it/s]Generating:  32%|███▏      | 16/50 [00:15<00:30,  1.11it/s]Generating:  34%|███▍      | 17/50 [00:17<00:37,  1.13s/it]Generating:  36%|███▌      | 18/50 [00:18<00:36,  1.15s/it]Generating:  38%|███▊      | 19/50 [00:19<00:36,  1.17s/it]Generating:  40%|████      | 20/50 [00:20<00:33,  1.10s/it]Generating:  42%|████▏     | 21/50 [00:21<00:30,  1.05s/it]Generating:  44%|████▍     | 22/50 [00:22<00:30,  1.08s/it]Generating:  46%|████▌     | 23/50 [00:23<00:25,  1.06it/s]Generating:  48%|████▊     | 24/50 [00:24<00:22,  1.18it/s]Generating:  50%|█████     | 25/50 [00:25<00:25,  1.01s/it]Generating:  52%|█████▏    | 26/50 [00:26<00:25,  1.04s/it]Generating:  54%|█████▍    | 27/50 [00:27<00:22,  1.00it/s]Generating:  56%|█████▌    | 28/50 [00:28<00:19,  1.12it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:18,  1.16it/s]Generating:  60%|██████    | 30/50 [00:29<00:16,  1.19it/s]Generating:  62%|██████▏   | 31/50 [00:30<00:17,  1.08it/s]Generating:  64%|██████▍   | 32/50 [00:32<00:17,  1.01it/s]Generating:  66%|██████▌   | 33/50 [00:32<00:14,  1.13it/s]Generating:  68%|██████▊   | 34/50 [00:33<00:15,  1.03it/s]Generating:  70%|███████   | 35/50 [00:34<00:14,  1.00it/s]Generating:  72%|███████▏  | 36/50 [00:37<00:19,  1.37s/it]Generating:  74%|███████▍  | 37/50 [00:38<00:16,  1.26s/it]Generating:  76%|███████▌  | 38/50 [00:38<00:12,  1.08s/it]Generating:  78%|███████▊  | 39/50 [00:39<00:10,  1.01it/s]Generating:  80%|████████  | 40/50 [00:40<00:09,  1.04it/s]Generating:  82%|████████▏ | 41/50 [00:41<00:07,  1.13it/s]Generating:  84%|████████▍ | 42/50 [00:41<00:06,  1.20it/s]Generating:  86%|████████▌ | 43/50 [00:42<00:05,  1.24it/s]Generating:  88%|████████▊ | 44/50 [00:43<00:05,  1.15it/s]Generating:  90%|█████████ | 45/50 [00:44<00:04,  1.13it/s]Generating:  92%|█████████▏| 46/50 [00:45<00:03,  1.04it/s]Generating:  94%|█████████▍| 47/50 [00:47<00:03,  1.10s/it]Generating:  96%|█████████▌| 48/50 [00:47<00:01,  1.04it/s]Generating:  98%|█████████▊| 49/50 [00:48<00:00,  1.11it/s]Generating: 100%|██████████| 50/50 [00:49<00:00,  1.21it/s]Generating: 100%|██████████| 50/50 [00:49<00:00,  1.02it/s]
+[11:43:40] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-500/checkpoint-500_predictions.csv
+[11:43:40] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-500/checkpoint-500_predictions.csv
+[11:43:53] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 60.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:22,  2.14 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:08,  5.25 examples/s]
+Map:  10%|█         | 5/50 [00:00<00:06,  6.48 examples/s]
+Map:  26%|██▌       | 13/50 [00:01<00:01, 19.84 examples/s]
+Map:  42%|████▏     | 21/50 [00:01<00:00, 31.16 examples/s]
+Map:  58%|█████▊    | 29/50 [00:01<00:00, 40.35 examples/s]
+Map:  74%|███████▍  | 37/50 [00:01<00:00, 47.63 examples/s]
+Map:  90%|█████████ | 45/50 [00:01<00:00, 52.72 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 31.88 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 17530.32 examples/s]
+
+[11:43:53] INFO:   checkpoint-500: 60.0%
+[11:43:53] INFO: 
+==================================================
+[11:43:53] INFO: RESULTS
+[11:43:53] INFO: ==================================================
+[11:43:53] INFO:   checkpoint-500: 60.0%
+[11:43:53] INFO: 
+Best: checkpoint-500 (60.0%)
+=== Done checkpoint-500 ===
+=== Evaluating VQA checkpoint-600 (50 samples) ===
+[11:44:00] INFO: Loaded 500 eval questions
+[11:44:00] INFO: Limited to 50 samples
+[11:44:00] INFO: Evaluating checkpoint-600...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:44:00] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.18it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:28,  1.81s/it]Generating:   4%|▍         | 2/50 [00:02<00:56,  1.17s/it]Generating:   6%|▌         | 3/50 [00:03<00:56,  1.20s/it]Generating:   8%|▊         | 4/50 [00:04<00:50,  1.10s/it]Generating:  10%|█         | 5/50 [00:05<00:45,  1.00s/it]Generating:  12%|█▏        | 6/50 [00:06<00:45,  1.04s/it]Generating:  14%|█▍        | 7/50 [00:07<00:44,  1.04s/it]Generating:  16%|█▌        | 8/50 [00:08<00:45,  1.08s/it]Generating:  18%|█▊        | 9/50 [00:10<00:45,  1.10s/it]Generating:  20%|██        | 10/50 [00:11<00:43,  1.08s/it]Generating:  22%|██▏       | 11/50 [00:11<00:37,  1.03it/s]Generating:  24%|██▍       | 12/50 [00:12<00:33,  1.15it/s]Generating:  26%|██▌       | 13/50 [00:13<00:36,  1.01it/s]Generating:  28%|██▊       | 14/50 [00:14<00:36,  1.01s/it]Generating:  30%|███       | 15/50 [00:15<00:33,  1.06it/s]Generating:  32%|███▏      | 16/50 [00:16<00:31,  1.09it/s]Generating:  34%|███▍      | 17/50 [00:18<00:41,  1.26s/it]Generating:  36%|███▌      | 18/50 [00:19<00:39,  1.25s/it]Generating:  38%|███▊      | 19/50 [00:20<00:38,  1.25s/it]Generating:  40%|████      | 20/50 [00:21<00:35,  1.18s/it]Generating:  42%|████▏     | 21/50 [00:22<00:32,  1.10s/it]Generating:  44%|████▍     | 22/50 [00:24<00:31,  1.12s/it]Generating:  46%|████▌     | 23/50 [00:24<00:26,  1.02it/s]Generating:  48%|████▊     | 24/50 [00:25<00:22,  1.14it/s]Generating:  50%|█████     | 25/50 [00:26<00:26,  1.05s/it]Generating:  52%|█████▏    | 26/50 [00:27<00:25,  1.06s/it]Generating:  54%|█████▍    | 27/50 [00:29<00:25,  1.11s/it]Generating:  56%|█████▌    | 28/50 [00:29<00:21,  1.03it/s]Generating:  58%|█████▊    | 29/50 [00:30<00:19,  1.10it/s]Generating:  60%|██████    | 30/50 [00:31<00:16,  1.20it/s]Generating:  62%|██████▏   | 31/50 [00:32<00:17,  1.12it/s]Generating:  64%|██████▍   | 32/50 [00:33<00:17,  1.02it/s]Generating:  66%|██████▌   | 33/50 [00:34<00:15,  1.08it/s]Generating:  68%|██████▊   | 34/50 [00:35<00:14,  1.09it/s]Generating:  70%|███████   | 35/50 [00:36<00:15,  1.01s/it]Generating:  72%|███████▏  | 36/50 [00:38<00:19,  1.37s/it]Generating:  74%|███████▍  | 37/50 [00:39<00:17,  1.38s/it]Generating:  76%|███████▌  | 38/50 [00:40<00:14,  1.17s/it]Generating:  78%|███████▊  | 39/50 [00:41<00:11,  1.06s/it]Generating:  80%|████████  | 40/50 [00:42<00:10,  1.01s/it]Generating:  82%|████████▏ | 41/50 [00:42<00:08,  1.08it/s]Generating:  84%|████████▍ | 42/50 [00:43<00:06,  1.15it/s]Generating:  86%|████████▌ | 43/50 [00:44<00:06,  1.12it/s]Generating:  88%|████████▊ | 44/50 [00:45<00:05,  1.14it/s]Generating:  90%|█████████ | 45/50 [00:46<00:04,  1.10it/s]Generating:  92%|█████████▏| 46/50 [00:47<00:03,  1.03it/s]Generating:  94%|█████████▍| 47/50 [00:48<00:03,  1.02s/it]Generating:  96%|█████████▌| 48/50 [00:49<00:01,  1.07it/s]Generating:  98%|█████████▊| 49/50 [00:49<00:00,  1.25it/s]Generating: 100%|██████████| 50/50 [00:50<00:00,  1.32it/s]Generating: 100%|██████████| 50/50 [00:50<00:00,  1.01s/it]
+[11:44:57] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-600/checkpoint-600_predictions.csv
+[11:44:57] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-600/checkpoint-600_predictions.csv
+[11:45:09] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 56.00000000000001%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:16,  2.89 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:07,  6.39 examples/s]
+Map:  10%|█         | 5/50 [00:00<00:06,  7.25 examples/s]
+Map:  26%|██▌       | 13/50 [00:00<00:01, 21.52 examples/s]
+Map:  42%|████▏     | 21/50 [00:01<00:00, 32.95 examples/s]
+Map:  58%|█████▊    | 29/50 [00:01<00:00, 42.05 examples/s]
+Map:  74%|███████▍  | 37/50 [00:01<00:00, 48.40 examples/s]
+Map:  90%|█████████ | 45/50 [00:01<00:00, 53.73 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 34.52 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 17531.78 examples/s]
+
+[11:45:10] INFO:   checkpoint-600: 56.00000000000001%
+[11:45:10] INFO: 
+==================================================
+[11:45:10] INFO: RESULTS
+[11:45:10] INFO: ==================================================
+[11:45:10] INFO:   checkpoint-600: 56.0%
+[11:45:10] INFO: 
+Best: checkpoint-600 (56.0%)
+=== Done checkpoint-600 ===
+=== Evaluating VQA checkpoint-800 (50 samples) ===
+[11:45:16] INFO: Loaded 500 eval questions
+[11:45:16] INFO: Limited to 50 samples
+[11:45:16] INFO: Evaluating checkpoint-800...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:45:17] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.14it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:26,  1.76s/it]Generating:   4%|▍         | 2/50 [00:02<00:51,  1.07s/it]Generating:   6%|▌         | 3/50 [00:03<00:52,  1.11s/it]Generating:   8%|▊         | 4/50 [00:04<00:49,  1.07s/it]Generating:  10%|█         | 5/50 [00:05<00:42,  1.07it/s]Generating:  12%|█▏        | 6/50 [00:06<00:42,  1.04it/s]Generating:  14%|█▍        | 7/50 [00:07<00:40,  1.06it/s]Generating:  16%|█▌        | 8/50 [00:08<00:40,  1.03it/s]Generating:  18%|█▊        | 9/50 [00:09<00:40,  1.02it/s]Generating:  20%|██        | 10/50 [00:10<00:39,  1.01it/s]Generating:  22%|██▏       | 11/50 [00:10<00:34,  1.14it/s]Generating:  24%|██▍       | 12/50 [00:11<00:30,  1.25it/s]Generating:  26%|██▌       | 13/50 [00:12<00:31,  1.19it/s]Generating:  28%|██▊       | 14/50 [00:13<00:31,  1.16it/s]Generating:  30%|███       | 15/50 [00:14<00:29,  1.17it/s]Generating:  32%|███▏      | 16/50 [00:15<00:30,  1.11it/s]Generating:  34%|███▍      | 17/50 [00:17<00:41,  1.26s/it]Generating:  36%|███▌      | 18/50 [00:17<00:35,  1.10s/it]Generating:  38%|███▊      | 19/50 [00:19<00:34,  1.11s/it]Generating:  40%|████      | 20/50 [00:20<00:31,  1.06s/it]Generating:  42%|████▏     | 21/50 [00:20<00:29,  1.03s/it]Generating:  44%|████▍     | 22/50 [00:21<00:25,  1.10it/s]Generating:  46%|████▌     | 23/50 [00:22<00:22,  1.22it/s]Generating:  48%|████▊     | 24/50 [00:22<00:19,  1.32it/s]Generating:  50%|█████     | 25/50 [00:23<00:20,  1.22it/s]Generating:  52%|█████▏    | 26/50 [00:24<00:19,  1.20it/s]Generating:  54%|█████▍    | 27/50 [00:25<00:19,  1.17it/s]Generating:  56%|█████▌    | 28/50 [00:26<00:17,  1.27it/s]Generating:  58%|█████▊    | 29/50 [00:26<00:16,  1.29it/s]Generating:  60%|██████    | 30/50 [00:27<00:15,  1.28it/s]Generating:  62%|██████▏   | 31/50 [00:28<00:15,  1.19it/s]Generating:  64%|██████▍   | 32/50 [00:30<00:17,  1.01it/s]Generating:  66%|██████▌   | 33/50 [00:31<00:17,  1.00s/it]Generating:  68%|██████▊   | 34/50 [00:32<00:16,  1.05s/it]Generating:  70%|███████   | 35/50 [00:32<00:13,  1.07it/s]Generating:  72%|███████▏  | 36/50 [00:34<00:16,  1.20s/it]Generating:  74%|███████▍  | 37/50 [00:35<00:15,  1.19s/it]Generating:  76%|███████▌  | 38/50 [00:36<00:12,  1.03s/it]Generating:  78%|███████▊  | 39/50 [00:37<00:10,  1.06it/s]Generating:  80%|████████  | 40/50 [00:38<00:09,  1.07it/s]Generating:  82%|████████▏ | 41/50 [00:38<00:07,  1.16it/s]Generating:  84%|████████▍ | 42/50 [00:39<00:06,  1.21it/s]Generating:  86%|████████▌ | 43/50 [00:40<00:05,  1.27it/s]Generating:  88%|████████▊ | 44/50 [00:41<00:04,  1.28it/s]Generating:  90%|█████████ | 45/50 [00:42<00:04,  1.22it/s]Generating:  92%|█████████▏| 46/50 [00:42<00:03,  1.21it/s]Generating:  94%|█████████▍| 47/50 [00:43<00:02,  1.11it/s]Generating:  96%|█████████▌| 48/50 [00:44<00:01,  1.07it/s]Generating:  98%|█████████▊| 49/50 [00:45<00:00,  1.25it/s]Generating: 100%|██████████| 50/50 [00:46<00:00,  1.31it/s]Generating: 100%|██████████| 50/50 [00:46<00:00,  1.08it/s]
+[11:46:09] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-800/checkpoint-800_predictions.csv
+[11:46:09] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-800/checkpoint-800_predictions.csv
+[11:46:21] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 57.99999999999999%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:16,  2.94 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:07,  6.46 examples/s]
+Map:  10%|█         | 5/50 [00:00<00:06,  7.40 examples/s]
+Map:  26%|██▌       | 13/50 [00:00<00:01, 22.11 examples/s]
+Map:  42%|████▏     | 21/50 [00:00<00:00, 34.02 examples/s]
+Map:  58%|█████▊    | 29/50 [00:01<00:00, 43.42 examples/s]
+Map:  72%|███████▏  | 36/50 [00:01<00:00, 48.91 examples/s]
+Map:  88%|████████▊ | 44/50 [00:01<00:00, 54.34 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 35.14 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 15054.93 examples/s]
+
+[11:46:22] INFO:   checkpoint-800: 57.99999999999999%
+[11:46:22] INFO: 
+==================================================
+[11:46:22] INFO: RESULTS
+[11:46:22] INFO: ==================================================
+[11:46:22] INFO:   checkpoint-800: 58.0%
+[11:46:22] INFO: 
+Best: checkpoint-800 (58.0%)
+=== Done checkpoint-800 ===
+=== Evaluating VQA checkpoint-1000 (50 samples) ===
+[11:46:28] INFO: Loaded 500 eval questions
+[11:46:28] INFO: Limited to 50 samples
+[11:46:28] INFO: Evaluating checkpoint-1000...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:46:28] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.17it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:30,  1.85s/it]Generating:   4%|▍         | 2/50 [00:02<01:04,  1.35s/it]Generating:   6%|▌         | 3/50 [00:03<00:58,  1.24s/it]Generating:   8%|▊         | 4/50 [00:05<00:54,  1.18s/it]Generating:  10%|█         | 5/50 [00:05<00:45,  1.02s/it]Generating:  12%|█▏        | 6/50 [00:06<00:42,  1.03it/s]Generating:  14%|█▍        | 7/50 [00:07<00:38,  1.13it/s]Generating:  16%|█▌        | 8/50 [00:08<00:40,  1.03it/s]Generating:  18%|█▊        | 9/50 [00:09<00:40,  1.00it/s]Generating:  20%|██        | 10/50 [00:10<00:39,  1.00it/s]Generating:  22%|██▏       | 11/50 [00:11<00:34,  1.12it/s]Generating:  24%|██▍       | 12/50 [00:11<00:30,  1.23it/s]Generating:  26%|██▌       | 13/50 [00:13<00:37,  1.00s/it]Generating:  28%|██▊       | 14/50 [00:14<00:34,  1.04it/s]Generating:  30%|███       | 15/50 [00:14<00:32,  1.09it/s]Generating:  32%|███▏      | 16/50 [00:15<00:29,  1.15it/s]Generating:  34%|███▍      | 17/50 [00:16<00:31,  1.04it/s]Generating:  36%|███▌      | 18/50 [00:17<00:29,  1.09it/s]Generating:  38%|███▊      | 19/50 [00:18<00:30,  1.03it/s]Generating:  40%|████      | 20/50 [00:19<00:30,  1.02s/it]Generating:  42%|████▏     | 21/50 [00:20<00:29,  1.01s/it]Generating:  44%|████▍     | 22/50 [00:21<00:25,  1.12it/s]Generating:  46%|████▌     | 23/50 [00:22<00:22,  1.21it/s]Generating:  48%|████▊     | 24/50 [00:22<00:19,  1.31it/s]Generating:  50%|█████     | 25/50 [00:24<00:22,  1.11it/s]Generating:  52%|█████▏    | 26/50 [00:25<00:22,  1.09it/s]Generating:  54%|█████▍    | 27/50 [00:25<00:20,  1.12it/s]Generating:  56%|█████▌    | 28/50 [00:26<00:17,  1.27it/s]Generating:  58%|█████▊    | 29/50 [00:27<00:16,  1.30it/s]Generating:  60%|██████    | 30/50 [00:27<00:15,  1.29it/s]Generating:  62%|██████▏   | 31/50 [00:28<00:14,  1.27it/s]Generating:  64%|██████▍   | 32/50 [00:29<00:15,  1.20it/s]Generating:  66%|██████▌   | 33/50 [00:30<00:13,  1.28it/s]Generating:  68%|██████▊   | 34/50 [00:31<00:12,  1.24it/s]Generating:  70%|███████   | 35/50 [00:32<00:13,  1.13it/s]Generating:  72%|███████▏  | 36/50 [00:33<00:15,  1.10s/it]Generating:  74%|███████▍  | 37/50 [00:35<00:14,  1.14s/it]Generating:  76%|███████▌  | 38/50 [00:35<00:12,  1.01s/it]Generating:  78%|███████▊  | 39/50 [00:36<00:10,  1.08it/s]Generating:  80%|████████  | 40/50 [00:37<00:09,  1.03it/s]Generating:  82%|████████▏ | 41/50 [00:38<00:08,  1.09it/s]Generating:  84%|████████▍ | 42/50 [00:39<00:06,  1.16it/s]Generating:  86%|████████▌ | 43/50 [00:39<00:05,  1.23it/s]Generating:  88%|████████▊ | 44/50 [00:40<00:04,  1.25it/s]Generating:  90%|█████████ | 45/50 [00:41<00:04,  1.21it/s]Generating:  92%|█████████▏| 46/50 [00:42<00:03,  1.24it/s]Generating:  94%|█████████▍| 47/50 [00:43<00:02,  1.08it/s]Generating:  96%|█████████▌| 48/50 [00:44<00:01,  1.15it/s]Generating:  98%|█████████▊| 49/50 [00:44<00:00,  1.32it/s]Generating: 100%|██████████| 50/50 [00:45<00:00,  1.37it/s]Generating: 100%|██████████| 50/50 [00:45<00:00,  1.10it/s]
+[11:47:20] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-1000/checkpoint-1000_predictions.csv
+[11:47:20] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-1000/checkpoint-1000_predictions.csv
+[11:47:32] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 57.99999999999999%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:16,  2.95 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:07,  6.40 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.57 examples/s]
+Map:  22%|██▏       | 11/50 [00:00<00:02, 19.09 examples/s]
+Map:  38%|███▊      | 19/50 [00:00<00:00, 31.98 examples/s]
+Map:  54%|█████▍    | 27/50 [00:01<00:00, 41.98 examples/s]
+Map:  70%|███████   | 35/50 [00:01<00:00, 49.66 examples/s]
+Map:  86%|████████▌ | 43/50 [00:01<00:00, 55.38 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 59.18 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 35.21 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 17467.53 examples/s]
+
+[11:47:33] INFO:   checkpoint-1000: 57.99999999999999%
+[11:47:33] INFO: 
+==================================================
+[11:47:33] INFO: RESULTS
+[11:47:33] INFO: ==================================================
+[11:47:33] INFO:   checkpoint-1000: 58.0%
+[11:47:33] INFO: 
+Best: checkpoint-1000 (58.0%)
+=== Done checkpoint-1000 ===
+=== Evaluating VQA checkpoint-1200 (50 samples) ===
+[11:47:39] INFO: Loaded 500 eval questions
+[11:47:39] INFO: Limited to 50 samples
+[11:47:39] INFO: Evaluating checkpoint-1200...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:47:39] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.14it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:25,  1.75s/it]Generating:   4%|▍         | 2/50 [00:02<00:56,  1.17s/it]Generating:   6%|▌         | 3/50 [00:03<00:56,  1.19s/it]Generating:   8%|▊         | 4/50 [00:04<00:53,  1.16s/it]Generating:  10%|█         | 5/50 [00:05<00:45,  1.01s/it]Generating:  12%|█▏        | 6/50 [00:06<00:48,  1.10s/it]Generating:  14%|█▍        | 7/50 [00:07<00:42,  1.00it/s]Generating:  16%|█▌        | 8/50 [00:09<00:49,  1.17s/it]Generating:  18%|█▊        | 9/50 [00:10<00:50,  1.23s/it]Generating:  20%|██        | 10/50 [00:11<00:50,  1.27s/it]Generating:  22%|██▏       | 11/50 [00:12<00:42,  1.10s/it]Generating:  24%|██▍       | 12/50 [00:13<00:36,  1.03it/s]Generating:  26%|██▌       | 13/50 [00:14<00:35,  1.04it/s]Generating:  28%|██▊       | 14/50 [00:15<00:35,  1.01it/s]Generating:  30%|███       | 15/50 [00:16<00:33,  1.06it/s]Generating:  32%|███▏      | 16/50 [00:17<00:31,  1.08it/s]Generating:  34%|███▍      | 17/50 [00:19<00:43,  1.33s/it]Generating:  36%|███▌      | 18/50 [00:20<00:41,  1.29s/it]Generating:  38%|███▊      | 19/50 [00:21<00:40,  1.29s/it]Generating:  40%|████      | 20/50 [00:22<00:35,  1.20s/it]Generating:  42%|████▏     | 21/50 [00:23<00:33,  1.14s/it]Generating:  44%|████▍     | 22/50 [00:24<00:27,  1.00it/s]Generating:  46%|████▌     | 23/50 [00:25<00:24,  1.11it/s]Generating:  48%|████▊     | 24/50 [00:25<00:22,  1.18it/s]Generating:  50%|█████     | 25/50 [00:26<00:22,  1.11it/s]Generating:  52%|█████▏    | 26/50 [00:27<00:23,  1.03it/s]Generating:  54%|█████▍    | 27/50 [00:28<00:21,  1.06it/s]Generating:  56%|█████▌    | 28/50 [00:29<00:18,  1.19it/s]Generating:  58%|█████▊    | 29/50 [00:30<00:17,  1.22it/s]Generating:  60%|██████    | 30/50 [00:31<00:16,  1.19it/s]Generating:  62%|██████▏   | 31/50 [00:32<00:18,  1.01it/s]Generating:  64%|██████▍   | 32/50 [00:33<00:18,  1.03s/it]Generating:  66%|██████▌   | 33/50 [00:34<00:17,  1.03s/it]Generating:  68%|██████▊   | 34/50 [00:35<00:15,  1.01it/s]Generating:  70%|███████   | 35/50 [00:36<00:15,  1.06s/it]Generating:  72%|███████▏  | 36/50 [00:39<00:20,  1.46s/it]Generating:  74%|███████▍  | 37/50 [00:40<00:19,  1.49s/it]Generating:  76%|███████▌  | 38/50 [00:41<00:15,  1.26s/it]Generating:  78%|███████▊  | 39/50 [00:42<00:12,  1.14s/it]Generating:  80%|████████  | 40/50 [00:43<00:11,  1.16s/it]Generating:  82%|████████▏ | 41/50 [00:44<00:09,  1.04s/it]Generating:  84%|████████▍ | 42/50 [00:45<00:08,  1.01s/it]Generating:  86%|████████▌ | 43/50 [00:45<00:06,  1.07it/s]Generating:  88%|████████▊ | 44/50 [00:46<00:05,  1.12it/s]Generating:  90%|█████████ | 45/50 [00:47<00:04,  1.13it/s]Generating:  92%|█████████▏| 46/50 [00:48<00:04,  1.02s/it]Generating:  94%|█████████▍| 47/50 [00:50<00:03,  1.04s/it]Generating:  96%|█████████▌| 48/50 [00:51<00:02,  1.04s/it]Generating:  98%|█████████▊| 49/50 [00:51<00:00,  1.13it/s]Generating: 100%|██████████| 50/50 [00:52<00:00,  1.21it/s]Generating: 100%|██████████| 50/50 [00:52<00:00,  1.05s/it]
+[11:48:38] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-1200/checkpoint-1200_predictions.csv
+[11:48:38] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-1200/checkpoint-1200_predictions.csv
+[11:48:51] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 57.99999999999999%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:18,  2.70 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:05,  7.93 examples/s]
+Map:  10%|█         | 5/50 [00:00<00:07,  6.36 examples/s]
+Map:  26%|██▌       | 13/50 [00:00<00:01, 20.16 examples/s]
+Map:  42%|████▏     | 21/50 [00:01<00:00, 31.36 examples/s]
+Map:  58%|█████▊    | 29/50 [00:01<00:00, 39.56 examples/s]
+Map:  74%|███████▍  | 37/50 [00:01<00:00, 45.86 examples/s]
+Map:  90%|█████████ | 45/50 [00:01<00:00, 51.11 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 32.78 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 17640.92 examples/s]
+
+[11:48:51] INFO:   checkpoint-1200: 57.99999999999999%
+[11:48:51] INFO: 
+==================================================
+[11:48:51] INFO: RESULTS
+[11:48:51] INFO: ==================================================
+[11:48:51] INFO:   checkpoint-1200: 58.0%
+[11:48:51] INFO: 
+Best: checkpoint-1200 (58.0%)
+=== Done checkpoint-1200 ===
+=== Evaluating VQA checkpoint-1500 (50 samples) ===
+[11:48:57] INFO: Loaded 500 eval questions
+[11:48:57] INFO: Limited to 50 samples
+[11:48:57] INFO: Evaluating checkpoint-1500...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:48:57] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.17it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.12it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:22,  1.69s/it]Generating:   4%|▍         | 2/50 [00:02<00:51,  1.07s/it]Generating:   6%|▌         | 3/50 [00:03<00:53,  1.14s/it]Generating:   8%|▊         | 4/50 [00:04<00:49,  1.07s/it]Generating:  10%|█         | 5/50 [00:05<00:45,  1.01s/it]Generating:  12%|█▏        | 6/50 [00:06<00:40,  1.10it/s]Generating:  14%|█▍        | 7/50 [00:07<00:39,  1.08it/s]Generating:  16%|█▌        | 8/50 [00:08<00:41,  1.02it/s]Generating:  18%|█▊        | 9/50 [00:09<00:42,  1.03s/it]Generating:  20%|██        | 10/50 [00:10<00:39,  1.00it/s]Generating:  22%|██▏       | 11/50 [00:10<00:35,  1.10it/s]Generating:  24%|██▍       | 12/50 [00:11<00:32,  1.17it/s]Generating:  26%|██▌       | 13/50 [00:12<00:31,  1.16it/s]Generating:  28%|██▊       | 14/50 [00:13<00:33,  1.09it/s]Generating:  30%|███       | 15/50 [00:14<00:31,  1.10it/s]Generating:  32%|███▏      | 16/50 [00:15<00:34,  1.02s/it]Generating:  34%|███▍      | 17/50 [00:18<00:45,  1.39s/it]Generating:  36%|███▌      | 18/50 [00:18<00:39,  1.23s/it]Generating:  38%|███▊      | 19/50 [00:20<00:37,  1.20s/it]Generating:  40%|████      | 20/50 [00:21<00:35,  1.18s/it]Generating:  42%|████▏     | 21/50 [00:22<00:31,  1.10s/it]Generating:  44%|████▍     | 22/50 [00:23<00:29,  1.07s/it]Generating:  46%|████▌     | 23/50 [00:24<00:29,  1.08s/it]Generating:  48%|████▊     | 24/50 [00:24<00:24,  1.06it/s]Generating:  50%|█████     | 25/50 [00:25<00:23,  1.05it/s]Generating:  52%|█████▏    | 26/50 [00:26<00:23,  1.03it/s]Generating:  54%|█████▍    | 27/50 [00:27<00:21,  1.08it/s]Generating:  56%|█████▌    | 28/50 [00:28<00:18,  1.22it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:16,  1.25it/s]Generating:  60%|██████    | 30/50 [00:29<00:16,  1.24it/s]Generating:  62%|██████▏   | 31/50 [00:30<00:15,  1.22it/s]Generating:  64%|██████▍   | 32/50 [00:31<00:17,  1.02it/s]Generating:  66%|██████▌   | 33/50 [00:32<00:16,  1.05it/s]Generating:  68%|██████▊   | 34/50 [00:33<00:14,  1.10it/s]Generating:  70%|███████   | 35/50 [00:34<00:14,  1.03it/s]Generating:  72%|███████▏  | 36/50 [00:36<00:17,  1.22s/it]Generating:  74%|███████▍  | 37/50 [00:37<00:15,  1.21s/it]Generating:  76%|███████▌  | 38/50 [00:38<00:12,  1.06s/it]Generating:  78%|███████▊  | 39/50 [00:39<00:11,  1.03s/it]Generating:  80%|████████  | 40/50 [00:40<00:10,  1.01s/it]Generating:  82%|████████▏ | 41/50 [00:41<00:08,  1.09it/s]Generating:  84%|████████▍ | 42/50 [00:41<00:07,  1.13it/s]Generating:  86%|████████▌ | 43/50 [00:42<00:05,  1.17it/s]Generating:  88%|████████▊ | 44/50 [00:43<00:04,  1.20it/s]Generating:  90%|█████████ | 45/50 [00:44<00:04,  1.11it/s]Generating:  92%|█████████▏| 46/50 [00:45<00:03,  1.18it/s]Generating:  94%|█████████▍| 47/50 [00:46<00:02,  1.09it/s]Generating:  96%|█████████▌| 48/50 [00:47<00:01,  1.13it/s]Generating:  98%|█████████▊| 49/50 [00:47<00:00,  1.29it/s]Generating: 100%|██████████| 50/50 [00:48<00:00,  1.34it/s]Generating: 100%|██████████| 50/50 [00:48<00:00,  1.03it/s]
+[11:49:53] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-1500/checkpoint-1500_predictions.csv
+[11:49:53] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-1500/checkpoint-1500_predictions.csv
+[11:50:05] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 70.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:18,  2.71 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:10,  4.71 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:07,  6.20 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.15 examples/s]
+Map:  22%|██▏       | 11/50 [00:00<00:02, 19.21 examples/s]
+Map:  38%|███▊      | 19/50 [00:01<00:00, 31.71 examples/s]
+Map:  54%|█████▍    | 27/50 [00:01<00:00, 40.68 examples/s]
+Map:  70%|███████   | 35/50 [00:01<00:00, 47.05 examples/s]
+Map:  86%|████████▌ | 43/50 [00:01<00:00, 51.37 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 54.14 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 32.11 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 16034.50 examples/s]
+
+[11:50:05] INFO:   checkpoint-1500: 70.0%
+[11:50:05] INFO: 
+==================================================
+[11:50:05] INFO: RESULTS
+[11:50:05] INFO: ==================================================
+[11:50:05] INFO:   checkpoint-1500: 70.0%
+[11:50:05] INFO: 
+Best: checkpoint-1500 (70.0%)
+=== Done checkpoint-1500 ===
+=== Evaluating VQA checkpoint-1800 (50 samples) ===
+[11:50:12] INFO: Loaded 500 eval questions
+[11:50:12] INFO: Limited to 50 samples
+[11:50:12] INFO: Evaluating checkpoint-1800...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:50:12] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.18it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.16it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:02<01:38,  2.02s/it]Generating:   4%|▍         | 2/50 [00:02<00:56,  1.17s/it]Generating:   6%|▌         | 3/50 [00:03<00:53,  1.14s/it]Generating:   8%|▊         | 4/50 [00:04<00:48,  1.05s/it]Generating:  10%|█         | 5/50 [00:05<00:43,  1.03it/s]Generating:  12%|█▏        | 6/50 [00:06<00:43,  1.01it/s]Generating:  14%|█▍        | 7/50 [00:07<00:40,  1.06it/s]Generating:  16%|█▌        | 8/50 [00:08<00:39,  1.05it/s]Generating:  18%|█▊        | 9/50 [00:09<00:39,  1.03it/s]Generating:  20%|██        | 10/50 [00:10<00:40,  1.01s/it]Generating:  22%|██▏       | 11/50 [00:11<00:35,  1.08it/s]Generating:  24%|██▍       | 12/50 [00:11<00:31,  1.19it/s]Generating:  26%|██▌       | 13/50 [00:12<00:31,  1.17it/s]Generating:  28%|██▊       | 14/50 [00:13<00:31,  1.13it/s]Generating:  30%|███       | 15/50 [00:14<00:30,  1.14it/s]Generating:  32%|███▏      | 16/50 [00:15<00:30,  1.11it/s]Generating:  34%|███▍      | 17/50 [00:17<00:43,  1.31s/it]Generating:  36%|███▌      | 18/50 [00:18<00:37,  1.19s/it]Generating:  38%|███▊      | 19/50 [00:19<00:36,  1.17s/it]Generating:  40%|████      | 20/50 [00:20<00:32,  1.08s/it]Generating:  42%|████▏     | 21/50 [00:21<00:28,  1.02it/s]Generating:  44%|████▍     | 22/50 [00:22<00:28,  1.00s/it]Generating:  46%|████▌     | 23/50 [00:23<00:27,  1.02s/it]Generating:  48%|████▊     | 24/50 [00:24<00:23,  1.10it/s]Generating:  50%|█████     | 25/50 [00:25<00:23,  1.07it/s]Generating:  52%|█████▏    | 26/50 [00:25<00:20,  1.16it/s]Generating:  54%|█████▍    | 27/50 [00:26<00:20,  1.10it/s]Generating:  56%|█████▌    | 28/50 [00:27<00:17,  1.24it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:17,  1.21it/s]Generating:  60%|██████    | 30/50 [00:28<00:15,  1.28it/s]Generating:  62%|██████▏   | 31/50 [00:29<00:15,  1.26it/s]Generating:  64%|██████▍   | 32/50 [00:30<00:15,  1.19it/s]Generating:  66%|██████▌   | 33/50 [00:31<00:14,  1.18it/s]Generating:  68%|██████▊   | 34/50 [00:32<00:14,  1.13it/s]Generating:  70%|███████   | 35/50 [00:33<00:14,  1.02it/s]Generating:  72%|███████▏  | 36/50 [00:36<00:19,  1.39s/it]Generating:  74%|███████▍  | 37/50 [00:37<00:17,  1.33s/it]Generating:  76%|███████▌  | 38/50 [00:37<00:13,  1.14s/it]Generating:  78%|███████▊  | 39/50 [00:38<00:11,  1.05s/it]Generating:  80%|████████  | 40/50 [00:39<00:10,  1.02s/it]Generating:  82%|████████▏ | 41/50 [00:40<00:08,  1.09it/s]Generating:  84%|████████▍ | 42/50 [00:41<00:07,  1.14it/s]Generating:  86%|████████▌ | 43/50 [00:41<00:05,  1.22it/s]Generating:  88%|████████▊ | 44/50 [00:42<00:04,  1.25it/s]Generating:  90%|█████████ | 45/50 [00:43<00:04,  1.23it/s]Generating:  92%|█████████▏| 46/50 [00:44<00:03,  1.21it/s]Generating:  94%|█████████▍| 47/50 [00:45<00:02,  1.08it/s]Generating:  96%|█████████▌| 48/50 [00:46<00:01,  1.10it/s]Generating:  98%|█████████▊| 49/50 [00:46<00:00,  1.27it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.36it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.05it/s]
+[11:51:06] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-1800/checkpoint-1800_predictions.csv
+[11:51:06] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-1800/checkpoint-1800_predictions.csv
+[11:51:19] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 54.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:19,  2.57 examples/s]
+Map:   6%|▌         | 3/50 [00:00<00:07,  5.99 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.42 examples/s]
+Map:  24%|██▍       | 12/50 [00:00<00:01, 19.93 examples/s]
+Map:  38%|███▊      | 19/50 [00:01<00:01, 29.49 examples/s]
+Map:  54%|█████▍    | 27/50 [00:01<00:00, 39.12 examples/s]
+Map:  70%|███████   | 35/50 [00:01<00:00, 46.58 examples/s]
+Map:  86%|████████▌ | 43/50 [00:01<00:00, 52.32 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 56.16 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 33.20 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 14337.54 examples/s]
+
+[11:51:19] INFO:   checkpoint-1800: 54.0%
+[11:51:19] INFO: 
+==================================================
+[11:51:19] INFO: RESULTS
+[11:51:19] INFO: ==================================================
+[11:51:19] INFO:   checkpoint-1800: 54.0%
+[11:51:19] INFO: 
+Best: checkpoint-1800 (54.0%)
+=== Done checkpoint-1800 ===
+=== Evaluating VQA checkpoint-2000 (50 samples) ===
+[11:51:25] INFO: Loaded 500 eval questions
+[11:51:25] INFO: Limited to 50 samples
+[11:51:25] INFO: Evaluating checkpoint-2000...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:51:26] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.16it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.17it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:32,  1.88s/it]Generating:   4%|▍         | 2/50 [00:02<01:00,  1.25s/it]Generating:   6%|▌         | 3/50 [00:03<00:55,  1.19s/it]Generating:   8%|▊         | 4/50 [00:04<00:51,  1.12s/it]Generating:  10%|█         | 5/50 [00:05<00:43,  1.03it/s]Generating:  12%|█▏        | 6/50 [00:06<00:41,  1.07it/s]Generating:  14%|█▍        | 7/50 [00:07<00:39,  1.08it/s]Generating:  16%|█▌        | 8/50 [00:08<00:39,  1.07it/s]Generating:  18%|█▊        | 9/50 [00:09<00:39,  1.04it/s]Generating:  20%|██        | 10/50 [00:10<00:41,  1.03s/it]Generating:  22%|██▏       | 11/50 [00:11<00:36,  1.07it/s]Generating:  24%|██▍       | 12/50 [00:11<00:31,  1.20it/s]Generating:  26%|██▌       | 13/50 [00:12<00:31,  1.17it/s]Generating:  28%|██▊       | 14/50 [00:13<00:31,  1.14it/s]Generating:  30%|███       | 15/50 [00:14<00:29,  1.20it/s]Generating:  32%|███▏      | 16/50 [00:15<00:29,  1.16it/s]Generating:  34%|███▍      | 17/50 [00:17<00:39,  1.18s/it]Generating:  36%|███▌      | 18/50 [00:18<00:34,  1.07s/it]Generating:  38%|███▊      | 19/50 [00:18<00:31,  1.02s/it]Generating:  40%|████      | 20/50 [00:20<00:33,  1.11s/it]Generating:  42%|████▏     | 21/50 [00:21<00:30,  1.05s/it]Generating:  44%|████▍     | 22/50 [00:22<00:29,  1.06s/it]Generating:  46%|████▌     | 23/50 [00:23<00:29,  1.08s/it]Generating:  48%|████▊     | 24/50 [00:24<00:24,  1.04it/s]Generating:  50%|█████     | 25/50 [00:24<00:23,  1.05it/s]Generating:  52%|█████▏    | 26/50 [00:25<00:22,  1.09it/s]Generating:  54%|█████▍    | 27/50 [00:26<00:21,  1.06it/s]Generating:  56%|█████▌    | 28/50 [00:27<00:18,  1.20it/s]Generating:  58%|█████▊    | 29/50 [00:28<00:17,  1.23it/s]Generating:  60%|██████    | 30/50 [00:28<00:15,  1.28it/s]Generating:  62%|██████▏   | 31/50 [00:29<00:15,  1.23it/s]Generating:  64%|██████▍   | 32/50 [00:30<00:16,  1.08it/s]Generating:  66%|██████▌   | 33/50 [00:31<00:14,  1.15it/s]Generating:  68%|██████▊   | 34/50 [00:32<00:13,  1.18it/s]Generating:  70%|███████   | 35/50 [00:33<00:13,  1.13it/s]Generating:  72%|███████▏  | 36/50 [00:35<00:18,  1.32s/it]Generating:  74%|███████▍  | 37/50 [00:37<00:17,  1.36s/it]Generating:  76%|███████▌  | 38/50 [00:37<00:13,  1.17s/it]Generating:  78%|███████▊  | 39/50 [00:38<00:12,  1.10s/it]Generating:  80%|████████  | 40/50 [00:39<00:10,  1.06s/it]Generating:  82%|████████▏ | 41/50 [00:40<00:08,  1.05it/s]Generating:  84%|████████▍ | 42/50 [00:41<00:07,  1.10it/s]Generating:  86%|████████▌ | 43/50 [00:42<00:05,  1.18it/s]Generating:  88%|████████▊ | 44/50 [00:42<00:04,  1.23it/s]Generating:  90%|█████████ | 45/50 [00:43<00:04,  1.15it/s]Generating:  92%|█████████▏| 46/50 [00:44<00:03,  1.17it/s]Generating:  94%|█████████▍| 47/50 [00:45<00:02,  1.09it/s]Generating:  96%|█████████▌| 48/50 [00:46<00:01,  1.20it/s]Generating:  98%|█████████▊| 49/50 [00:47<00:00,  1.23it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.29it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.05it/s]
+[11:52:19] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-2000/checkpoint-2000_predictions.csv
+[11:52:19] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-2000/checkpoint-2000_predictions.csv
+[11:52:32] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 60.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:18,  2.60 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:10,  4.46 examples/s]
+Map:  10%|█         | 5/50 [00:00<00:06,  6.83 examples/s]
+Map:  26%|██▌       | 13/50 [00:00<00:01, 19.63 examples/s]
+Map:  40%|████      | 20/50 [00:01<00:01, 29.00 examples/s]
+Map:  56%|█████▌    | 28/50 [00:01<00:00, 37.75 examples/s]
+Map:  72%|███████▏  | 36/50 [00:01<00:00, 44.34 examples/s]
+Map:  88%|████████▊ | 44/50 [00:01<00:00, 49.57 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 31.86 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 16765.15 examples/s]
+
+[11:52:32] INFO:   checkpoint-2000: 60.0%
+[11:52:32] INFO: 
+==================================================
+[11:52:32] INFO: RESULTS
+[11:52:32] INFO: ==================================================
+[11:52:32] INFO:   checkpoint-2000: 60.0%
+[11:52:32] INFO: 
+Best: checkpoint-2000 (60.0%)
+=== Done checkpoint-2000 ===
+=== Evaluating VQA checkpoint-2350 (50 samples) ===
+[11:52:38] INFO: Loaded 500 eval questions
+[11:52:38] INFO: Limited to 50 samples
+[11:52:38] INFO: Evaluating checkpoint-2350...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:52:39] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.15it/s]
+Generating:   0%|          | 0/50 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Generating:   2%|▏         | 1/50 [00:01<01:31,  1.86s/it]Generating:   4%|▍         | 2/50 [00:02<01:02,  1.29s/it]Generating:   6%|▌         | 3/50 [00:03<00:56,  1.20s/it]Generating:   8%|▊         | 4/50 [00:04<00:49,  1.08s/it]Generating:  10%|█         | 5/50 [00:05<00:43,  1.04it/s]Generating:  12%|█▏        | 6/50 [00:06<00:38,  1.15it/s]Generating:  14%|█▍        | 7/50 [00:07<00:38,  1.13it/s]Generating:  16%|█▌        | 8/50 [00:08<00:39,  1.07it/s]Generating:  18%|█▊        | 9/50 [00:09<00:40,  1.01it/s]Generating:  20%|██        | 10/50 [00:10<00:39,  1.00it/s]Generating:  22%|██▏       | 11/50 [00:10<00:34,  1.12it/s]Generating:  24%|██▍       | 12/50 [00:11<00:32,  1.18it/s]Generating:  26%|██▌       | 13/50 [00:12<00:32,  1.16it/s]Generating:  28%|██▊       | 14/50 [00:13<00:30,  1.16it/s]Generating:  30%|███       | 15/50 [00:14<00:29,  1.18it/s]Generating:  32%|███▏      | 16/50 [00:15<00:28,  1.18it/s]Generating:  34%|███▍      | 17/50 [00:17<00:39,  1.20s/it]Generating:  36%|███▌      | 18/50 [00:17<00:34,  1.07s/it]Generating:  38%|███▊      | 19/50 [00:18<00:33,  1.08s/it]Generating:  40%|████      | 20/50 [00:20<00:32,  1.07s/it]Generating:  42%|████▏     | 21/50 [00:20<00:28,  1.03it/s]Generating:  44%|████▍     | 22/50 [00:21<00:27,  1.01it/s]Generating:  46%|████▌     | 23/50 [00:22<00:25,  1.04it/s]Generating:  48%|████▊     | 24/50 [00:23<00:22,  1.15it/s]Generating:  50%|█████     | 25/50 [00:24<00:22,  1.10it/s]Generating:  52%|█████▏    | 26/50 [00:25<00:21,  1.09it/s]Generating:  54%|█████▍    | 27/50 [00:26<00:20,  1.11it/s]Generating:  56%|█████▌    | 28/50 [00:26<00:17,  1.24it/s]Generating:  58%|█████▊    | 29/50 [00:27<00:16,  1.30it/s]Generating:  60%|██████    | 30/50 [00:28<00:14,  1.35it/s]Generating:  62%|██████▏   | 31/50 [00:29<00:15,  1.24it/s]Generating:  64%|██████▍   | 32/50 [00:30<00:18,  1.01s/it]Generating:  66%|██████▌   | 33/50 [00:31<00:15,  1.08it/s]Generating:  68%|██████▊   | 34/50 [00:32<00:15,  1.06it/s]Generating:  70%|███████   | 35/50 [00:33<00:15,  1.00s/it]Generating:  72%|███████▏  | 36/50 [00:35<00:17,  1.25s/it]Generating:  74%|███████▍  | 37/50 [00:36<00:17,  1.33s/it]Generating:  76%|███████▌  | 38/50 [00:37<00:13,  1.14s/it]Generating:  78%|███████▊  | 39/50 [00:38<00:11,  1.01s/it]Generating:  80%|████████  | 40/50 [00:39<00:10,  1.09s/it]Generating:  82%|████████▏ | 41/50 [00:40<00:08,  1.02it/s]Generating:  84%|████████▍ | 42/50 [00:40<00:07,  1.09it/s]Generating:  86%|████████▌ | 43/50 [00:41<00:06,  1.14it/s]Generating:  88%|████████▊ | 44/50 [00:42<00:05,  1.06it/s]Generating:  90%|█████████ | 45/50 [00:43<00:04,  1.03it/s]Generating:  92%|█████████▏| 46/50 [00:44<00:03,  1.03it/s]Generating:  94%|█████████▍| 47/50 [00:45<00:03,  1.00s/it]Generating:  96%|█████████▌| 48/50 [00:46<00:01,  1.08it/s]Generating:  98%|█████████▊| 49/50 [00:47<00:00,  1.26it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.30it/s]Generating: 100%|██████████| 50/50 [00:47<00:00,  1.05it/s]
+[11:53:33] INFO: Saved 50 predictions to results/metrics/qwen3-4b-vqa/checkpoint-2350/checkpoint-2350_predictions.csv
+[11:53:33] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-4b-vqa/checkpoint-2350/checkpoint-2350_predictions.csv
+[11:53:45] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 50 predictions.
+Matched 50 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (50/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 64.0%
+
+Map:   0%|          | 0/50 [00:00<?, ? examples/s]
+Map:   2%|▏         | 1/50 [00:00<00:18,  2.65 examples/s]
+Map:   4%|▍         | 2/50 [00:00<00:10,  4.66 examples/s]
+Map:   8%|▊         | 4/50 [00:00<00:08,  5.34 examples/s]
+Map:  22%|██▏       | 11/50 [00:00<00:02, 17.39 examples/s]
+Map:  38%|███▊      | 19/50 [00:01<00:01, 29.01 examples/s]
+Map:  54%|█████▍    | 27/50 [00:01<00:00, 37.92 examples/s]
+Map:  68%|██████▊   | 34/50 [00:01<00:00, 43.83 examples/s]
+Map:  84%|████████▍ | 42/50 [00:01<00:00, 49.40 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 53.32 examples/s]
+Map: 100%|██████████| 50/50 [00:01<00:00, 32.07 examples/s]
+
+Filter:   0%|          | 0/50 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 50/50 [00:00<00:00, 16139.39 examples/s]
+
+[11:53:45] INFO:   checkpoint-2350: 64.0%
+[11:53:45] INFO: 
+==================================================
+[11:53:45] INFO: RESULTS
+[11:53:45] INFO: ==================================================
+[11:53:45] INFO:   checkpoint-2350: 64.0%
+[11:53:45] INFO: 
+Best: checkpoint-2350 (64.0%)
+=== Done checkpoint-2350 ===

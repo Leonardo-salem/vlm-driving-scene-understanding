@@ -1,0 +1,57 @@
+Downloading 50 image archives to /data3/ad-vlm-thesis/data/raw/covla/
+[1/50] 2022-07-14--14-32-55--10_first: downloading... extracting... 600 images
+[2/50] 2022-07-14--14-32-55--11_first: downloading... extracting... 600 images
+[3/50] 2022-07-19--11-55-49--22_first: downloading... extracting... 600 images
+[4/50] 2022-07-19--13-42-48--114_first: downloading... extracting... 600 images
+[5/50] 2022-07-21--10-42-48--73_first: downloading... extracting... 600 images
+[6/50] 2022-07-21--15-11-45--19_first: downloading... extracting... 600 images
+[7/50] 2022-07-21--15-11-45--44_first: downloading... extracting... 600 images
+[8/50] 2022-07-25--10-16-29--124_first: downloading... extracting... 600 images
+[9/50] 2022-07-25--10-16-29--134_first: downloading... extracting... 600 images
+[10/50] 2022-07-25--10-16-29--58_first: downloading... extracting... 600 images
+[11/50] 2022-07-25--13-35-05--31_first: downloading... extracting... 600 images
+[12/50] 2022-08-01--13-53-21--53_first: downloading... extracting... 600 images
+[13/50] 2022-08-09--13-20-00--84_first: downloading... extracting... 600 images
+[14/50] 2022-08-17--15-36-34--77_first: downloading... extracting... 600 images
+[15/50] 2022-08-26--10-17-35--17_first: downloading... extracting... 600 images
+[16/50] 2022-08-31--14-45-14--75_first: downloading... extracting... 600 images
+[17/50] 2022-09-05--14-57-03--6_first: downloading... extracting... 600 images
+[18/50] 2022-09-05--19-59-44--6_first: downloading... extracting... 600 images
+[19/50] 2022-09-08--15-26-15--52_first: downloading... extracting... 600 images
+[20/50] 2022-09-13--08-20-11--27_first: downloading... extracting... 600 images
+[21/50] 2022-09-21--16-58-26--24_first: downloading... extracting... 600 images
+[22/50] 2022-10-17--16-27-49--31_first: downloading... extracting... 600 images
+[23/50] 2022-10-20--10-31-55--172_first: downloading... extracting... 600 images
+[24/50] 2022-10-20--10-31-55--176_first: downloading... extracting... 600 images
+[25/50] 2022-10-21--14-38-35--92_first: downloading... extracting... 600 images
+[26/50] 2022-10-24--14-51-50--50_first: downloading... extracting... 600 images
+[27/50] 2022-10-24--15-52-05--20_first: downloading... extracting... 600 images
+[28/50] 2022-10-26--15-11-29--55_first: downloading... extracting... 600 images
+[29/50] 2022-10-27--12-02-59--67_first: downloading... extracting... 600 images
+[30/50] 2022-10-31--15-02-03--37_first: downloading... extracting... 600 images
+[31/50] 2022-11-10--10-34-30--132_first: downloading... extracting... 600 images
+[32/50] 2022-11-17--10-27-07--131_first: downloading... extracting... 600 images
+[33/50] 2022-11-18--11-55-41--134_first: downloading... extracting... 600 images
+[34/50] 2022-11-18--11-55-41--30_first: downloading... extracting... 600 images
+[35/50] 2022-11-21--13-20-46--25_first: downloading... extracting... 600 images
+[36/50] 2022-11-25--13-07-38--110_first: downloading... extracting... 600 images
+[37/50] 2022-12-02--15-31-01--16_first: downloading... extracting... 600 images
+[38/50] 2022-12-02--16-20-35--27_first: downloading... extracting... 600 images
+[39/50] 2022-12-05--10-17-04--48_first: downloading... extracting... 600 images
+[40/50] 2022-12-06--15-03-31--13_first: downloading... extracting... 600 images
+[41/50] 2022-12-06--15-03-31--65_first: downloading... extracting... 600 images
+[42/50] 2022-12-14--11-33-48--110_first: downloading... extracting... 600 images
+[43/50] 2022-12-14--11-33-48--73_first: downloading... extracting... 600 images
+[44/50] 2022-12-14--13-39-11--21_first: downloading... extracting... 600 images
+[45/50] 2022-12-15--12-07-19--93_first: downloading... extracting... 600 images
+[46/50] 2022-12-19--12-54-00--106_first: downloading... extracting... 600 images
+[47/50] 2022-12-19--15-32-57--6_first: downloading... extracting... 600 images
+[48/50] 2022-12-20--12-44-31--44_first: downloading... extracting... 600 images
+[49/50] 2022-12-20--14-57-51--47_first: downloading... extracting... 600 images
+[50/50] 2022-12-23--13-57-07--129_first: downloading... /home/ubuntu/miniconda3-persistent/envs/vlm-mobility/lib/python3.9/site-packages/huggingface_hub/file_download.py:801: UserWarning: Not enough free disk space to download the file. The expected file size is: 1494.51 MB. The target location /home/ubuntu/.cache/huggingface/hub/datasets--turing-motors--CoVLA-Dataset-Mini/blobs only has 1258.08 MB free disk space.
+  warnings.warn(
+/home/ubuntu/miniconda3-persistent/envs/vlm-mobility/lib/python3.9/site-packages/huggingface_hub/file_download.py:801: UserWarning: Not enough free disk space to download the file. The expected file size is: 1494.51 MB. The target location /home/ubuntu/.cache/huggingface/hub/datasets--turing-motors--CoVLA-Dataset-Mini/blobs only has 1258.07 MB free disk space.
+  warnings.warn(
+FAILED: Data processing error: CAS service error : IO Error: No space left on device (os error 28)
+
+Done!

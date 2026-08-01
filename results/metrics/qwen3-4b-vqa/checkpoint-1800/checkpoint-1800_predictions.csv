@@ -1,0 +1,51 @@
+question_id,segment_id,answer
+0007efb46bd4323120fcfe5046bf8b27,ce3084593e16b501a27dbbef7b2aa653,"No, I am not legally allowed because there is no traffic light and it would be dangerous if I were to proceed straight"
+0078d30631c287c02400ee1c66f7a56a,74f8db8cfd196bdaf188f43e2aba689d,"No, there is no cycle lane."
+00c2c186d458a64e22c4a8b6264afba7,ee230014b451c96aa1e690f112ed6738,"No, I do not need to stop because there is no traffic ahead and it is safe to proceed straight through the intersection."
+01b047b2c93e93b77576fdc847ee6ec7,88005f114b4afb9e1c9e30c022a1ff6d,I am accelerating because there is enough space to continue ahead and I want to maintain my speed.
+0235b71544efeec1e859a1f00330bb0f,671f88abd84414b26768da2aa6f6a65f,"Yes, there is a traffic island with a traffic signal that is currently red."
+02383afb5fa8609c0509c6ad683270d0,8e9323f72ccc4b6637f4f27f0657f3d4,I am accelerating to complete the left turn timely and safely as there is no obstacle or traffic ahead of me.
+02ef913d821daa46aa36c9b74dbe53b0,40d730969d4fd2469790189ae721bd10,I am starting because the zebra crossing is clear and there are no pedestrians crossing.
+02f75a2261669fc4f359047a4821f5b2,2a469a9042a47e4c68cadfaa7bdb4519,"No, I should not deceleration because there is no immediate hazard or reason to slow down."
+031eb66c4c5c72601232b93f318e9486,46d5b17141fa51e9654427ff1fb7ffc7,"Yes, it is safe to turn left into the intersection as there are no vehicles or pedestrians in my way."
+0325dc94bcb09bffe5214a5baafe9b1e,f6d832c4b3279c6491278500918e792e,"No, there is no immediate hazard ahead as I am currently decelerating to let the pedestrian safely cross the road."
+033495d1f5a21b60b6460284b3d37c0b,e2e859bb03ca10ec89d45bd16c3879ce,"No, there is no other vehicle in my lane."
+036f4fddcb253239788dbe6081892c1c,63ffb065cf9859665335ab371b593f41,"No, my lane is clear at this moment."
+04686c2681702c75cc8f57dc07f5ef17,b6e397dd9a84bf1151e4c8d27f6e03fa,"I can see four pedestrians crossing, two in black and one each in orange and white."
+04738557fefe2ff778dd87389fc271d5,c6d32ceb5dc0f07b80646e9d629126a2,I am accelerating to complete the left turn timely and safely as there is no traffic ahead of me.
+04c9f9e10e0af69ea8b3c3ab075893cd,0fc7c33bf1d778e944d5e374e64240bb,"The traffic lights are green, indicating that it is safe to proceed through the intersection."
+05052ff0141a5cde9312dbc372ff20b5,590371e02b04e7d99853064a97ed3fe1,"Yes, there is heavy traffic due to the red car ahead and other cars behind it."
+06406192a47022c3435fc373360598eb,e2f2517cb762eb532be383cae04d652a,"I am observing a 5-lane road with one lane for each direction, and there is a traffic island separating them."
+0641f041cb81f100b1df6b5397b54a35,f376bb31c1f1f01cb9aa5c2887800ab1,"Yes, I am correctly positioned in my lane and following the road markings for going straight."
+0697de3bf28c992032793ece0210a09e,fee75bebc1fae19b92ee5fd77e6eecb7,"Yes, it is safe to turn left as the traffic lights have turned green and there is no immediate danger in doing so."
+06b3e36dcd8b203f5dd698aca32339bc,a395b347e02d4f0bf9d69da3ebd52ea4,I am paying attention to the traffic lights because they indicate when I can proceed or stop.
+06b54dd9e9244b30a5701ec23ff1797a,97a2a11eb970cb429cf1cf8457123fab,There is one black car parked on my left side of the road.
+06bbcb4587ad9d9547ff6786fd2c3bef,d082bdc55d81a79652063c87996514aa,"No, there is no obstacle in my way as I am currently overtaking two buses parked at the bus stop."
+07bf78706413664d71743c8b9d4ca404,852232e46c71d346dcb9f223647c0970,I am not currently following any vehicle as I am accelerating and there is no traffic ahead of me in my lane.
+08215e84afb69324eff6b9b9450ed095,cea4263f7822855aab6ef0c1263712bf,"No, there are no buses in the current frame."
+090aa262fdb85ac783a265ad66481fa2,76cb389da4bde25d3af627968de66278,"Yes, I can accelerate because there is no traffic ahead of me and it is safe to do so."
+09b2700134f738d7277082de652309f0,8755e0bc3abbc4807dc090bc9129f6ec,I am accelerating because there is enough space to continue ahead.
+0a551fcd11e0ea60b295b39a35b45581,69de30a10f550407d84c778f9ae9570c,"No, there is no space ahead of me because I am following a truck that is stationary at an intersection."
+0a8c3ff0818fe1b9b4e29b078f6dae73,2a3e08c04123f3cb76368ec6f2800ae6,I am currently following a moped.
+0adc3c3547a46f7b95446d1557f053bc,852232e46c71d346dcb9f223647c0970,accelerating because there is enough space to continue ahead and the traffic lights are green.
+0ae8a0bf679482f6d1ebb948aefb071d,a395b347e02d4f0bf9d69da3ebd52ea4,"No, there are no traffic lights for my lane."
+0b1b671f378e31f1be98c5c3cb58dbfd,a55026aa4029fd3db4f6738006a50675,I am decelerating to let the cyclist ahead merge into my lane safely.
+0c5e38b13986cfe96a71ed037e275d6c,0e4e17ad8f45c7bcce2c1ac65f83b10c,"The driver should pay attention to the traffic lights, pedestrians crossing the road and cyclists ahead of me."
+0c8e9268f24b1dc414c21ebacd24ced9,00fb5ab9e2d508c573d588652cf0d025,I am decelerating to maintain a safe distance from the cyclist ahead of me.
+0cdc01fff914cdf537dd15c519079c1a,55e44f08b5e036f3807756a162e3f66b,I am maintaining my speed and position in order to keep a safe distance from the cyclist ahead of me.
+0d5fbb5197af15189455c9da13703355,8f3964238bb3d551e806cb73f2182835,"No, there is no obstruction preventing me from advancing as I am currently stopped at an intersection because the"
+0e26830feddb885743bb074007bc5caa,e07246bab040227c8561572a226333d5,My ideal speed would be to maintain my current speed as I am already decelerating for the upcoming intersection.
+0e52d62342e9fd6a85c77e204cb566a5,a92897f3de30fa1578ddf84dbf708ebe,"Yes, it is safe to maintain my current speed as there is no traffic ahead of me and I am not exceeding the speed limit."
+0e6f7ee826af1a21a3dd636be2483b6c,e9148b5d1dc3d42ae93cb718d1585aca,"Yes, there are traffic lights and they are currently red."
+0f0ded19aa951c8f46e0dc3b3f0bcf1a,01dbcf4b079b49b6ca34c0475492380c,"accelerating, as there is enough space to continue ahead before the intersection."
+0f21bfdcdb7599a29d5524d925a6397e,556f9177eda8301534e145f1d2287736,"No, I cannot make a left or right turn as the traffic lights to do so are red."
+0f3c9f993c64ea0780dacf473b0afe1f,b5e17d77ec428f982132bf4a2badac0e,"Yes, there is one traffic light and it is green."
+0fa0e48f0af0b835c0f75ed28fd3f7df,0ad3c6571f5aff651d43b4014b693e94,"No, there is no traffic on my lane or in any other direction."
+10a7bd5799404bd96e7281383457cff2,cea4263f7822855aab6ef0c1263712bf,"No, there is no pedestrian crossing visible in this situation."
+1109aa77084d1420cd0a6af1c0347abb,0ff4996e9ca57453795987c48245dc15,I am decelerating to safely navigate the traffic ahead of me.
+110acb6b1a76a8e7f39c550b1874b547,0f54dedab4ab997e8cdf97c570146292,"Yes, there is an obstacle in my way: a pedestrian crossing the road ahead."
+113cceb17f30a3bc543bdfc7dbaa3b99,590371e02b04e7d99853064a97ed3fe1,I am decelerating to maintain a safe distance from the cyclist ahead of me.
+117ee766ebc732db16529f2225e19f29,6589b1e61fdd4905f501cccac9241d0b,"No, I cannot change lanes because there is no adjacent lane to my right and it would be unsafe to attempt to do so."
+118cc31bd8b2b03e3643d0163d864a8f,2a3e08c04123f3cb76368ec6f2800ae6,"No, the motorbike is not in my lane; it is in the opposite direction."
+11c88d44b70010194299119179ae67b4,7cf8c089882c2b649b788bbd01d6e94f,The traffic light is red.
+12cbc435b94b93f32039174dd1e9289c,9a4487ea65f5fc2dd9afccc5bfa5d329,"No, there is no pedestrian crossing right now."

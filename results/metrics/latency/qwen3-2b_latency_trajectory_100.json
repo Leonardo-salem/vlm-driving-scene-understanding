@@ -1,0 +1,19 @@
+[
+  {
+    "task": "trajectory",
+    "checkpoint": "results/checkpoints/qwen3-2b-trajectory/checkpoint-1500",
+    "num_samples": 100,
+    "warmup": 3,
+    "latency_mean_s": 5.908355965230016,
+    "latency_std_s": 0.8682213439137765,
+    "latency_min_s": 3.104182000000037,
+    "latency_max_s": 7.085687195999981,
+    "latency_median_s": 6.035061541499999,
+    "tokens_mean": 213.91,
+    "tokens_std": 31.75534443207946,
+    "gpu": "NVIDIA L40",
+    "gpu_memory_gb": "47.6",
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "quantization": "bf16"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "question_id": "0007efb46bd4323120fcfe5046bf8b27",
+    "segment_id": "ce3084593e16b501a27dbbef7b2aa653",
+    "question": "Are you legally allowed to make a right turn at this intersection?",
+    "answer": "Yes, I am allowed to turn right at this junction as there is no sign indicating that it is prohibited.",
+    "references": [
+      "Yes.",
+      "Yes."
+    ],
+    "greedy_answer": "Yes, I am legally allowed and it is safe for me to make the right turn as there are no signs or indications prohibiting",
+    "all_candidates": [
+      "Yes, I am legally allowed and it is safe for me to make the right turn as there are no signs or indications prohibiting",
+      "Yes, I am permitted to turn right as indicated by the sign and arrow.",
+      "No, I am not legally allowed as there is no indication that it is permitted for me to do so.",
+      "Yes, I am allowed to turn right at this junction as there is no sign indicating that it is prohibited.",
+      "Yes, I am permitted to make right turns under the given traffic conditions.",
+      "No, I am not permitted to make any turns here because of the sign indicating \"no turn\".",
+      "Yes, I can make a legal right turn as there is no sign or marking prohibiting it.",
+      "No, I am not legally allowed because there is no traffic sign or light indicating that it is permitted for me to do so."
+    ],
+    "all_scores": [
+      0.932626485824585,
+      0.9320737719535828,
+      0.06524369865655899,
+      0.9418246746063232,
+      0.939504861831665,
+      0.06489841639995575,
+      0.9366871118545532,
+      0.07017303258180618
+    ],
+    "best_idx": 3,
+    "greedy_correct": true,
+    "best_correct": true,
+    "best_probability": 0.9418246746063232
+  },
+  {
+    "question_id": "0078d30631c287c02400ee1c66f7a56a",
+    "segment_id": "74f8db8cfd196bdaf188f43e2aba689d",
+    "question": "Is the cyclist in a dedicated cycle lane?",
+    "answer": "No, there is no bike lane and cyclists ride in the same direction as traffic.",
+    "references": [
+      "No. The cyclist is driving in front of us.",
+      "The cyclist is not in a dedicated cycle lane."
+    ],
+    "greedy_answer": "No, there is no bike lane and cyclists are expected to ride within the traffic flow.",
+    "all_candidates": [
+      "No, there is no bike lane and cyclists are expected to ride within the traffic flow.",
+      "No, the cyclist is not in a designated bike lane but rather in the traffic flow with me.",
+      "No, there is no designated bike lane for cyclists; they're riding in the same direction as the traffic flow.",
+      "No, there is no bike lane and I am following the cyclist who is not in any marked cycle lane.",
+      "No, there is no designated bike lane present.",
+      "No, there is no designated bike lane and the cyclist is riding in my left lane.",
+      "No, there is no bike lane and cyclists ride in the same direction as traffic.",
+      "No, the cyclist is not in a designated bike lane but is instead positioned to my right and I am following them."
+    ],
+    "all_scores": [
+      0.9036546349525452,
+      0.893147349357605,
+      0.8937313556671143,
+      0.8839393258094788,
+      0.9103978872299194,
+      0.8878035545349121,
+      0.9153834581375122,
+      0.8720682859420776
+    ],
+    "best_idx": 6,
+    "greedy_correct": true,
+    "best_correct": true,
+    "best_probability": 0.9153834581375122
+  },
+  {
+    "question_id": "00c2c186d458a64e22c4a8b6264afba7",
+    "segment_id": "ee230014b451c96aa1e690f112ed6738",
+    "question": "Do you need to come to a stop? What factors contribute to this decision?",
+    "answer": "Yes, I need to slow down and be prepared to stop if necessary as there is a pedestrian crossing ahead.",
+    "references": [
+      "Yes, I need to stop. There is a pedestrian crossing, and there are vehicles in the upcoming intersection.",
+      "Yes. We are at a junction without right of way, and there is also a pedestrian crossing the road."
+    ],
+    "greedy_answer": "No, I don't need to stop because there is no traffic ahead and the road is clear.",
+    "all_candidates": [
+      "No, I don't need to stop because there is no traffic ahead and the road is clear.",
+      "Yes, I need to slow down and be prepared to stop if necessary as there is a pedestrian crossing ahead.",
+      "No, I do not need to stop as there is no traffic ahead of me and the road is clear.",
+      "Yes, I need to slow down and be prepared to stop because there is a pedestrian crossing ahead who might not notice me",
+      "No, I don't need to stop because there is no traffic ahead and the road is clear.",
+      "I do not need to stop as there is no immediate hazard or obstruction in my path, and I am maintaining speed because of",
+      "No, I do not need to stop as there is no immediate hazard or obstacle in my path that requires me to decelerate or stop.",
+      "No, I do not need to stop because there is no obstacle or hazard in my way and the road ahead is clear."
+    ],
+    "all_scores": [
+      0.060767412185668945,
+      0.9114477634429932,
+      0.060498517006635666,
+      0.8993210792541504,
+      0.060767412185668945,
+      0.0765765905380249,
+      0.056923218071460724,
+      0.05862905830144882
+    ],
+    "best_idx": 1,
+    "greedy_correct": false,
+    "best_correct": true,
+    "best_probability": 0.9114477634429932
+  },
+  {
+    "question_id": "01b047b2c93e93b77576fdc847ee6ec7",
+    "segment_id": "88005f114b4afb9e1c9e30c022a1ff6d",
+    "question": "Why are you accelerating?",
+    "answer": "I am accelerating because there is enough space ahead of me to continue at a higher speed.",
+    "references": [
+      "Because the van ahead is pulling away.",
+      "Because the van in front is moving off."
+    ],
+    "greedy_answer": "I am accelerating because there is enough space ahead of me to continue at a higher speed safely.",
+    "all_candidates": [
+      "I am accelerating because there is enough space ahead of me to continue at a higher speed safely.",
+      "I am accelerating because there is enough space ahead of me to continue at a higher speed safely.",
+      "I am accelerating because there is enough space ahead to continue and I need to match the speed of the traffic around",
+      "I am accelerating because there is enough space ahead and I need to complete the right turn timely and safely.",
+      "I am accelerating because there is enough space ahead to continue at a higher speed safely.",
+      "I am accelerating because there is enough space ahead of me to continue at a higher speed.",
+      "I am accelerating because there is enough space to continue ahead and it is safe to do so.",
+      "I am accelerating because there is enough space ahead of me to continue my journey safely and efficiently."
+    ],
+    "all_scores": [
+      0.8065091967582703,
+      0.8065091967582703,
+      0.7983007431030273,
+      0.41036486625671387,
+      0.8118969798088074,
+      0.8554758429527283,
+      0.6936089992523193,
+      0.37043601274490356
+    ],
+    "best_idx": 5,
+    "greedy_correct": true,
+    "best_correct": true,
+    "best_probability": 0.8554758429527283
+  },
+  {
+    "question_id": "0235b71544efeec1e859a1f00330bb0f",
+    "segment_id": "671f88abd84414b26768da2aa6f6a65f",
+    "question": "Is there a traffic light in sight? If so, what color is it exhibiting?",
+    "answer": "Yes, there is a traffic signal ahead and its current state is yellow.",
+    "references": [
+      "Yes, green at the start, then changing to yellow.",
+      "Yes, the traffic light is green and then turns to amber."
+    ],
+    "greedy_answer": "Yes, there is a traffic signal and it is currently displaying green lights.",
+    "all_candidates": [
+      "Yes, there is a traffic signal and it is currently displaying green lights.",
+      "Yes, I can see a traffic signal that is displaying an amber light.",
+      "Yes, there is a traffic island with two traffic lights and they're both green.",
+      "Yes, there is a traffic signal and it is currently showing red.",
+      "Yes, there is a traffic signal and it is displaying an amber light.",
+      "Yes, there's a traffic signal and its current indication is green.",
+      "Yes, I see a green arrow for my direction and red lights for other directions.",
+      "Yes, there is a traffic signal ahead and its current state is yellow."
+    ],
+    "all_scores": [
+      0.5374864339828491,
+      0.40245532989501953,
+      0.23544363677501678,
+      0.13254414498806,
+      0.3346414268016815,
+      0.5496360659599304,
+      0.4500327706336975,
+      0.8632298707962036
+    ],
+    "best_idx": 7,
+    "greedy_correct": true,
+    "best_correct": true,
+    "best_probability": 0.8632298707962036
+  },
+  {
+    "question_id": "02383afb5fa8609c0509c6ad683270d0",
+    "segment_id": "8e9323f72ccc4b6637f4f27f0657f3d4",
+    "question": "What is the current action and its justification? Answer in the form \"action, justification\".",
+    "answer": "Decelerating to let the pedestrian safely cross the road ahead because pedestrians have priority over vehicles at",
+    "references": [
+      "Stopping, to let pedestrians cross at the zebra crossing.",
+      "Slowing down and breaking, 2 pedestrians are crossing on a marked crosswalk."
+    ],
+    "greedy_answer": "accelerating, because there is enough space to continue ahead.",
+    "all_candidates": [
+      "accelerating, because there is enough space to continue ahead.",
+      "Accelerating because there is enough space ahead to continue driving safely.",
+      "accelerate, because there is enough space to continue ahead.",
+      "accelerating, because there is enough space to continue ahead.",
+      "accelerating, because there is enough space to continue ahead.",
+      "Decelerating to let the pedestrian safely cross the road ahead because pedestrians have priority over vehicles at",
+      "accelerating, there is enough space to continue ahead.",
+      "Accelerating, because there is enough space ahead to continue driving safely."
+    ],
+    "all_scores": [
+      0.06109879910945892,
+      0.0784415677189827,
+      0.058804113417863846,
+      0.06109879910945892,
+      0.06109879910945892,
+      0.9213030338287354,
+      0.0644536018371582,
+      0.07837048172950745
+    ],
+    "best_idx": 5,
+    "greedy_correct": false,
+    "best_correct": true,
+    "best_probability": 0.9213030338287354
+  },
+  {
+    "question_id": "02ef913d821daa46aa36c9b74dbe53b0",
+    "segment_id": "40d730969d4fd2469790189ae721bd10",
+    "question": "What is the current action and its justification? Answer in the form \"action, justification\".",
+    "answer": "accelerate because the zebra crossing has become clear once the pedestrians have finished crossing.",
+    "references": [
+      "Stay stationary then accelerate, pedestrians crossing on zebra crossing.",
+      "The car starts, as the pedestrians finish crossing the road."
+    ],
+    "greedy_answer": "accelerating, because the zebra crossing has become clear once the pedestrians have finished crossing.",
+    "all_candidates": [
+      "accelerating, because the zebra crossing has become clear once the pedestrians have finished crossing.",
+      "Accelerating, because the zebra crossing has become clear once the pedestrians have finished crossing.",
+      "Accelerating because the zebra crossing has become clear once the pedestrians have finished crossing.",
+      "accelerating because the zebra crossing has become clear once the pedestrians have finished crossing.",
+      "Accelerating, because the zebra crossing has become clear once all pedestrians have finished crossing.",
+      "accelerate because the zebra crossing has become clear once the pedestrians have finished crossing.",
+      "Accelerating because the zebra crossing has become clear once the pedestrians have finished crossing.",
+      "accelerating, because the zebra crossing is clear and there are no pedestrians crossing."
+    ],
+    "all_scores": [
+      0.8957709074020386,
+      0.8957709074020386,
+      0.9061592817306519,
+      0.9061592817306519,
+      0.8902564644813538,
+      0.9077188968658447,
+      0.9061592817306519,
+      0.7599088549613953
+    ],
+    "best_idx": 5,
+    "greedy_correct": true,
+    "best_correct": true,
+    "best_probability": 0.9077188968658447
+  },
+  {
+    "question_id": "02f75a2261669fc4f359047a4821f5b2",
+    "segment_id": "2a469a9042a47e4c68cadfaa7bdb4519",
+    "question": "Should you decelerate? Why?",
+    "answer": "No, I should not deceler because there is enough space ahead to continue accelerating safely.",
+    "references": [
+      "No, there is enough distance between us and the vehicle ahead.",
+      "No.  The vehicle ahead is not decelerating and there are no other obstacles."
+    ],
+    "greedy_answer": "No, I should not deceler because there is enough space ahead to continue at my current speed safely.",
+    "all_candidates": [
+      "No, I should not deceler because there is enough space ahead to continue at my current speed safely.",
+      "No, I should not deceler because there is enough space ahead of me to continue my current speed safely.",
+      "No, I should not deceler because there is enough space ahead to continue accelerating safely.",
+      "No, I should not deceler because there is no immediate hazard or obstacle in my path and I am currently maintaining",
+      "No, I should not deceler because there is enough space ahead of me to continue my current speed safely.",
+      "No, I should not deceler because there is no reason to slow down at this moment.",
+      "No, I should not deceler because there is enough space to continue ahead and no immediate hazards or obstacles in my",
+      "No, I should not deceler because there is enough space to continue ahead."
+    ],
+    "all_scores": [
+      0.9075390696525574,
+      0.9002249240875244,
+      0.9253299236297607,
+      0.8350152373313904,
+      0.9002249240875244,
+      0.8843505382537842,
+      0.8860622048377991,
+      0.9153738021850586
+    ],
+    "best_idx": 2,
+    "greedy_correct": true,
+    "best_correct": true,
+    "best_probability": 0.9253299236297607
+  },
+  {
+    "question_id": "031eb66c4c5c72601232b93f318e9486",
+    "segment_id": "46d5b17141fa51e9654427ff1fb7ffc7",
+    "question": "Is it safe to enter the intersection at this time?",
+    "answer": "Yes, it is safe for me to enter because I am proceeding straight and the traffic lights are green.",
+    "references": [
+      "Yes.",
+      "It is safe to enter the intersection because the traffic light is green."
+    ],
+    "greedy_answer": "Yes, it is safe to proceed as the traffic lights are green and there are no obstacles or hazards in my way.",
+    "all_candidates": [
+      "Yes, it is safe to proceed as the traffic lights are green and there are no obstacles or hazards in my way.",
+      "Yes, it is safe to proceed as the traffic lights have turned green and there are no vehicles in my way.",
+      "Yes, it is safe for me to enter because I am proceeding straight and the traffic lights are green.",
+      "Yes, it is safe to proceed straight as the traffic light is green and there are no obstacles or hazards in my way.",
+      "Yes, it is safe to proceed through the intersection as there are no obstacles or hazards in my way and I am paying",
+      "Yes, it is safe to proceed because the traffic lights for my direction are green and there are no obstacles in my way.",
+      "Yes, as the traffic lights for my direction of travel are green, it is safe to proceed through the intersection.",
+      "Yes, it is safe for me to proceed straight as the traffic lights are green and there is no danger in doing so."
+    ],
+    "all_scores": [
+      0.9177867770195007,
+      0.9124006628990173,
+      0.9369627833366394,
+      0.9118506908416748,
+      0.8213185667991638,
+      0.9162049889564514,
+      0.934257984161377,
+      0.9263486862182617
+    ],
+    "best_idx": 2,
+    "greedy_correct": true,
+    "best_correct": true,
+    "best_probability": 0.9369627833366394
+  },
+  {
+    "question_id": "0325dc94bcb09bffe5214a5baafe9b1e",
+    "segment_id": "f6d832c4b3279c6491278500918e792e",
+    "question": "Can you spot any hazard ahead?",
+    "answer": "No, there is no immediate hazard in my path as I am currently decelerating to let the pedestrian safely cross the road",
+    "references": [
+      "Yes, potentially. A pedestrian crossing in the middle of the road a few meters ahead.",
+      "Yes, there is one pedestrian on the road."
+    ],
+    "greedy_answer": "No, there is no immediate hazard ahead as I am maintaining my speed and following the road conditions.",
+    "all_candidates": [
+      "No, there is no immediate hazard ahead as I am maintaining my speed and following the road conditions.",
+      "No, there is no immediate hazard ahead as the road is clear and I am maintaining my speed within the speed limit.",
+      "No, there is no immediate hazard detected in my current situation.",
+      "No, there is no immediate hazard ahead as I am maintaining my speed and following the road conditions safely.",
+      "No, there is no immediate danger or obstacle in my path as I am maintaining speed and following traffic rules.",
+      "No, there is no immediate hazard ahead as the road is clear and I am maintaining my speed within the limit.",
+      "No, there is no immediate hazard in my path as I am currently decelerating to let the pedestrian safely cross the road",
+      "No, there is no immediate hazard in my path as the road ahead is clear and I am maintaining a safe distance from all"
+    ],
+    "all_scores": [
+      0.09089409559965134,
+      0.15752746164798737,
+      0.04093707352876663,
+      0.10198059678077698,
+      0.07926445454359055,
+      0.13271759450435638,
+      0.18284767866134644,
+      0.14702335000038147
+    ],
+    "best_idx": 6,
+    "greedy_correct": false,
+    "best_correct": false,
+    "best_probability": 0.18284767866134644
+  }
+]

@@ -1,0 +1,32 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+[15:44:03] INFO: Loaded 6000 eval samples from data/processed/trajectory_val.json
+[15:44:03] INFO: Evaluating checkpoint-1900...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[15:44:05] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.07s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.10s/it]
+Predicting:   0%|          | 0/50 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Predicting:   2%|▏         | 1/50 [00:22<18:26, 22.58s/it]Predicting:   4%|▍         | 2/50 [00:44<17:41, 22.11s/it]Predicting:   6%|▌         | 3/50 [01:06<17:25, 22.24s/it]Predicting:   8%|▊         | 4/50 [01:28<16:54, 22.05s/it]Predicting:  10%|█         | 5/50 [01:50<16:31, 22.03s/it]Predicting:  12%|█▏        | 6/50 [02:12<16:02, 21.87s/it]Predicting:  14%|█▍        | 7/50 [02:32<15:19, 21.39s/it]Predicting:  16%|█▌        | 8/50 [02:55<15:15, 21.80s/it]Predicting:  18%|█▊        | 9/50 [03:17<15:00, 21.96s/it]Predicting:  20%|██        | 10/50 [03:40<14:57, 22.44s/it]Predicting:  22%|██▏       | 11/50 [04:02<14:26, 22.23s/it]Predicting:  24%|██▍       | 12/50 [04:23<13:53, 21.94s/it]Predicting:  26%|██▌       | 13/50 [04:46<13:39, 22.14s/it]Predicting:  28%|██▊       | 14/50 [05:07<13:06, 21.83s/it]Predicting:  30%|███       | 15/50 [05:30<12:51, 22.03s/it]Predicting:  32%|███▏      | 16/50 [05:52<12:26, 21.96s/it]Predicting:  34%|███▍      | 17/50 [06:14<12:12, 22.21s/it]Predicting:  36%|███▌      | 18/50 [06:37<11:56, 22.39s/it]Predicting:  38%|███▊      | 19/50 [07:00<11:39, 22.57s/it]Predicting:  40%|████      | 20/50 [07:23<11:18, 22.62s/it]Predicting:  42%|████▏     | 21/50 [07:45<10:51, 22.45s/it]Predicting:  44%|████▍     | 22/50 [08:06<10:21, 22.19s/it]Predicting:  46%|████▌     | 23/50 [08:29<10:01, 22.27s/it]Predicting:  48%|████▊     | 24/50 [08:52<09:43, 22.43s/it]Predicting:  50%|█████     | 25/50 [09:14<09:17, 22.32s/it]Predicting:  52%|█████▏    | 26/50 [09:36<08:57, 22.38s/it]Predicting:  54%|█████▍    | 27/50 [10:00<08:41, 22.67s/it]Predicting:  56%|█████▌    | 28/50 [10:22<08:17, 22.59s/it]Predicting:  58%|█████▊    | 29/50 [10:44<07:53, 22.54s/it]Predicting:  60%|██████    | 30/50 [11:06<07:25, 22.27s/it]Predicting:  62%|██████▏   | 31/50 [11:29<07:04, 22.37s/it]Predicting:  64%|██████▍   | 32/50 [11:50<06:37, 22.11s/it]Predicting:  66%|██████▌   | 33/50 [12:11<06:10, 21.81s/it]Predicting:  68%|██████▊   | 34/50 [12:33<05:48, 21.78s/it]Predicting:  70%|███████   | 35/50 [12:56<05:30, 22.02s/it]Predicting:  72%|███████▏  | 36/50 [13:17<05:07, 21.93s/it]Predicting:  74%|███████▍  | 37/50 [13:42<04:54, 22.63s/it]Predicting:  76%|███████▌  | 38/50 [14:03<04:27, 22.25s/it]Predicting:  78%|███████▊  | 39/50 [14:24<04:01, 21.98s/it]Predicting:  80%|████████  | 40/50 [14:46<03:39, 21.92s/it]Predicting:  82%|████████▏ | 41/50 [15:09<03:18, 22.09s/it]Predicting:  84%|████████▍ | 42/50 [15:31<02:57, 22.13s/it]Predicting:  86%|████████▌ | 43/50 [15:53<02:35, 22.21s/it]Predicting:  88%|████████▊ | 44/50 [16:14<02:11, 21.91s/it]Predicting:  90%|█████████ | 45/50 [16:37<01:50, 22.12s/it]Predicting:  92%|█████████▏| 46/50 [17:00<01:29, 22.33s/it]Predicting:  94%|█████████▍| 47/50 [17:24<01:08, 22.82s/it]Predicting:  96%|█████████▌| 48/50 [17:48<00:46, 23.35s/it]Predicting:  98%|█████████▊| 49/50 [18:11<00:23, 23.07s/it]Predicting: 100%|██████████| 50/50 [18:33<00:00, 22.87s/it]Predicting: 100%|██████████| 50/50 [18:33<00:00, 22.27s/it]
+[16:02:47] INFO: Saved predictions to results/metrics/trajectory/fixed_quant/checkpoint-1900_predictions.json
+[16:02:47] INFO: 
+=======================================================
+[16:02:47] INFO:   Trajectory Evaluation: checkpoint-1900
+[16:02:47] INFO: =======================================================
+[16:02:47] INFO:   Samples:       50
+[16:02:47] INFO:   Parse rate:    100.0% (50/50)
+[16:02:47] INFO:   ADE (overall): 0.5848 m  (std: 0.5514)
+[16:02:47] INFO:   ADE @ 1s:      0.1478 m
+[16:02:47] INFO:   ADE @ 2s:      0.3275 m
+[16:02:47] INFO:   ADE @ 3s:      0.5848 m
+[16:02:47] INFO:   FDE @ 3s:      1.2708 m  (std: 1.2537)
+[16:02:47] INFO:   ---
+[16:02:47] INFO:   Const. vel. baseline ADE: 0.9187 m
+[16:02:47] INFO:   Const. vel. baseline FDE: 2.1028 m
+[16:02:47] INFO: =======================================================
+[16:02:47] INFO: 
+=======================================================
+[16:02:47] INFO: SUMMARY
+[16:02:47] INFO: =======================================================
+[16:02:47] INFO:   checkpoint-1900: ADE=0.5848m  FDE=1.2708m  parse=100%
+[16:02:47] INFO:   Const. velocity baseline: ADE=0.9187m  FDE=2.1028m
+[16:02:47] INFO: 
+Best: checkpoint-1900 (ADE=0.5848m)

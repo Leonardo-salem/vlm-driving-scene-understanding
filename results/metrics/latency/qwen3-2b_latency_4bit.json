@@ -1,0 +1,53 @@
+[
+  {
+    "task": "grounding",
+    "checkpoint": "results/checkpoints/qwen3-2b_grounding_qlora/checkpoint-800",
+    "num_samples": 20,
+    "warmup": 3,
+    "latency_mean_s": 2.766,
+    "latency_std_s": 0.092,
+    "latency_min_s": 2.445,
+    "latency_max_s": 2.859,
+    "latency_median_s": 2.795,
+    "tokens_mean": 32.4,
+    "tokens_std": 1.1,
+    "gpu": "NVIDIA L40",
+    "gpu_memory_gb": "47.6",
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "quantization": "4-bit NF4"
+  },
+  {
+    "task": "vqa",
+    "checkpoint": "results/checkpoints/qwen3-2b-vqa/checkpoint-100",
+    "num_samples": 20,
+    "warmup": 3,
+    "latency_mean_s": 1.560,
+    "latency_std_s": 0.446,
+    "latency_min_s": 0.911,
+    "latency_max_s": 2.488,
+    "latency_median_s": 1.418,
+    "tokens_mean": 17.7,
+    "tokens_std": 5.3,
+    "gpu": "NVIDIA L40",
+    "gpu_memory_gb": "47.6",
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "quantization": "4-bit NF4"
+  },
+  {
+    "task": "trajectory",
+    "checkpoint": "results/checkpoints/qwen3-2b-trajectory/checkpoint-1500",
+    "num_samples": 20,
+    "warmup": 3,
+    "latency_mean_s": 19.406,
+    "latency_std_s": 0.905,
+    "latency_min_s": 17.756,
+    "latency_max_s": 21.247,
+    "latency_median_s": 19.318,
+    "tokens_mean": 229.2,
+    "tokens_std": 11.0,
+    "gpu": "NVIDIA L40",
+    "gpu_memory_gb": "47.6",
+    "model": "Qwen/Qwen3-VL-2B-Instruct",
+    "quantization": "4-bit NF4"
+  }
+]

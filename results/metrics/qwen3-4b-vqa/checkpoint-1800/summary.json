@@ -1,0 +1,8 @@
+[
+  {
+    "checkpoint": "checkpoint-1800",
+    "score": 54.0,
+    "predictions_csv": "results/metrics/qwen3-4b-vqa/checkpoint-1800/checkpoint-1800_predictions.csv",
+    "step": 0
+  }
+]

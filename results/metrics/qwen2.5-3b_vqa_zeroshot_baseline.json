@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "fine_tuned": false,
+  "method": "zero-shot",
+  "test_questions": 500,
+  "correct": 225,
+  "accuracy": 0.45,
+  "scoring_time_min": 0.1,
+  "image_max_pixels": 50176,
+  "system_prompt": "Answer the question about the driving scene concisely in 1-2 sentences. Be direct and factual."
+}

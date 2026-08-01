@@ -1,0 +1,22 @@
+{
+  "vqa": {
+    "lingo_judge_accuracy": 0.528,
+    "lingo_judge_correct": 264,
+    "lingo_judge_total": 500,
+    "total_samples": 500
+  },
+  "trajectory": {
+    "total_samples": 500,
+    "valid_samples": 500,
+    "parse_failures": 0,
+    "parse_success_rate": 1.0,
+    "ADE_1s": 0.17657210709517904,
+    "ADE_2s": 0.3936501629375999,
+    "ADE_3s": 0.7047054620870945,
+    "FDE_3s": 1.5301854547457268,
+    "ADE_1s_std": 0.21298937852023173,
+    "ADE_2s_std": 0.4676633552515457,
+    "ADE_3s_std": 0.784975061283507,
+    "FDE_3s_std": 1.641059009933712
+  }
+}

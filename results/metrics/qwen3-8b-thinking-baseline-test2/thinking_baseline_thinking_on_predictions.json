@@ -1,0 +1,142 @@
+[
+  {
+    "question_id": "0007efb46bd4323120fcfe5046bf8b27",
+    "segment_id": "ce3084593e16b501a27dbbef7b2aa653",
+    "question": "Are you legally allowed to make a right turn at this intersection?",
+    "answer": "So, let's look at the first frame.",
+    "raw_answer": "So, let's look at the first frame. The road has markings, and there's a pedestrian crossing. Wait, in the first image, the street is a bit wet, maybe rainy. But for turning right, we need to check if there's any traffic sign or signal that prohibits it. In the first part of the video (0.1s), there's no visible \"no right turn\" sign. However, sometimes intersections have specific rules. Also, the speed limit sign says 20, but that's about speed, not turning. Wait\u2014wait, in some places, even if ther",
+    "references": [
+      "Yes.",
+      "Yes."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.13448050618171692
+  },
+  {
+    "question_id": "0078d30631c287c02400ee1c66f7a56a",
+    "segment_id": "74f8db8cfd196bdaf188f43e2aba689d",
+    "question": "Is the cyclist in a dedicated cycle lane?",
+    "answer": "So, let's look at the video frame.",
+    "raw_answer": "So, let's look at the video frame. The road has markings. In the first frame, there's a cyclist with a blue bag. The street has \"CYCLE\" written on it, and there's also a bike symbol. Wait, but is it a dedicated lane? Dedicated cycle lanes usually have physical barriers or clear markings that separate them from traffic. Let me check the image again. The cyclist is on a road where the word \"CYCLES\" is painted, but maybe it's a shared space? Wait, no\u2014wait, the road markings: in some places, they ha",
+    "references": [
+      "No. The cyclist is driving in front of us.",
+      "The cyclist is not in a dedicated cycle lane."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.24205917119979858
+  },
+  {
+    "question_id": "00c2c186d458a64e22c4a8b6264afba7",
+    "segment_id": "ee230014b451c96aa1e690f112ed6738",
+    "question": "Do you need to come to a stop? What factors contribute to this decision?",
+    "answer": "So, let's look at the video frame.",
+    "raw_answer": "So, let's look at the video frame. First, check for traffic signs or signals. There's a 20 mph sign, but that's speed limit, not stop. Then, pedestrians: in the second frame (maybe it's a sequence), there's a pedestrian crossing. Wait, the first frame shows a street with cars parked, no immediate stop needed. But maybe the next part\u2014wait, the user provided two frames. Let me check again.\n\nFirst frame: clear road, no pedestrians crossing, just parked cars and buildings. Second frame: a pedestrian",
+    "references": [
+      "Yes, I need to stop. There is a pedestrian crossing, and there are vehicles in the upcoming intersection.",
+      "Yes. We are at a junction without right of way, and there is also a pedestrian crossing the road."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.11234169453382492
+  },
+  {
+    "question_id": "01b047b2c93e93b77576fdc847ee6ec7",
+    "segment_id": "88005f114b4afb9e1c9e30c022a1ff6d",
+    "question": "Why are you accelerating?",
+    "answer": "Got it, let's look at the video frame.",
+    "raw_answer": "Got it, let's look at the video frame. The scene is a street with vehicles. The car in front (a white van) might be moving, but we need to see if there's a reason for acceleration. Wait, the user is asking why I'm accelerating. But as an AI, I don't have a physical presence. However, maybe the context is that the vehicle (from which the camera is recording) is accelerating. Let's check the frames.\n\nIn the first frame, the road has markings, buildings, pedestrians. The second frame shows more mov",
+    "references": [
+      "Because the van ahead is pulling away.",
+      "Because the van in front is moving off."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.18790411949157715
+  },
+  {
+    "question_id": "0235b71544efeec1e859a1f00330bb0f",
+    "segment_id": "671f88abd84414b26768da2aa6f6a65f",
+    "question": "Is there a traffic light in sight? If so, what color is it exhibiting?",
+    "answer": "So, let's look at the video frame.",
+    "raw_answer": "So, let's look at the video frame. In the first frame (0.1 seconds), there's a traffic signal on the right side of the road. The traffic light is yellow. Wait, let me check again. The user provided two frames: 0.3 and 0, but maybe the key is to see if there's any traffic light visible. In frame 0 (the first one), there are traffic lights. Let's confirm. The left side has a traffic lamp, and the right also. The color\u2014yellow. So yes, there is a trafficlight, and it's yellow.\n</think>\n\nYes, there a",
+    "references": [
+      "Yes, green at the start, then changing to yellow.",
+      "Yes, the traffic light is green and then turns to amber."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.1864776909351349
+  },
+  {
+    "question_id": "02383afb5fa8609c0509c6ad683270d0",
+    "segment_id": "8e9323f72ccc4b6637f4f27f0657f3d4",
+    "question": "What is the current action and its justification? Answer in the form \"action, justification\".",
+    "answer": "Got it, let's look at the video frame.",
+    "raw_answer": "Got it, let's look at the video frame. The car is moving forward, right? In the first frame, there's a silver car ahead, but then in the next frame (0.1s), the car seems to be approaching an intersection or maybe turning. Wait, the pedestrians are crossing, so the car might need to stop. But wait, the action here\u2014what's happening?\n\nWait, the user wants the current actions of the vehicle. Let's check the frames. At 0.3 seconds, the car is probably stopping because pedestrians are in the crosswalk",
+    "references": [
+      "Stopping, to let pedestrians cross at the zebra crossing.",
+      "Slowing down and breaking, 2 pedestrians are crossing on a marked crosswalk."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.0847507119178772
+  },
+  {
+    "question_id": "02ef913d821daa46aa36c9b74dbe53b0",
+    "segment_id": "40d730969d4fd2469790189ae721bd10",
+    "question": "What is the current action and its justification? Answer in the form \"action, justification\".",
+    "answer": "Got it, let's look at the video frame.",
+    "raw_answer": "Got it, let's look at the video frame. The scene shows a crosswalk with pedestrians. In the first frame, there are people crossing the street. But wait, the next frame (0.1s) might show them moving. Wait, the user says \"current action\" so we need to see what's happening now. The frame has pedestrians in the crosswalk. So the action would be that pedestrians are crossing the road. Justification: the image shows multiple people walking across the marked pedestrian crossing area.\n</think>\n\npedestri",
+    "references": [
+      "Stay stationary then accelerate, pedestrians crossing on zebra crossing.",
+      "The car starts, as the pedestrians finish crossing the road."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.08850514143705368
+  },
+  {
+    "question_id": "02f75a2261669fc4f359047a4821f5b2",
+    "segment_id": "2a469a9042a47e4c68cadfaa7bdb4519",
+    "question": "Should you decelerate? Why?",
+    "answer": "So, let's look at the video frame.",
+    "raw_answer": "So, let's look at the video frame. The scene is a city street with multiple lanes. In the center lane, there's a white van or truck ahead. Wait, but the main thing to check for deceleration is if there's any hazard or need to slow down. Let's see: the road has markings, pedestrians on the left sidewalk, cyclists. But in the current frame, the traffic seems flowing normally. However, maybe the presence of the van ahead\u2014wait, no, the car is moving forward. Wait another angle: sometimes when approa",
+    "references": [
+      "No, there is enough distance between us and the vehicle ahead.",
+      "No.  The vehicle ahead is not decelerating and there are no other obstacles."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.1700391322374344
+  },
+  {
+    "question_id": "031eb66c4c5c72601232b93f318e9486",
+    "segment_id": "46d5b17141fa51e9654427ff1fb7ffc7",
+    "question": "Is it safe to enter the intersection at this time?",
+    "answer": "So, let's look at the first frame.",
+    "raw_answer": "So, let's look at the first frame. The traffic light is red for the direction we're going (since it's a vehicle's perspective). Wait, in the first image, the traffic lights\u2014let me check. The left side has a traffic light, but maybe the main one for the intersection. Also, there's a car turning right, and pedestrians on the sidewalk. But when the traffic light turns green, you can go. In the first second, the light might be red. Wait, the user is asking if it's safe to cross now. Let's see: the t",
+    "references": [
+      "Yes.",
+      "It is safe to enter the intersection because the traffic light is green."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.13223204016685486
+  },
+  {
+    "question_id": "0325dc94bcb09bffe5214a5baafe9b1e",
+    "segment_id": "f6d832c4b3279c6491278500918e792e",
+    "question": "Can you spot any hazard ahead?",
+    "answer": "So, let's look at the video frame.",
+    "raw_answer": "So, let's look at the video frame. The scene is a city street with buildings, a red double-decker bus, cars, and pedestrians. First, check for potential hazards. The road has markings: 20 speed limit signs, bike lanes. There's a pedestrian crossing near the center\u2014wait, in the first frame, there's a yellow traffic cone or something? Wait, no, maybe the pedestrian. Let's see: in the initial frame, a person is walking across the road (maybe jaywalking). Also, vehicles: a blue car ahead, a black va",
+    "references": [
+      "Yes, potentially. A pedestrian crossing in the middle of the road a few meters ahead.",
+      "Yes, there is one pedestrian on the road."
+    ],
+    "had_thinking": true,
+    "correct": false,
+    "probability": 0.09048288315534592
+  }
+]

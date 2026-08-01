@@ -1,0 +1,44 @@
+[11:45:48] INFO: Loading base model Qwen/Qwen3-VL-8B-Instruct...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[11:45:48] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.08it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.01it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.04s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.08it/s]
+[11:45:52] INFO: Loading LoRA adapter from results/checkpoints/qwen3-8b-vqa/checkpoint-2400...
+[11:45:57] INFO: Loading LingoJudge scorer...
+[11:45:58] INFO: Loaded 500 eval questions
+[11:45:58] INFO: Limited to 10 samples
+Best-of-8:   0%|          | 0/10 [00:00<?, ?it/s]Asked to sample `fps` frames per second but no video metadata was provided which is required when sampling with `fps`. Defaulting to `fps=24`. Please provide `video_metadata` for more accurate results.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Best-of-8:  10%|█         | 1/10 [00:08<01:18,  8.75s/it]Best-of-8:  20%|██        | 2/10 [00:15<01:02,  7.77s/it]Best-of-8:  30%|███       | 3/10 [00:25<00:59,  8.46s/it]Best-of-8:  40%|████      | 4/10 [00:32<00:47,  7.96s/it]Best-of-8:  50%|█████     | 5/10 [00:38<00:36,  7.25s/it]Best-of-8:  60%|██████    | 6/10 [00:43<00:26,  6.65s/it]Best-of-8:  70%|███████   | 7/10 [00:50<00:19,  6.64s/it]Best-of-8:  80%|████████  | 8/10 [00:57<00:13,  6.90s/it]Best-of-8:  90%|█████████ | 9/10 [01:06<00:07,  7.30s/it]Best-of-8: 100%|██████████| 10/10 [01:13<00:00,  7.42s/it]Best-of-8: 100%|██████████| 10/10 [01:13<00:00,  7.37s/it]
+[11:47:12] INFO: 
+============================================================
+[11:47:12] INFO: Best-of-8 Results (10 questions)
+[11:47:12] INFO: ============================================================
+[11:47:12] INFO:   Greedy accuracy:    7/10 (70.0%)
+[11:47:12] INFO:   Best-of-N accuracy: 9/10 (90.0%)
+[11:47:12] INFO:   Improvement:        +2 questions flipped correct
+[11:47:12] INFO:   Delta:              +20.0pp
+[11:47:12] INFO: ============================================================
+[11:47:12] INFO: Saved predictions to results/metrics/qwen3-8b-vqa-best-of-n-test/checkpoint-2400_best_of_8_predictions.csv
+[11:47:12] INFO: Running benchmark: /home/ubuntu/miniconda3/envs/ad-vlm/bin/python ./evaluation/lingoqa_benchmark/evaluate.py --predictions_path ./results/metrics/qwen3-8b-vqa-best-of-n-test/checkpoint-2400_best_of_8_predictions.csv
+[11:47:25] INFO: Benchmark output:
+Loaded 500 references.
+Loaded 10 predictions.
+Matched 10 predictions with references.
+Merged dataset columns: ['question_id', 'segment_id', 'prediction', 'question', 'references']
+WARNING! You are evaluating on a subset (10/500). Please check your input file for missing or mis-matched examples.
+The overall benchmark score is 90.0%
+
+Map:   0%|          | 0/10 [00:00<?, ? examples/s]
+Map:  10%|█         | 1/10 [00:00<00:03,  2.31 examples/s]
+Map:  20%|██        | 2/10 [00:00<00:01,  4.16 examples/s]
+Map:  40%|████      | 4/10 [00:00<00:01,  5.12 examples/s]
+Map: 100%|██████████| 10/10 [00:00<00:00, 15.22 examples/s]
+Map: 100%|██████████| 10/10 [00:00<00:00, 10.18 examples/s]
+
+Filter:   0%|          | 0/10 [00:00<?, ? examples/s]
+Filter: 100%|██████████| 10/10 [00:00<00:00, 3794.38 examples/s]
+
+[11:47:25] INFO: 
+Official benchmark score: 90.0%
+[11:47:25] INFO: 
+Summary saved to results/metrics/qwen3-8b-vqa-best-of-n-test/summary.json

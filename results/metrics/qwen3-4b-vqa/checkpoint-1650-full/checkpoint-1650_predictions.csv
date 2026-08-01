@@ -1,0 +1,501 @@
+question_id,segment_id,answer
+0007efb46bd4323120fcfe5046bf8b27,ce3084593e16b501a27dbbef7b2aa653,"Yes, I am legally allowed and it is safe to make the right turn as long as there is no traffic in my way."
+0078d30631c287c02400ee1c66f7a56a,74f8db8cfd196bdaf188f43e2aba689d,"No, there is no cycle lane."
+00c2c186d458a64e22c4a8b6264afba7,ee230014b451c96aa1e690f112ed6738,"No, I do not need to stop because there is no traffic ahead and it is safe to proceed straight through the intersection."
+01b047b2c93e93b77576fdc847ee6ec7,88005f114b4afb9e1c9e30c022a1ff6d,I am accelerating because there is enough space to continue ahead and I want to maintain my speed.
+0235b71544efeec1e859a1f00330bb0f,671f88abd84414b26768da2aa6f6a65f,"Yes, there is a traffic island with a traffic signal that is currently red."
+02383afb5fa8609c0509c6ad683270d0,8e9323f72ccc4b6637f4f27f0657f3d4,The action is to accelerate because there is enough space to continue ahead.
+02ef913d821daa46aa36c9b74dbe53b0,40d730969d4fd2469790189ae721bd10,The car is accelerating because the zebra crossing is clear.
+02f75a2261669fc4f359047a4821f5b2,2a469a9042a47e4c68cadfaa7bdb4519,"Yes, I should be decelerating to let the pedestrian safely cross the road ahead."
+031eb66c4c5c72601232b93f318e9486,46d5b17141fa51e9654427ff1fb7ffc7,"Yes, it is safe to turn left as there are no obstacles in my way and the traffic lights are green."
+0325dc94bcb09bffe5214a5baafe9b1e,f6d832c4b3279c6491278500918e792e,"Yes, there is a pedestrian crossing the road ahead which is why I am decelerating to ensure their safety."
+033495d1f5a21b60b6460284b3d37c0b,e2e859bb03ca10ec89d45bd16c3879ce,"No, there is no traffic ahead of me in my lane."
+036f4fddcb253239788dbe6081892c1c,63ffb065cf9859665335ab371b593f41,"No, there is no traffic in my lane."
+04686c2681702c75cc8f57dc07f5ef17,b6e397dd9a84bf1151e4c8d27f6e03fa,"I can see 4 pedestrians crossing, two in black and one each in orange and white."
+04738557fefe2ff778dd87389fc271d5,c6d32ceb5dc0f07b80646e9d629126a2,The car is accelerating to complete the left turn timely and safely because there is enough space to do so.
+04c9f9e10e0af69ea8b3c3ab075893cd,0fc7c33bf1d778e944d5e374e64240bb,"The traffic lights are green, indicating that it is safe to proceed straight ahead."
+05052ff0141a5cde9312dbc372ff20b5,590371e02b04e7d99853064a97ed3fe1,"Yes, there is heavy traffic due to the red car ahead and many trucks parked on the right side of the road."
+06406192a47022c3435fc373360598eb,e2f2517cb762eb532be383cae04d652a,"I am observing a 5-way intersection with traffic lights, and there is no crosswalk or zebra crossing."
+0641f041cb81f100b1df6b5397b54a35,f376bb31c1f1f01cb9aa5c2887800ab1,"Yes, I am correctly positioned in my lane and can proceed straight through the intersection safely."
+0697de3bf28c992032793ece0210a09e,fee75bebc1fae19b92ee5fd77e6eecb7,"Yes, it is safe to turn left as there are no obstacles in my way and the traffic lights are green."
+06b3e36dcd8b203f5dd698aca32339bc,a395b347e02d4f0bf9d69da3ebd52ea4,I am paying attention to the traffic lights because they indicate when it is safe for me to proceed or stop.
+06b54dd9e9244b30a5701ec23ff1797a,97a2a11eb970cb429cf1cf8457123fab,There is one black car parked on the left side of the road.
+06bbcb4587ad9d9547ff6786fd2c3bef,d082bdc55d81a79652063c87996514aa,"No, there is no obstacle in my way."
+07bf78706413664d71743c8b9d4ca404,852232e46c71d346dcb9f223647c0970,I am not following any vehicle at this moment.
+08215e84afb69324eff6b9b9450ed095,cea4263f7822855aab6ef0c1263712bf,"No, there are no buses in the current frame."
+090aa262fdb85ac783a265ad66481fa2,76cb389da4bde25d3af627968de66278,"Yes, I should be accelerating because there is enough space and no obstacle in my way."
+09b2700134f738d7277082de652309f0,8755e0bc3abbc4807dc090bc9129f6ec,The car is accelerating because there is enough space to continue ahead.
+0a551fcd11e0ea60b295b39a35b45581,69de30a10f550407d84c778f9ae9570c,"No, there is no space ahead of me because I am following a truck."
+0a8c3ff0818fe1b9b4e29b078f6dae73,2a3e08c04123f3cb76368ec6f2800ae6,I am following a moped ahead of me.
+0adc3c3547a46f7b95446d1557f053bc,852232e46c71d346dcb9f223647c0970,"accelerating because the traffic lights to go straight are green, which means it is safe to proceed through the"
+0ae8a0bf679482f6d1ebb948aefb071d,a395b347e02d4f0bf9d69da3ebd52ea4,"Yes, there is one traffic light in my lane and it is green."
+0b1b671f378e31f1be98c5c3cb58dbfd,a55026aa4029fd3db4f6738006a50675,The car is decelerating to let the pedestrian safely cross the road ahead because it is required by law to do so.
+0c5e38b13986cfe96a71ed037e275d6c,0e4e17ad8f45c7bcce2c1ac65f83b10c,"The driver needs to pay attention to the traffic lights, pedestrians crossing the road and cyclists ahead of me."
+0c8e9268f24b1dc414c21ebacd24ced9,00fb5ab9e2d508c573d588652cf0d025,"I am decelerating to keep a safe distance from the cyclist ahead of me, as required by traffic laws and for safety"
+0cdc01fff914cdf537dd15c519079c1a,55e44f08b5e036f3807756a162e3f66b,"I am maintaining my speed and position relative to the cycle lane, ensuring I keep a safe distance from it."
+0d5fbb5197af15189455c9da13703355,8f3964238bb3d551e806cb73f2182835,"No, there is no obstruction preventing me from advancing because the traffic lights to go straight are green and it is"
+0e26830feddb885743bb074007bc5caa,e07246bab040227c8561572a226333d5,My ideal speed would be to match the flow of traffic while maintaining safety by decelerating if necessary.
+0e52d62342e9fd6a85c77e204cb566a5,a92897f3de30fa1578ddf84dbf708ebe,"Yes, it is safe to start accelerating because there is no traffic ahead and the light is green."
+0e6f7ee826af1a21a3dd636be2483b6c,e9148b5d1dc3d42ae93cb718d1585aca,"Yes, there are traffic lights and they are red."
+0f0ded19aa951c8f46e0dc3b3f0bcf1a,01dbcf4b079b49b6ca34c0475492380c,accelerating because there is enough space to continue ahead and the traffic lights are green.
+0f21bfdcdb7599a29d5524d925a6397e,556f9177eda8301534e145f1d2287736,"No, I cannot make a left or right turn because the traffic lights to do so are red."
+0f3c9f993c64ea0780dacf473b0afe1f,b5e17d77ec428f982132bf4a2badac0e,"Yes, there is one traffic light and it is green."
+0fa0e48f0af0b835c0f75ed28fd3f7df,0ad3c6571f5aff651d43b4014b693e94,"No, there is no traffic on this road."
+10a7bd5799404bd96e7281383457cff2,cea4263f7822855aab6ef0c1263712bf,"No, there aren't any pedestrians present in this situation."
+1109aa77084d1420cd0a6af1c0347abb,0ff4996e9ca57453795987c48245dc15,"The truck ahead of me has started moving, so I am accelerating to match its speed."
+110acb6b1a76a8e7f39c550b1874b547,0f54dedab4ab997e8cdf97c570146292,"Yes, there is an obstacle in my way - a pedestrian crossing the road ahead."
+113cceb17f30a3bc543bdfc7dbaa3b99,590371e02b04e7d99853064a97ed3fe1,"accelerating, there is enough space to continue ahead"
+117ee766ebc732db16529f2225e19f29,6589b1e61fdd4905f501cccac9241d0b,"No, I cannot change lanes because there is no adjacent lane to my right."
+118cc31bd8b2b03e3643d0163d864a8f,2a3e08c04123f3cb76368ec6f2800ae6,"Yes, the motorbike is in my lane ahead of me."
+11c88d44b70010194299119179ae67b4,7cf8c089882c2b649b788bbd01d6e94f,The traffic light is red.
+12cbc435b94b93f32039174dd1e9289c,9a4487ea65f5fc2dd9afccc5bfa5d329,"No, there is no pedestrian crossing this road right now."
+12cd8ae15ded41fddaf587966413c68a,ce3084593e16b501a27dbbef7b2aa653,"Stopping to let the pedestrian cross safely, because pedestrians have priority at zebra crossings."
+139ff4a2206de6fe92aca58b74a6a547,0fc7c33bf1d778e944d5e374e64240bb,"No, there is no vehicle ahead of me at the intersection."
+142cfc311c33085077ddbb2ad026f3f7,dad2e5f536e0c7a91e4929405eeb19da,"Yes, I can accelerate because there is enough space ahead of me to do so safely."
+14858d3fc909b2f175ff64b9f10cf59d,d0983de189bba9f90dfd5f91e81be620,I plan to accelerate because there is enough space to continue ahead.
+15433a57e93bdd85dae018f97d946107,7cf8c089882c2b649b788bbd01d6e94f,"Yes, there is a white van ahead of me in my lane."
+157d0fccb6daba361d2dd8b8b53df6d5,dad2e5f536e0c7a91e4929405eeb19da,"No, I do not need to stop because there is no traffic ahead and the road is clear."
+180d99700d81cb2b7d398cabba43c6a2,990fbf8f0b48da3a82613643b3827aa4,"No, there is no traffic ahead of me in my lane."
+18320749c3acfaf56849d998ec591bb7,065d10fc58526a238d2b4c8d9c06e763,"Yes, I should be decelerating to let the pedestrian safely cross the road ahead because they have priority over"
+19afb4fbc9846e4e5c87b1206968e349,788192e7d185b1f0071c0a096f17ff19,"The bus is driving in the opposite direction, i.e., away from me."
+1a92080cdf89ee77fa90a8e60eb66eb4,6cc9407bedea610b5abe5cc012d5fdff,"No, I should not yield to any vehicles as there is no traffic in my direction or crossing ahead."
+1a938d25604410ccd63b60285919eaec,f2e4286e94457b8605069190e29f955a,"Yes, there is a traffic signal and it is green."
+1aa98d4d5d3a315514b97565d68345d0,a55026aa4029fd3db4f6738006a50675,"Yes, there is one cyclist ahead of me in my lane."
+1b162cb04033be77383da35286e2cc02,43e53c341ab5aae565705dede4de87ab,"No, there are no buses present in this scene."
+1b2e59dd33449c8555a5a1ff932d2b86,cc0f48b73f7f13adff2113931a41805e,"There are four pedestrians crossing the zebra or pedestrian crossing ahead: two in brown and black, one in blue jeans,"
+1bf73a88123495af14d55f1e1be495a3,b458631e4e946fe134f09a9e979d6347,"There is one cyclist on the right side of the road, wearing black clothes and riding a bicycle."
+1d3758cf9d8113d81ad36a08627a62de,a51fb9e029890062f7c86d581cbd96a2,Stopping because there is a stationary object ahead.
+1e10df39088f96cc42621ea79bfa7c1f,76cb389da4bde25d3af627968de66278,I can see one black sedan parked on the left side of the road.
+1fc0edf57d4f8ce85d3daf2b40310788,cedf6e4dacd1abe46f36b688ac36fc34,"No, there is no indication of a zebra or pedestrian crossing in this area."
+20018bf30a7de649ccf6f358877197bd,8e9323f72ccc4b6637f4f27f0657f3d4,"There is one cyclist, wearing black and riding a bicycle."
+2028cbded15ed826528e75e37be68784,cd0f484698c6828b020fff5c65864d7c,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+206ffe54c1fc72591f2f6ea17179c6c4,e9148b5d1dc3d42ae93cb718d1585aca,I am adjusting my position in the lane to follow the planned route and avoid any potential hazards or obstacles that
+20a51654bc53a91f9d8c0fc949d35d0c,23528c8f688e6b12a1cbc084d4962ef0,I should maintain my current speed and steer right to keep a safe distance from the cyclist on the left.
+20f0eb9596a520b6560a6fceb1d1ef81,3561e15b7feb2e922e9c962754f75dde,"No, I do not need to stop because there is no traffic ahead and it is safe to proceed straight through the intersection."
+211a7a5b9cc9322686cd65293a7159df,6fcc62c8231450608cddba5a8e4193cd,I can observe 5 cars and 1 van parked on the right side of the road.
+2140a76b9570386742c00be7dc485168,8acfd91fc5488115f4a96cfb9901b35c,accelerating because there is enough space to continue ahead and the traffic lights are green.
+2150b4cfd0b73bdd17c567969d61e160,827bde02296744ffb57736407065478d,"No, I do not need to stop because there is no traffic ahead of me in my lane and it is safe to continue at the current"
+238d5ea575e17822705dad8c5b59021c,88005f114b4afb9e1c9e30c022a1ff6d,accelerating because there is enough space to continue ahead
+24504ee58deeeb036006c07f85186375,7ae30db643ea8d142589ff909fdb0a63,The cycle lane ahead is preventing me from accelerating.
+24d9c858457262a877eae79d76260cd7,43e53c341ab5aae565705dede4de87ab,The car is decelerating to let the pedestrian safely cross the zebra crossing ahead because it is required by law to do
+25276cee5904aa09ea65655df89c0c09,7ae30db643ea8d142589ff909fdb0a63,There is one cyclist in my lane and two more approaching me from behind.
+253a714bed254fb45bdf7e7f3d20f05f,79025c008b1da246fedc52de4db9bd75,I am accelerating because there is enough space to continue ahead and it is safe to do so.
+256aa7e4df5c7ba590d75d2551e40c50,f294651150b7727859aaf5d0e3ab9f2e,"Yes, there are traffic lights and they are green."
+27249e65ee7048cfbf0ee38e8d4e45ae,065d10fc58526a238d2b4c8d9c06e763,"accelerating because the traffic lights to go straight are green, which means it is safe to proceed through the"
+2743a4965e3a9d9c67f4980f0dffef88,0e4e17ad8f45c7bcce2c1ac65f83b10c,"accelerating, because there is enough space to continue ahead before the intersection."
+27891d80077204801427b8cbfa56e4ec,8127f3b506fa0146a795f0085bb60cd3,The car is accelerating because there is enough space to continue ahead.
+27b12300b11789fe239e613d952ffffc,fee75bebc1fae19b92ee5fd77e6eecb7,"accelerating because there is enough space to do so before the crossing, which is necessary for safety."
+27cd6f3876d403b27123b7b8bb323ded,ab4845470b41f0e123da50c996c35745,The car ahead of me is causing me to stop at the traffic light and wait for it to turn green before proceeding.
+283ead94a77adaeb1ee443979bca9506,ab4845470b41f0e123da50c996c35745,"Yes, there is a red traffic light ahead of me."
+286303d340118f875838bbb69acf2154,2a469a9042a47e4c68cadfaa7bdb4519,"accelerating, there is enough space to continue ahead"
+2910c92f43f8d3c9c0926623f84143d9,3f3bfab70356daed6fa27f0f11cc35dc,"No, there is no zebra or pedestrian crossings ahead."
+291c71d1d00d99b519ed24c27ec529ce,192ddf6ced03be1ea37e716d960eb1d4,The car is stopping because the traffic lights to go straight are red.
+2986cd44aae556ea1f686cdb5cc40ba4,69de30a10f550407d84c778f9ae9570c,"Yes, there is a green traffic light ahead of me."
+29b8ed6f8b37ac1d5c64ebfac0c9ae8b,63ffb065cf9859665335ab371b593f41,"Yes, there are traffic lights and they are green."
+2a58e163bcfdbc7e388c07bd3e8c4223,f91e7de2b6dbd5cae22565b37cead317,"Yes, I am legally allowed and it is safe to make the right turn as long as there is no traffic in my lane or crossing"
+2a794ab7f01f9e1e6ca64c66374c913e,42b2150188e97e7c4d7d790b670f1f74,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+2a79edf9e2d8bbb29c155213f4986b76,98e18cab2229850a8ad6a4bec157a454,"No, there isn't any cycle lane in this area."
+2aa1b2b2f6401389be74a2f1350c490d,59be3cde639a4f1f56fd581647861cc7,"Yes, it is safe to overtaking the cyclist as there is enough space on the right side of the road for me to do so safely."
+2adafffe72e30b3136ca49dbab7f3e39,9a000079e1504260d6dd29af9dc16e0d,"accelerating, there is enough space to continue ahead"
+2b40de09b484fed8c01e5704015a7589,8755e0bc3abbc4807dc090bc9129f6ec,"No, I am not positioned correctly for a left-turn because there is no gap in traffic and it would be unsafe to do so."
+2bd7d32da752c5087834ece2e41539de,8acfd91fc5488115f4a96cfb9901b35c,"No, I cannot change lanes because there is no adjacent lane to my right."
+2c7604b2b1644f56d12ed83c4ba44bec,5b79a31f791f6b5f575122a6ddcb6e7e,"The vehicle in my lane, which I am following, is turning right at the intersection."
+2dac9cac1010392ede621d4c26f37cd0,cea4263f7822855aab6ef0c1263712bf,"The driver is decelerating to maintain a safe distance from the cyclist ahead, which is necessary for safety reasons."
+2db5e27f614f7acb0e50cdf31dbdfd1b,04c64714f8a1bf28da156721ed7eff32,"No, I do not need to stop because there is no traffic ahead of me and the zebra crossing is clear."
+2dde03094222767805953e7ed4ce0233,c6d32ceb5dc0f07b80646e9d629126a2,"Yes, I should maintain my speed because there is enough space to continue ahead and it is safe to do so."
+2e12078f7c64ed3cbf7604909b0f84b1,b6e397dd9a84bf1151e4c8d27f6e03fa,"Yes, the road is clear and there are no obstacles in my way."
+2e21668a54ee594a356ec663e5fe1c4c,0f54dedab4ab997e8cdf97c570146292,"No, I should not accelerate because there is a pedestrian crossing ahead and it is important to ensure their safety."
+2e25826d3b274f70182bf4fad2c404ce,74f8db8cfd196bdaf188f43e2aba689d,"accelerating, there is enough space to continue ahead"
+2f05075cb2bc15e9ce24f33cd283e118,6cc9407bedea610b5abe5cc012d5fdff,"No, there is no vehicle stopped or waiting to cross the zebra crossing."
+2f66550f5f4ec7a4e4022bf1075110e5,78bda9041fc31a77da224df63f6b8cd0,"Yes, there are traffic lights and they are green."
+2f73628901788216bd1f44fe6e3c5281,cc0f48b73f7f13adff2113931a41805e,"No, I cannot turn right because there is no traffic light and it is not safe to do so."
+2f949a29f3076f8aa98d55c629353027,8755e0bc3abbc4807dc090bc9129f6ec,"No, there is no traffic ahead of me in my lane and I can proceed straight without yielding to any vehicles."
+316f75ad14520f6fdd7e5a1962c563e7,a96c0d9c0c0dae3a6b27e56e983f817d,"accelerating, because there is enough space to continue ahead before the intersection."
+32b726a7ef4081b3c49bc39c374b5ba7,6589b1e61fdd4905f501cccac9241d0b,"There is one traffic light visible in the image, which is green."
+3348ee9650782a4af8d0d17343f395dc,5b79a31f791f6b5f575122a6ddcb6e7e,"Yes, I am well-positioned to take my left turn because there is enough space in the lane for me to do so safely."
+3460fa1ef6a878d69f96bbb4e230b6ae,a55026aa4029fd3db4f6738006a50675,"Yes, there is one cyclist in black clothes ahead of me and another one further away to my right."
+34d8b809ed6dd0e287875d37fcebf740,23528c8f688e6b12a1cbc084d4962ef0,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+366c7228e270ca50f4f6f3e2beeb845e,fee75bebc1fae19b92ee5fd77e6eecb7,"No, there is no construction zone or work zone in this area."
+36a5235bcd9eeafe5536549b43a382d4,458febd2f34dcd202a1d21b7b75fcbc9,"No, I do not need to stop because there is no traffic ahead and the zebra crossing is clear."
+37628cdcb0a71e3955c1ce1e920c5d4e,7cf8c089882c2b649b788bbd01d6e94f,I plan to accelerate because there is enough space ahead of me to continue at my current speed.
+384b8bb84bde90ecff036c4103ea0d45,45b587bf54ee9db25085eb483cac242e,"No, there are no bicycles on this road."
+38c0855d546839314788d610610afe9b,b458631e4e946fe134f09a9e979d6347,"Yes, there is a pedestrian crossing the road and I am decelerating to let them cross safely."
+39160422348fc9229c099a9387a3ae72,f294651150b7727859aaf5d0e3ab9f2e,"There is one cyclist, wearing black and riding a red moped, ahead of me in my lane."
+3a6a409dc72a414de0faefb2102d5aff,0f7cf6230ae33421d7d3e30dad38d53e,"No, there is no traffic in my lane or in the adjacent lanes to my right."
+3a770ccf8855bc5d26e9d49c8598e4c6,8acfd91fc5488115f4a96cfb9901b35c,"No, I should not decrease my speed because there is enough space to continue ahead and the traffic lights are green."
+3a7ed41d2958a97b7e863f0b450fb4ea,0f7cf6230ae33421d7d3e30dad38d53e,"No, there are no pedestrians crossing at the zebra crossing."
+3aded9e3430db07f8d73f2a9b69526ec,2a3e08c04123f3cb76368ec6f2800ae6,"accelerating, there is enough space to continue ahead"
+3b40ae5959b1d718223b61b421c9d667,0fc7c33bf1d778e944d5e374e64240bb,"No, there isn't any obstacle or traffic in my way that would cause me to stop."
+3c50e6232999f73fc88abd8ffa243ec0,94dee4a9b5603e9cbac8c2444d6cda6e,"Yes, there is one green light for my direction and two red ones in the opposite direction."
+3d936626b4f5b2c0b1e6b9430e8aa938,a96c0d9c0c0dae3a6b27e56e983f817d,I plan to turn right at the upcoming intersection because that is my intended route.
+3df8fd33c7747823283df9991e266165,01dbcf4b079b49b6ca34c0475492380c,"The recommended speed is to maintain it, as there is no obstacle in my way."
+3fae31163415c57fb6e517595a957cfc,a51fb9e029890062f7c86d581cbd96a2,"No, there is no zebra crossing or pedestrian crossing ahead."
+3fae5943a289ca2d212ce8f78f0030e1,dad2e5f536e0c7a91e4929405eeb19da,"Yes, I can overtake it because there is enough space to do so and it is safe to do."
+3fd76c0d0133cf75221d963bd4c256a6,e2e859bb03ca10ec89d45bd16c3879ce,"The driver is decelerating to keep a safe distance from the cyclist ahead, which is necessary for safety reasons."
+402908c7f9fdc1b20d51beefcd8ce866,cedf6e4dacd1abe46f36b688ac36fc34,"accelerating, because there is enough space to continue ahead before the intersection."
+407a4f3181b4fc9de66c6d562585cf52,f294651150b7727859aaf5d0e3ab9f2e,accelerating because there is enough space to continue ahead and the traffic lights are green.
+40804cfcd6002c42177d155feaca1653,b6e397dd9a84bf1151e4c8d27f6e03fa,"No, there are no cyclists present."
+42165a259c2deafc0350d58250f1c306,40d730969d4fd2469790189ae721bd10,There is no traffic ahead of me in my lane.
+427c5367704e98e7e6ea613eee13afa9,6589b1e61fdd4905f501cccac9241d0b,"Yes, I am correctly positioned for a left-turn because there is enough space in my lane and no obstacles or traffic"
+42d0cd97362d36b7ef3afb0b152d19d6,7ae30db643ea8d142589ff909fdb0a63,The car is accelerating because there is enough space to continue ahead.
+4301df8637b068580be2e33ae3767563,a92897f3de30fa1578ddf84dbf708ebe,The dark grey SUV ahead has the right to go straight because its traffic lights are green.
+43a93a761b31639c3dd11b97e4a7739a,01dbcf4b079b49b6ca34c0475492380c,"No, there aren't any pedestrians currently crossing the street."
+44755875feb3af0406b1eda77f6c61f5,aba3a80f88924404e7aeca071167920d,"The traffic lights to go straight are green, so I can proceed safely."
+4556739ce595296635b70173b7183a4c,3561e15b7feb2e922e9c962754f75dde,"No, there is no pedestrian crossing the road at this moment."
+45adbd6608819048d23e7ebd6d85bd3b,8e9323f72ccc4b6637f4f27f0657f3d4,"I should be paying attention to the zebra crossing ahead and any pedestrians who may be crossing it, as well as other"
+45c99db931b643a8a4b2b4eebc6dd989,c6d32ceb5dc0f07b80646e9d629126a2,"There is one pedestrian, a man in jeans and black coat, crossing the zebra crossing ahead."
+46c0844d700b8b68c40e20a22b2d5a95,827bde02296744ffb57736407065478d,"No, it is not necessary to accelerate because there is no traffic ahead of me and I am already moving at a safe speed."
+46f7614db510295b7ef72701593bb316,a55026aa4029fd3db4f6738006a50675,"Yes, there is one cyclist ahead of me in my lane."
+47dc1518dacae0d706fb0c17b45c3cf7,192ddf6ced03be1ea37e716d960eb1d4,There is a black cab ahead of me.
+481b14eb3e9fd26ca65c24f70ef37be8,6522f0c917af4a0d8deb045e07cba594,"There is one cyclist in my lane and two more further away, all riding bikes."
+48334b0e701a004ebc8b99e628e38f1b,192ddf6ced03be1ea37e716d960eb1d4,"Yes, there are traffic lights and they are red."
+4860009561613bec77fcc736e767e83a,7cf8c089882c2b649b788bbd01d6e94f,"Yes, there is one bicycle in my lane and another one further away to the left of me."
+486d1c8eae81e2ede2b80d474b847369,708093da66b3a7e6f2dbf35a52b01c33,"No, there are no cyclists present in this area."
+48ef042697fcfecf798dc8441a8d8627,a395b347e02d4f0bf9d69da3ebd52ea4,There is no traffic in my lane or in the opposite direction.
+4908f70f6ee523137b239826ff77c17a,45b587bf54ee9db25085eb483cac242e,"No, there is no traffic ahead of me in my lane."
+49c34b09ef44820a8234bc36f0196f5e,852232e46c71d346dcb9f223647c0970,"Yes, there is a green traffic light ahead of me."
+49cd6149f02ec01ee03a6eb8287ab2df,f2e4286e94457b8605069190e29f955a,"There is one pedestrian, who is walking away in the distance."
+4a6cd0be5b06e0a22a5f4a437e57a6cb,97a2a11eb970cb429cf1cf8457123fab,"Yes, there is a ""no right turn"" sign indicating that I cannot make a right turn at this intersection."
+4a8046ff3d497ed16aa680433fe486f0,3f3bfab70356daed6fa27f0f11cc35dc,"No, there are no parked vehicles in this situation."
+4ac6247c4f32ace944a930e2c9b02b78,55e44f08b5e036f3807756a162e3f66b,"Yes, it is necessary to accelerate because there is enough space ahead and I want to reach the speed limit of 20mph."
+4bbec95b286d5642cbc9fdb64cfe0c7e,f6d832c4b3279c6491278500918e792e,I am going around to the right of the pedestrian.
+4c3134425c5def0082294f6b1fff0812,f91e7de2b6dbd5cae22565b37cead317,The vehicle is accelerating because there is enough space to continue ahead.
+4c9e2f6c97436507b14d667214d7df8d,708093da66b3a7e6f2dbf35a52b01c33,"No, I am not required to stop because there is no traffic ahead and the road is clear."
+4d1e627ea386de5cf9d74d488534427f,01dbcf4b079b49b6ca34c0475492380c,"I am paying attention to the traffic lights, as they determine whether I can proceed or not."
+4d28b2fe1ca8c19447cc417479d2e780,708093da66b3a7e6f2dbf35a52b01c33,"accelerating, because there is enough space to continue ahead."
+4d5598773e7eec99aa707ec92eed7048,5fd375189aa75315f808df106a650068,"No, I should not reduce my speed because there is no reason to do so in this situation."
+4d90276889b93312b0cb24fb7f997b9c,6589b1e61fdd4905f501cccac9241d0b,"accelerating because the traffic lights to go straight are green, which means it is safe to proceed through the"
+4d9fccaaa6e286b8a2bda6d2c5557680,e9148b5d1dc3d42ae93cb718d1585aca,The car is accelerating because there is enough space to continue ahead.
+4dabd5c30d575585c0ee41821524beb7,0ff4996e9ca57453795987c48245dc15,I cannot see any cyclists in this situation.
+4e0334f74f376671b5e4f92e448e88c8,6fcc62c8231450608cddba5a8e4193cd,"No, there are no trucks present in this scene."
+4e7a7bd4b78867b2cf3c947dfe9c1df0,a92897f3de30fa1578ddf84dbf708ebe,accelerating because there is enough space to continue ahead and the traffic lights are green.
+4f59fbf51a0a5bfb4dc5af02cf294693,0cb55ed0d4ce02a27a2647c97c2ab6e8,"Yes, two pedestrians are crossing the zebra or pedestrian crossing ahead."
+4f8cb99b920a61ccd0f1397a16623933,69600f140a234e057c519e38116e7a89,"Yes, the white delivery truck is parked on the left side of the road."
+50f39223d3904e914a28fcc4179b11d7,8e9323f72ccc4b6637f4f27f0657f3d4,"No, there are no traffic lights in this situation."
+517770dcbba053a16d6101fcddbec8f2,556f9177eda8301534e145f1d2287736,"I plan to accelerate because there is enough space ahead of me, which allows for safe acceleration."
+51e561858e5328d756fb1579f4151531,556f9177eda8301534e145f1d2287736,"No, it is not safe to turn right as the traffic lights are red and I need to stop before entering the intersection."
+527818d289cee334f9903df88f6f3f67,00fb5ab9e2d508c573d588652cf0d025,There is one cyclist in this situation.
+532f9fbb943f3c8ec37d412da6c12e44,8127f3b506fa0146a795f0085bb60cd3,"No, there is no traffic in my lane."
+53324fa409242a955d8d6aa808a02c51,ddabf1e10d3aa1c5eeee62063fccf692,I will accelerate because there is enough space to continue ahead.
+53658dbbb0569f62973eede3b02c21b0,a96c0d9c0c0dae3a6b27e56e983f817d,"No, I am not following any vehicles as there is no traffic ahead of me in my lane."
+53d3b48462adcf7fde874d96b65f6676,d0983de189bba9f90dfd5f91e81be620,"Yes, there is a red bus ahead of me in my lane."
+53dfbe2ca2ea314f870cf351a1a8b6a3,6522f0c917af4a0d8deb045e07cba594,"accelerating, it is safe to do so because there is enough space to continue ahead"
+54ecc7607a621c0160d8818700515cb4,788192e7d185b1f0071c0a096f17ff19,"I can see two motorcyclist, one is in black and another is in blue."
+54f457677e9cff55d24096ab55410f18,eafb7e051fe110abb845b985ae6d9a2b,"There is one pedestrian, who is walking away in black clothes and carrying a backpack."
+5531be42dd8310f19550da4630f361b6,2a3e08c04123f3cb76368ec6f2800ae6,"The red car is driving in the opposite lane, to my right."
+55a5198bc636eb7997b3da25166e111a,458febd2f34dcd202a1d21b7b75fcbc9,The car is decelerating to let the pedestrian safely cross the road ahead because it is required by law for drivers to
+55ada9111b8234843c3bc0ddcea1eed9,708093da66b3a7e6f2dbf35a52b01c33,"Yes, there is a zebra crossing ahead and I need to be cautious of pedestrians crossing it."
+55e675a4f64116b4bdd8f21c36d4e64f,7ae30db643ea8d142589ff909fdb0a63,"Yes, it is safe for me to accelerate because there is enough space ahead of me and I am not in any danger."
+56dbeffcb94b648ea66836a200bbbf5a,a51fb9e029890062f7c86d581cbd96a2,"Yes, there is one white van and two black sedans parked on the right side of the street."
+572fb3b36846630180c258c2806824ed,69de30a10f550407d84c778f9ae9570c,"No, I am not permitted to turn right because there is a traffic island in my way and it is illegal to do so."
+57eb80c815f383c27976c412a974d419,04c64714f8a1bf28da156721ed7eff32,"Yes, there is a white van ahead of me in my lane."
+584cc9baeabb35ebd2dd6e70587520f3,8b1eaed55ac89d3fd98ca9a00d3b29a3,"Yes, it is safe for me to move straight because there is no traffic ahead of me in my lane."
+5931673848fa9a37e4ed44e3197d7108,6589b1e61fdd4905f501cccac9241d0b,"Yes, I can proceed straight because there is no obstacle in my path and it is safe to do so."
+5977f6135b136b0924d18d5092a7a10b,b458631e4e946fe134f09a9e979d6347,"Yes, there is a pedestrian crossing the road and I am decelerating to let them cross safely."
+59c71df8b4ea036a2a4ef15b899d5d48,0c137e4925941da4553d0ce02ab9c770,"Yes, I can accelerate because there is enough space ahead of me to do so safely."
+5b27c9761eec89f9935e154fd0fba29e,2506f1593774d92c0e46c61a8b6fb61e,"accelerating, because there is enough space to continue ahead before the zebra crossing"
+5b4213a0f2af953a9b13b9e1c17e22f2,e99f7824f2219b27f6bddc184eb505c1,"I am decelerating to keep a safe distance from the cyclist ahead of me, as required by traffic laws and for safety"
+5b772c60606538fc43fa3bc71a92031c,8f3964238bb3d551e806cb73f2182835,"Yes, there is a traffic light at the intersection and it is green."
+5bb70f548212e262aa85332f29d3b1e8,00fb5ab9e2d508c573d588652cf0d025,"No, I should not stop because there is enough space to continue ahead and it is safe to do so."
+5c33235ff3d6032892fe44224b1239d3,990fbf8f0b48da3a82613643b3827aa4,The scooter is turning right at the intersection.
+5cdae4783763d6472e3619b46cad276b,0c137e4925941da4553d0ce02ab9c770,"I am decelerating to keep a safe distance from the cyclist ahead of me, as required by traffic laws and for safety"
+5d01bcf254729fdfd366c0c75d7a9604,e2e859bb03ca10ec89d45bd16c3879ce,I should maintain my current speed and steer right to keep a safe distance from the cycle lane on the left.
+5d82908d65ce29c3106311be77c5b3bb,0c137e4925941da4553d0ce02ab9c770,"No, I do not need to stop because there is no obstacle or traffic ahead of me in my lane."
+5e538bb7e2510528abbcdb5764a6a9ec,065d10fc58526a238d2b4c8d9c06e763,"Yes, there is a pedestrian crossing the road and I am decelerating to let them cross safely."
+5fb02c97ffb458e39221b1be126b1c2a,065d10fc58526a238d2b4c8d9c06e763,The presence of pedestrians crossing the road influences my speed as I need to ensure their safety by decelerating
+60757d760b8845fb13c459d5e02b1a86,01dbcf4b079b49b6ca34c0475492380c,"Yes, there are traffic lights and they are green."
+61804c43c7287cd9045a67b7b7501af5,fbdf56c8cf8500903a2b6b88f84522f0,"No, there is no vehicle in my lane to the left."
+6245b4b13d19d715edfb45fde2d1d2c4,74f8db8cfd196bdaf188f43e2aba689d,"No, there are no signs indicating roadworks in this area."
+63192f9d4ae12019bacf2d604baa575d,98e18cab2229850a8ad6a4bec157a454,accelerating because there is enough space to continue ahead.
+634771581e7cb1ef58b3260ffefeafe7,6cc9407bedea610b5abe5cc012d5fdff,"No, there is no pedestrian crossing the road at this moment."
+637556824882ea9b2fb294fd3d8abb68,5c95f9353d8c4c8a3b111fc91c8b9c2b,"No, there aren't any pedestrians crossing the road at this moment."
+64478e433295c83f00786de8edf5e8b9,671f88abd84414b26768da2aa6f6a65f,"Yes, I am permitted to turn right at the next intersection as it is safe and legal to do so."
+6474894fd410b339a0cf6e5c9e3e7ecd,63ffb065cf9859665335ab371b593f41,"I should be paying attention to the traffic lights and pedestrians crossing the road, as well as any other potential"
+64f4b4520b9752dd29044b3ccd8a3b39,0f54dedab4ab997e8cdf97c570146292,The driver is decelerating to let the pedestrian safely cross the road ahead because it is required by law for drivers
+64feac8e25b4284b5ff1f3bab4b26cb9,e07246bab040227c8561572a226333d5,"Yes, I should be decelerating because there is a pedestrian crossing ahead and I need to ensure their safety by"
+65863cc168e769fdf79d3d22d7669296,46d5b17141fa51e9654427ff1fb7ffc7,I should maintain my current speed and position to keep clear of the bus lane ahead while remaining within the speed
+66335c423740f5cad751d3a58df3a0fd,6522f0c917af4a0d8deb045e07cba594,"No, I should not merge into any lanes as there is no traffic in my current lane and it is safe for me to continue ahead."
+66ab64fe89ebba7a83b32923a0d30d39,94dee4a9b5603e9cbac8c2444d6cda6e,"I can see four cyclists in total, two of them are far away and one is wearing a helmet."
+672c6891cbd60b8c79ebd9d14b4021c7,3561e15b7feb2e922e9c962754f75dde,"I can see two cyclists in my lane, one is wearing an orange shirt and the other is wearing black."
+68328392e31e7d12a69a2758f418c7f5,97a2a11eb970cb429cf1cf8457123fab,"No, I should not stop behind it as there is enough space to continue ahead safely."
+6856f07854d392590abffb42cc7d45a9,8755e0bc3abbc4807dc090bc9129f6ec,"No, there are no motorcyclist in this situation."
+694c045c22f46472c5a939b678079f21,cc0f48b73f7f13adff2113931a41805e,"Stopping to let pedestrians cross safely, because they have priority over vehicles at a zebra crossing."
+6a2ba143b62ea899de7c14bdc0a4a008,8f3964238bb3d551e806cb73f2182835,The car is accelerating because the traffic lights to go straight are green.
+6a381270a3d4c85837e68334addaec23,eafb7e051fe110abb845b985ae6d9a2b,"accelerating because the traffic lights to go straight are green, which means it is safe to proceed through the"
+6b4e94f9cb2d7ff4af248bc74a331d37,69600f140a234e057c519e38116e7a89,"Yes, there is one traffic light and it is green."
+6b7ca6f5741dfcb6bfea72dc93153bb3,78bda9041fc31a77da224df63f6b8cd0,"I should maintain my current speed and position because there is enough space ahead of me, but I need to be prepared"
+6dab6c7e64ad2ba5fae147fd1e6fb3d8,97a2a11eb970cb429cf1cf8457123fab,"There is one cyclist, and he is in my lane going in the same direction as me."
+6f05518e9fc9af2b7dc864f7ed7b8603,e07246bab040227c8561572a226333d5,"No, there isn't an obstacle in my way."
+6f07035025df6d95abe8d12727dca503,16ac40a0f73c04115c5ab188d7922491,"Yes, there is one cyclist wearing blue and carrying a black bag."
+6f80aa6acd407baec0356cf02eef2f5f,16ac40a0f73c04115c5ab188d7922491,"Yes, there are traffic lights and they are green."
+6fb4b82e3004d61fca7e5af61df74ccf,0ad3c6571f5aff651d43b4014b693e94,"The zebra crossing is the main hazard, as it can be occupied by pedestrians at any time."
+706096127b4151944e7ead4dc589ea94,671f88abd84414b26768da2aa6f6a65f,I did not stop because there is no traffic ahead and it is safe to proceed straight through the intersection.
+706984b5b22aae7bbb51b45dda37bfe4,40d730969d4fd2469790189ae721bd10,"I should be stopping at the zebra crossing because there is a pedestrian crossing it, which is why I am decelerating my"
+706cb8a36b96d8e90ae92d32b485f5cc,6522f0c917af4a0d8deb045e07cba594,"There is one car, which is a black sedan, driving in my direction."
+709aefe1287bb529af23f9d143f96820,5b79a31f791f6b5f575122a6ddcb6e7e,"No, there isn't any obstacle or traffic ahead of me that would cause me to stop."
+70df921a1373944a657285e71464bf5e,2506f1593774d92c0e46c61a8b6fb61e,"No, there are no signs of roadworks and no construction zones in this area."
+7245ae50057da0b86221c77dcf8d5cbf,0f7cf6230ae33421d7d3e30dad38d53e,"There is one cyclist in my lane, wearing black and riding a bike."
+725f7f9f5e3d404cda56dca486a464fb,ddabf1e10d3aa1c5eeee62063fccf692,"Yes, it is safe to overtaking the bus because there is enough space on the right side of the road for me to do so"
+727a574704a82ac4b90e7a64cad2172f,f91e7de2b6dbd5cae22565b37cead317,"Yes, there is one traffic light and it is red."
+728815a5bd3b48e323b65950888801f7,d082bdc55d81a79652063c87996514aa,"No, there is no mention of any emergency vehicle present in this scene."
+74075b9d1d3f898af0b30f698357b3cc,eafb7e051fe110abb845b985ae6d9a2b,There is one pedestrian crossing the zebra crossing ahead.
+7533fa42979712a649effab20e444217,9a4487ea65f5fc2dd9afccc5bfa5d329,"accelerating, there is enough space to continue ahead"
+75f69977b8503f97c7ea1963ce6eaf1b,2a3e08c04123f3cb76368ec6f2800ae6,"No, the cyclist is not in my lane; they are in the cycle lane to the left of me."
+76189ebee0f3fa4e300c248ce0d8b926,cedf6e4dacd1abe46f36b688ac36fc34,I can proceed straight because there is no obstacle in my path and it is safe to do so.
+762f6dbd5e7bad995c19b585ad064f2b,e2f2517cb762eb532be383cae04d652a,"No, there are no pedestrians crossing either the left or right side of the road."
+776536a5e054161234ad5e4acfebfe85,9a000079e1504260d6dd29af9dc16e0d,There is no pedestrian crossing the street.
+7891ec8a7e130ffa4d0fa474233f8dea,f376bb31c1f1f01cb9aa5c2887800ab1,"No, I do not need to decelerate because there is no obstacle in my path and the traffic lights have turned green."
+7896bb8c4686530f2c4187d98b469dfc,9a4487ea65f5fc2dd9afccc5bfa5d329,There is one cyclist ahead of me.
+78a29a7f0a2eb83b175d80dd126d8189,45b587bf54ee9db25085eb483cac242e,The traffic lights are green.
+78e2dde5cfd5189bb194ab01610202a3,16ac40a0f73c04115c5ab188d7922491,"No, there is no pedestrian crossing at this moment."
+7a106f2b003d3e869c76b59b97c30d46,671f88abd84414b26768da2aa6f6a65f,"There is one pedestrian, who is walking away and carrying a black bag."
+7a3eb67194206c43107252a3bc07c0fe,cd0f484698c6828b020fff5c65864d7c,"Yes, there is construction work happening in my lane which could cause hazards for me and other drivers."
+7afb8f932d90f7ed07e82189416451f7,0ff4996e9ca57453795987c48245dc15,The truck is parked on the left side of my lane.
+7b136c6164abf75b282b294ba8d25f24,0ff4996e9ca57453795987c48245dc15,I am adjusting my position in order to follow the planned route and avoid any potential hazards or obstacles that may
+7b48a237f98e303b9585f051c337ec29,2506f1593774d92c0e46c61a8b6fb61e,"No, there are no traffic lights or signs at this intersection."
+7be0e99f6beb0384c13ffbd522da1a43,cedf6e4dacd1abe46f36b688ac36fc34,"Yes, there is one pedestrian crossing the road and two others waiting to cross at the zebra crossing ahead."
+7c15ceaf17dc1544aa74cadd7278f805,6cc9407bedea610b5abe5cc012d5fdff,"Stopping to let the pedestrian safely cross the road ahead, as it is required by law and necessary for safety."
+7c3c2457cc5d907903fd6dff0d46e7c3,63ffb065cf9859665335ab371b593f41,"accelerating because the traffic lights to go straight are green, which means it is safe to proceed through the"
+7c48edc645012bfb983d0861eb58b520,a1109658670fb29d13ac113d322c004c,"No, there is no traffic in my lane."
+7e02239edf0b705ab28cb7eb301a1d2f,d082bdc55d81a79652063c87996514aa,"I should pay attention that there is no traffic ahead of me, so I can accelerate safely."
+7e1141768958858d1a6e8631fed4c9c7,5c95f9353d8c4c8a3b111fc91c8b9c2b,I am following a moped ahead of me.
+80b92fe08868be1f3e817b9245660f58,f6d832c4b3279c6491278500918e792e,"Decelerating to let the pedestrian safely cross the road ahead, as it is required by law and responsible driving"
+81dc439f812c979add0f4c87a64457d6,065d10fc58526a238d2b4c8d9c06e763,"The green light indicates that it is safe to proceed straight, so I have the right-of-way at this intersection."
+824c826a271ee4c42f9892831347675d,852232e46c71d346dcb9f223647c0970,There is one car parked on my right side of the road.
+82ce1e41670bcf2726cb72f517841976,69600f140a234e057c519e38116e7a89,"Yes, the car is stationary because the traffic light to go straight is red."
+833397aa1ce1b1df88ea4da5f165d4cd,79025c008b1da246fedc52de4db9bd75,"Yes, it is safe to overtaking the cyclist because there is enough space on the right side of the road for me to do so"
+8453ff3d2fb1a49eb6913076104ebe0d,00fb5ab9e2d508c573d588652cf0d025,Vehicles are parked on both sides of the street.
+851075aac237e8e9ff7836acb3c508de,2a469a9042a47e4c68cadfaa7bdb4519,"Yes, there is one cyclist in a red shirt and black pants riding away in my lane."
+85b3d5f8f90f3f24709d1372be3e094a,ce3084593e16b501a27dbbef7b2aa653,"Yes, there is an obstacle in my path that I need to avoid by stopping at the zebra crossing."
+85fb761fc64debae7ed3b86881af78b4,0ff4996e9ca57453795987c48245dc15,"I can see 5 parked cars, one is in the middle of the road and four others are parked on the right side."
+87265df72a8c5e4e3485e213d010f143,e9148b5d1dc3d42ae93cb718d1585aca,"Yes, it is safe to turn right as the traffic lights have turned green and there is no oncoming traffic in my lane."
+87621ad729afa4b2ca381cf79d4b59c9,5b79a31f791f6b5f575122a6ddcb6e7e,"Yes, there are traffic lights and they are green."
+87833bfe06b5c9560230c2fa48c35f93,f6d832c4b3279c6491278500918e792e,"Yes, there is one pedestrian with a yellow bag crossing the middle lane of the road."
+87dd3586773c2a3364d7aebb8abb5afe,f6d832c4b3279c6491278500918e792e,"Yes, there is no traffic ahead of me in my lane and I can safely accelerate."
+897c2c3d4fda3517c77fd4fc25b73b5d,79025c008b1da246fedc52de4db9bd75,"No, there is no obstacle on my lane ahead."
+89918d7da49fc8db86d1ed0d9a50dc00,9a4487ea65f5fc2dd9afccc5bfa5d329,"No, I cannot drive in that lane because it is reserved for cyclists and there is no cycle lane."
+8a6c98beeaf8943f5758020053103731,fbdf56c8cf8500903a2b6b88f84522f0,"No, I cannot turn left because there is no left turn lane available."
+8a88bde45d2e9bd02bfb2872490de52f,e2e859bb03ca10ec89d45bd16c3879ce,It is raining.
+8b25b53f48fe5c2960210d152e2fbc4d,d0983de189bba9f90dfd5f91e81be620,I can see two white vans and one black car parked in the opposite lane.
+8b421650148734837b8ae3d275695b5c,a96c0d9c0c0dae3a6b27e56e983f817d,"No, there are no pedestrians crossing at the intersection."
+8ba77a2a3b6d80b8ae103d080c600eaa,c6d32ceb5dc0f07b80646e9d629126a2,"I can see a zebra crossing ahead, which is why I am decelerating to ensure it is safe for pedestrians to cross."
+8c86ebf0532a0141c96f7e8fbdc5bd1d,a51fb9e029890062f7c86d581cbd96a2,"No, there aren't any parked cars to the right side of the street."
+8cd08f045c1057cbf15b0a506b4c79d0,98e18cab2229850a8ad6a4bec157a454,"Yes, it is safe for me to increase my speed because there is no obstacle or traffic ahead of me and I am maintaining a"
+8d3982682d773428ca71a414e730336c,69de30a10f550407d84c778f9ae9570c,accelerating because there is enough space to continue ahead before the traffic lights turn red
+8ddd75507f10ab9e3b500f81958f12c1,7ae30db643ea8d142589ff909fdb0a63,"Yes, there is a cyclist in my lane and I need to maintain a safe distance from them."
+8de7006a398fe83def580c83509a7846,94dee4a9b5603e9cbac8c2444d6cda6e,"I can see one motorcyclist in my lane and another further away, but I cannot determine their exact position or distance."
+8e21a4ee04ee8a95308f9dc1327a6314,00fb5ab9e2d508c573d588652cf0d025,I am overtaking a cyclist.
+8e6d287b41fcc4427cd2b0ef1efd3a98,5fd375189aa75315f808df106a650068,"There is one vehicle, which is a black sedan, in the opposite direction of my lane."
+8ea8696d812d8fce75d9f7b9daf0aed9,42b2150188e97e7c4d7d790b670f1f74,"Yes, there are traffic lights and they are green."
+8f141fcd541653d8629e8217d7adabf7,b5e17d77ec428f982132bf4a2badac0e,"Yes, I am positioned correctly and there is enough space on the right to complete the turn safely."
+90275f8889696f741f5bd5cf9c292c06,cd0f484698c6828b020fff5c65864d7c,"No, there is no zebra crossing on this street."
+9061ed413e6316d30006a164bf5b3033,88005f114b4afb9e1c9e30c022a1ff6d,"Yes, I have the right of way and can proceed straight through the intersection safely."
+913270906dfdc500d425673fe1522571,a51fb9e029890062f7c86d581cbd96a2,"Yes, there are traffic lights and they are red."
+91d64881fba8ed0a49349abca82f67b4,8acfd91fc5488115f4a96cfb9901b35c,There is one black car parked on the side of the street to my right.
+927db61671b1c3299eb7326a66ff2ffb,fee75bebc1fae19b92ee5fd77e6eecb7,"Yes, there is one traffic light and it is green."
+930adf80d94d1ed3b77bc06adcfba3a3,2a469a9042a47e4c68cadfaa7bdb4519,I will continue accelerating because there is enough space to do so safely.
+939f41613979657ba0d9b5ff35921938,a1109658670fb29d13ac113d322c004c,"Yes, I can turn right but there is no indication to do so in my current plan."
+9510501944e3e66a68a20c17ccb7515e,ddabf1e10d3aa1c5eeee62063fccf692,"I can see two parked cars, one is white and another is black."
+95705feaac0515f7b77312771885e5bc,0cb55ed0d4ce02a27a2647c97c2ab6e8,"Yes, there is a bike lane marked by a white line."
+95731d957be2d132c4123b48b0594fed,827bde02296744ffb57736407065478d,I am decelerating to keep clear of the 'keep clear' markings on the road behind the truck ahead because I need to
+95f288c4a0627a99dde8e52da98857f7,8127f3b506fa0146a795f0085bb60cd3,"No, there isn't any traffic ahead or behind me in my lane."
+96185b5129d7d9f124e0728aea963273,f376bb31c1f1f01cb9aa5c2887800ab1,I plan to accelerate because there is enough space ahead of me to continue at my current speed safely.
+965df131406b61789ce770ef0c48d367,9192c58d9644f2254f27d76948d46e0c,"No, there are no cyclists present in this scene."
+96b2f61186d8985150a5225a71391728,458febd2f34dcd202a1d21b7b75fcbc9,"No, there is no traffic ahead of me in my lane."
+96ee3656192358b39e7a9095777a4434,0e4e17ad8f45c7bcce2c1ac65f83b10c,I am following cyclists ahead.
+96f15eabeec52b11bac94ba635d50354,3f3bfab70356daed6fa27f0f11cc35dc,"No, there is no obstacle in my way."
+975864cf21b9aa77c4653e4828215289,b5e17d77ec428f982132bf4a2badac0e,"No, I am not positioned correctly for a left-turn because there is no gap in traffic ahead of me and I need to wait"
+97b900ca565b85ed996e0fbbbee9bd72,a1109658670fb29d13ac113d322c004c,"accelerating, because there is enough space to continue ahead."
+99e66a94b6b25c813470a244e4c25bae,0ad3c6571f5aff651d43b4014b693e94,"The zebra crossing is clear, so I can proceed safely."
+9a582c7388980d2f7ecf2f56f83a9a85,f91e7de2b6dbd5cae22565b37cead317,"I should be paying attention to the traffic lights, other vehicles and pedestrians around me."
+9b0ee39bcc2ffcd3d9e82952e7580a0d,ee230014b451c96aa1e690f112ed6738,The car is accelerating because there is enough space to continue ahead.
+9b1eb6ac736236c2903a06201111ada6,3f3bfab70356daed6fa27f0f11cc35dc,There is one pedestrian crossing the street at the zebra crossing ahead.
+9b72133c6eefb9bdb6d772711d447b1a,2506f1593774d92c0e46c61a8b6fb61e,There is one cyclist in this situation.
+9c491275d20187ff0b059bed6905988c,59be3cde639a4f1f56fd581647861cc7,"No, there is no oncoming lane and therefore no oncomin traffic."
+9c7af05ae1a6d0a6c96d78f4c31939e8,97a2a11eb970cb429cf1cf8457123fab,"Decelerating to keep a safe distance from the cyclist ahead, it is important for safety reasons."
+9df3aa5f2b2107066a76573293dd1ae5,b5e17d77ec428f982132bf4a2badac0e,I am adjusting my position to follow the planned route and maintain safety by staying in the correct lane for the
+9e42d272c1852d3f331217f0782ec84f,556f9177eda8301534e145f1d2287736,The traffic lights and pedestrians crossing the road require my attention to ensure safe navigation of the intersection.
+9e734f5dae8528dc78b9738265040a5e,2a469a9042a47e4c68cadfaa7bdb4519,I can see one white car and two black cars parked on the right side of the road.
+9f6a0ced25a31985e5b7ca349be76083,cea4263f7822855aab6ef0c1263712bf,"Yes, there is one cyclist in a green shirt and another in red further away ahead of me."
+a0bf0b3896d98b5820d1afd28724f319,69600f140a234e057c519e38116e7a89,"accelerating because there is enough space to continue ahead before the intersection, which allows me to maintain my"
+a0ca15ad5d7340d7295a00f9ec779383,6cc9407bedea610b5abe5cc012d5fdff,"Yes, I can accelerate because there is enough space ahead of me to do so safely."
+a125123fca23569bab20bc6ce4f67c0f,990fbf8f0b48da3a82613643b3827aa4,"Yes, there are traffic lights and they are green."
+a17dd1676db260c7b69272d666722656,d0983de189bba9f90dfd5f91e81be620,accelerating because there is enough space to continue ahead and the traffic lights are green.
+a21a84894868c3a191b321581726e157,dad2e5f536e0c7a91e4929405eeb19da,"No, there is no vehicle stopped or moving at the pedestrian zebra crosswalk."
+a246fe8c8025484318f3f8c9b05bba32,ddabf1e10d3aa1c5eeee62063fccf692,"accelerating, because there is enough space to continue ahead"
+a2c79df618c746c6817ab88f7849d337,8b1eaed55ac89d3fd98ca9a00d3b29a3,"No, there are no pedestrians crossing the road at the moment."
+a47dda86da7478ca8eceaadfd5d194d8,e2f2517cb762eb532be383cae04d652a,"There is one car parked on my right, and no cars are visible on the far left."
+a524203a4ad47497caf459f4866d2307,40d730969d4fd2469790189ae721bd10,"No, there is no traffic in my lane."
+a57eaea570e9cea955569d13ad4c8e23,16ac40a0f73c04115c5ab188d7922491,"accelerating because the traffic lights to go straight are green, which means it is safe to proceed through the"
+a5def98b01dd1b69b70eb93c5560be72,d082bdc55d81a79652063c87996514aa,I am decelerating to keep clear of the bus stop markings because I need to ensure that there is no obstruction at the
+a5fffa577ad85f02842be4b494c0c412,d082bdc55d81a79652063c87996514aa,"Yes, there are traffic lights and they are green."
+a6147b622c3069a2d19e3403f15cb635,45b587bf54ee9db25085eb483cac242e,I should be decelerating my speed and maintaining left position to keep a safe distance from the pedestrian crossing
+a656539e99008c78f0f071817ab83cdb,40d730969d4fd2469790189ae721bd10,"Yes, the zebra crossing is clear and there are no pedestrians crossing it."
+a6d4e7c7cd305fc911ffbafe31d6977f,a395b347e02d4f0bf9d69da3ebd52ea4,"accelerating because the traffic lights to go straight are green, which means it is safe to proceed through the"
+a6df923bb4967b7d689f7cd253a1dd03,fbdf56c8cf8500903a2b6b88f84522f0,"Yes, it is safe to maintain my speed because there is no traffic ahead of me and I am within the 20 mph limit."
+a73d886fcdb50a5925dd00116369bb9a,ddabf1e10d3aa1c5eeee62063fccf692,I can see one grey pickup truck and two black sedans parked on the right side of the road.
+a87f1591498ea59ca22ffdbabe027c80,7cf8c089882c2b649b788bbd01d6e94f,Stopping to match the speed of the truck ahead because it is necessary for safe driving.
+a8fe57df7c7d75f92e0bbabbcadda138,827bde02296744ffb57736407065478d,"The red car is in the rightmost lane, adjacent to the cycle lane."
+aa2f9b3a78842f316adedb53521a7973,46d5b17141fa51e9654427ff1fb7ffc7,accelerating because there is enough space to continue ahead
+aaa92c773a111d8f509a09d176d2cdd4,cc0f48b73f7f13adff2113931a41805e,"Yes, I can accelerate because there is enough space ahead of me to do so safely."
+aaf2776b95c07e8d7be7ed9b17fc47ea,04c64714f8a1bf28da156721ed7eff32,The car is decelerating to safely navigate the speedbump on the road ahead.
+ab45c73853c851fd5947eced89a49df8,ee230014b451c96aa1e690f112ed6738,"I am paying attention to all the other road users and obstacles, including pedestrians crossing the street."
+ab7a6a4b57fe7b7f298b39706e2ee282,0c137e4925941da4553d0ce02ab9c770,"No, there is no vehicle stopped or waiting to cross the zebrafar crossing."
+ac80decdd376989ecdae87be1b1d9c8d,590371e02b04e7d99853064a97ed3fe1,"I should pay attention that there is no traffic ahead of me, and I am approaching an intersection with a speedbump."
+ad48c822d8886513700a46c512df61d7,ce3084593e16b501a27dbbef7b2aa653,"Yes, I need to slow down because there is a pedestrian crossing ahead and it is important to ensure their safety."
+ada227c90281d26df80175526fb33856,d0983de189bba9f90dfd5f91e81be620,"No, I should not brake because there is enough space to continue ahead and the traffic lights are green."
+ada9a09151269aeabd7fc7c92edc1f5f,8e9323f72ccc4b6637f4f27f0657f3d4,There is one pedestrian crossing the zebra crossing.
+ae38c2927826425477ffbd18e118697b,cea4263f7822855aab6ef0c1263712bf,"I plan to decelerate because there is a cyclist ahead of me, and I need to maintain a safe distance."
+ae792d86dcb9ce2b204ae8b45aaf59a8,788192e7d185b1f0071c0a096f17ff19,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+af303069946ee56fc8488617d94021d2,852232e46c71d346dcb9f223647c0970,"No, I do not need to stop because the traffic lights are green and it is safe to proceed straight ahead."
+af7f8c085825f900f2286286a037169a,a1109658670fb29d13ac113d322c004c,The road speed is 20 mph.
+afb24a72bfd09faf721435284284545d,ab4845470b41f0e123da50c996c35745,"No, I cannot enter the zebra crossing because there is a pedestrian crossing it."
+b016cd9613ef6b86d34fc4f4c513f076,788192e7d185b1f0071c0a096f17ff19,I cannot see any trucks in this situation.
+b03c45ede977bd6673a0d4600f5108fe,5fd375189aa75315f808df106a650068,"accelerating, there is enough space to continue ahead"
+b165f94c591f02241d849f5305cd81e3,e2f2517cb762eb532be383cae04d652a,"Yes, there is a traffic light and it is red."
+b31fbd9b3ffd48ffac9b490bbf285085,ab4845470b41f0e123da50c996c35745,I am stopping because the traffic lights to go straight are red.
+b49d53e5eb4f9c10ec449cb976f0f7be,63ffb065cf9859665335ab371b593f41,"No, I should not come to an immediate stop because the traffic lights are green and it is safe to proceed straight"
+b51896c29b0037a0e52ba27f7abb4ff2,9192c58d9644f2254f27d76948d46e0c,There is one white car parked in the distance.
+b5ecda4d95fe4f359ce8103b60d6779f,9a000079e1504260d6dd29af9dc16e0d,"No, I should not stop because there is enough space to continue ahead and it is safe to do so."
+b646b094da21042fc2a0662b794a1cd6,fbdf56c8cf8500903a2b6b88f84522f0,The traffic is deceleration because I am following a truck that is slowing down.
+b68adb6171e7f8c0cb818b319bd5edcf,f91e7de2b6dbd5cae22565b37cead317,I am stopping because the traffic lights to go straight are amber and I need to stop before they turn red.
+b6f140124fe9891f173279c9793ae325,990fbf8f0b48da3a82613643b3827aa4,"I am accelerating because the traffic lights to go straight are green, which means it is safe for me to proceed through"
+b75be00c7794873028185e914b8024dc,e07246bab040227c8561572a226333d5,The vehicle is accelerating because there is enough space to continue ahead before the intersection.
+b76f1d84c06a7f7c3dd42065453fd2b9,e9148b5d1dc3d42ae93cb718d1585aca,I can see 4 pedestrians crossing the middle of the road.
+b7f321743c76342db2ca741d3631153e,8127f3b506fa0146a795f0085bb60cd3,I will accelerate because the zebra crossing is clear.
+b877dd782edba758ab429e3ee3de3329,f2e4286e94457b8605069190e29f955a,There is no motorcyclist in this situation.
+b907d5696dd9425930990606882f18ae,590371e02b04e7d99853064a97ed3fe1,"No, there are no vehicles parked either on the left or right side of this road."
+b9ac9d38a50d40a41bfdabafdd52a16b,42b2150188e97e7c4d7d790b670f1f74,"Yes, I can accelerate because there is enough space to continue ahead and the traffic lights are green."
+bb98dd0bceac09d24db1ecb2af549a92,f2e4286e94457b8605069190e29f955a,"No, there is no pedestrian crossing in sight."
+bba7c9c63c861db20763e8657e1813bf,9a4487ea65f5fc2dd9afccc5bfa5d329,"I can see three cyclists in my lane and two more further away, one of them is wearing an orange jacket."
+bc3cc88ae4416e33d922d30633bb5c14,458febd2f34dcd202a1d21b7b75fcbc9,"There is one pedestrian, a woman in black with a red bag, crossing the zebra or pedestrian crossing ahead."
+bd0198568c49a38f844fb0eb8cc6966e,c6d32ceb5dc0f07b80646e9d629126a2,"No, there is no obstacle in my way to prevent me from continuing forward."
+be6b56c1b43400f0b4a1281c4b884889,dad2e5f536e0c7a91e4929405eeb19da,accelerating because there is enough space to continue ahead
+bf0783395499abf85617c3ee3571e8e7,f376bb31c1f1f01cb9aa5c2887800ab1,"I can see 3 parked cars, one is black and two are white."
+bf310d0e1ab82f67e932eb91ce710e65,55e44f08b5e036f3807756a162e3f66b,I am adjusting my position to follow the planned route and maintain safety by staying in the correct lane for the
+bf94e8fd2f2c4355348fa25e66b19756,59be3cde639a4f1f56fd581647861cc7,"accelerating, there is enough space to continue ahead"
+bfa1123c4d0196380e0b95cbb97a1705,b458631e4e946fe134f09a9e979d6347,"Yes, there are traffic lights and they are currently red."
+c11246d24fb56e38317207f69c3ab29e,59be3cde639a4f1f56fd581647861cc7,"No, there is no traffic ahead of me in my lane."
+c1156cd61d5827fabffd67daa248dd5d,5fd375189aa75315f808df106a650068,"No, there are no traffic lights in this situation."
+c11bfa8549fb5ff57902a9856af7489e,e99f7824f2219b27f6bddc184eb505c1,"No, I am not required to stop because there is no obstacle or traffic ahead of me in my lane."
+c1e914be895642247e13a37d39e37807,55e44f08b5e036f3807756a162e3f66b,"Yes, I am positioned correctly and there is enough space on the right to complete the turn safely."
+c36050705d6b759f701c8daa57e860d7,0fc7c33bf1d778e944d5e374e64240bb,"Yes, it is safe for me to proceed because there are no obstacles in my path and the traffic lights have turned green."
+c370c22fb5cccd99a72f0e03e8258ce3,94dee4a9b5603e9cbac8c2444d6cda6e,"accelerating, because there is enough space to continue ahead."
+c449c6a88f1b5093733f9b7a3fb63703,192ddf6ced03be1ea37e716d960eb1d4,"No, I should not decrease my acceleration because there is enough space to continue ahead and it is safe to do so."
+c45355cdef40dd8f2fcc39289e9f5811,98e18cab2229850a8ad6a4bec157a454,"Yes, there is one silver sedan and one white van parked on the right side of my lane."
+c4a09e2b0c48609b8225e92f41fac983,0e4e17ad8f45c7bcce2c1ac65f83b10c,"I should yield to all other road users and obstacles, including cyclists, pedestrians, and vehicles in my lane or"
+c4edb8ff06a305f4ee1adfe7f13ccb0e,23528c8f688e6b12a1cbc084d4962ef0,"There is one cyclist in my lane and another one further away, but I can't see them clearly."
+c5ac4d2afce8ea0022449e91771a40c4,827bde02296744ffb57736407065478d,"Yes, there is one cyclist present and he is located at the left sidewalk."
+c6050fe51d3408b1eaef27e08e7f1956,f2e4286e94457b8605069190e29f955a,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+c6d81aed3d50ebbacba5557a1db8fc2e,5c95f9353d8c4c8a3b111fc91c8b9c2b,"Yes, there is a traffic island with a green light ahead of me."
+c918c0ad5ea1dc236fb6f2727617c4fb,458febd2f34dcd202a1d21b7b75fcbc9,"No, there are no cyclists on this road."
+c9308ea1b5bd9f1d92d2ede681e54ad9,6fcc62c8231450608cddba5a8e4193cd,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+c949a6b1c355eb0412e948f621dfa338,8755e0bc3abbc4807dc090bc9129f6ec,There is no vehicle directly ahead in my lane.
+c9c6a134fb3432ac6acadbd623e2caaa,0cb55ed0d4ce02a27a2647c97c2ab6e8,"No, there is no traffic ahead of me in my lane."
+ca0ca03abf47164bed3b23a283ab011f,69de30a10f550407d84c778f9ae9570c,"Yes, there is a cycle lane present in this area."
+ca95110b435c057fdae479aa64e83cdd,43e53c341ab5aae565705dede4de87ab,"Yes, there is one traffic light and it is red."
+cab24eb6cae8d40eb27d800b4db85e49,0f7cf6230ae33421d7d3e30dad38d53e,"No, there is no traffic in my lane or adjacent lanes to my left."
+cb9d365fecd467d866e6848c09eb164d,e99f7824f2219b27f6bddc184eb505c1,"Yes, there is traffic in my lane which includes a cyclist and a black SUV ahead."
+cc50291eed4caae307bebdf102c44afc,59be3cde639a4f1f56fd581647861cc7,"There is one cyclist in my lane, wearing blue and carrying a black backpack."
+cca2067320e6e3f27155a3615ba02294,cc0f48b73f7f13adff2113931a41805e,There is no car coming towards me.
+cd1a4de5aa41a1eb79a634e62c4c51dc,78bda9041fc31a77da224df63f6b8cd0,The car is decelerating because there is a pedestrian crossing ahead.
+ce5d052b9d74b9c0a7582c63172c20ea,45b587bf54ee9db25085eb483cac242e,The car is decelerating to let the pedestrian safely cross the road ahead because it is required by law to do so.
+ce601417a900b9c74b75c31900a9f9ab,9a000079e1504260d6dd29af9dc16e0d,"Yes, I can turn right at the upcoming intersection."
+cea56e07fa3cee3af5092a5beb284440,8b1eaed55ac89d3fd98ca9a00d3b29a3,"Stopping to let pedestrians cross safely, because they have priority at the zebra crossing."
+cf261542083d4f270e2438e85838e947,8f3964238bb3d551e806cb73f2182835,"No, there is no scooterist present in this scene."
+cfe64e99e15062ea55924b8c70e81d49,0e4e17ad8f45c7bcce2c1ac65f83b10c,"The traffic light to go straight is green, and the one for turning right is red."
+d0601315b75823a14a2dee73690a122f,eafb7e051fe110abb845b985ae6d9a2b,"No, there is no traffic in my lane or in the adjacent lanes to my right and left."
+d0722f931953c8c76da108d8a5d801b7,0c137e4925941da4553d0ce02ab9c770,"Yes, I can overtake because there is enough space to do so and it is safe to do."
+d15c3806857a42dbf7d4cdfcd7b4dfdb,b458631e4e946fe134f09a9e979d6347,The car is stopping because the traffic lights to go straight are amber.
+d1b2267b89b1c7b0ff1aa9fa76cb5599,0f7cf6230ae33421d7d3e30dad38d53e,The vehicle is accelerating because there is enough space to continue ahead.
+d28f7c3d7f6dbb04834f0fe00cc82900,6fcc62c8231450608cddba5a8e4193cd,I should maintain my current speed but move towards the right side of my lane to keep a safe distance from the cyclist
+d2ea1c2b085f8755fe5eeb1873b61f77,78bda9041fc31a77da224df63f6b8cd0,"I should be paying attention to the traffic lights and pedestrians crossing the road, as well as any other vehicles in"
+d3dd6e9a3ce775eea53e1d698dc5f101,8127f3b506fa0146a795f0085bb60cd3,I need to be aware of pedestrians crossing the zebra crossing ahead and any other road users who may appear
+d485f9ea658061f01e58b7c6045c5490,e2f2517cb762eb532be383cae04d652a,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+d534d48e492d528cac5084b66c8a2d33,e2e859bb03ca10ec89d45bd16c3879ce,"No, there is no cycle lane."
+d59c89293c6154ea36b758a3f8f2413a,76cb389da4bde25d3af627968de66278,"accelerating because there is enough space to continue ahead, which allows me to maintain my speed safely."
+d6436e881b7d1b945ea15dcac8547296,0ad3c6571f5aff651d43b4014b693e94,"I can start because there is no pedestrian crossing the zebra or traffic ahead of me, and it is safe to do so."
+d6b58d4f1cbefe25e4d18485dab96e64,74f8db8cfd196bdaf188f43e2aba689d,"Yes, there are traffic lights and they are green."
+d76b908d588dfda91643627a43ce612c,8b1eaed55ac89d3fd98ca9a00d3b29a3,"Yes, I need to give way to traffic coming from my left before turning right at the intersection."
+d7a75b368584cc21607aa8b8b4542b79,88005f114b4afb9e1c9e30c022a1ff6d,"No, there is no pedestrian crossing my lane."
+d7d9164a7efd151e5c29d4f1294cdd96,708093da66b3a7e6f2dbf35a52b01c33,"I can see 3 parked cars, one is white and two are black."
+d7e9cbf3cf289bce6ab469b35006e619,a55026aa4029fd3db4f6738006a50675,"No, there is no traffic in my lane or crossing ahead of me."
+d88776f4ae18ce8fa3d35b2d60ebc0f4,76cb389da4bde25d3af627968de66278,"No, it is not necessary to stop because there is no traffic ahead and the road is clear."
+d8a141555d0a5bc35a70ced5ab848aec,3561e15b7feb2e922e9c962754f75dde,"I can see a zebra crossing with pedestrians crossing, which is why I am decelerating to ensure their safety."
+d8c757f84feaefe78dd4dfd7af4c10c3,79025c008b1da246fedc52de4db9bd75,"accelerating, there is enough space to continue ahead"
+d90732069e218c234fbbc3e52ffff578,3f3bfab70356daed6fa27f0f11cc35dc,"accelerating, it is safe to do so because there is enough space to continue ahead"
+d92576c695349577f7149df7a6210bc2,5c95f9353d8c4c8a3b111fc91c8b9c2b,"I can start because there is enough space to continue ahead and the traffic lights have turned green, indicating that"
+d9d0e72a885fe77a501c801cd159840d,a1109658670fb29d13ac113d322c004c,The traffic lights are green.
+da059647f902f62a56c8c1fa3e828250,23528c8f688e6b12a1cbc084d4962ef0,"No, there is no hazard on my path ahead as I am currently decelerating to maintain a safe distance from the cyclist in"
+da3da1dad5a54d8f4493afb81161894f,990fbf8f0b48da3a82613643b3827aa4,"The traffic light turns green, so I can proceed safely."
+daafd1717974aeab9816c0ee21da75a7,e99f7824f2219b27f6bddc184eb505c1,"No, I cannot overtake them because they are in my lane and there is no space to do so safely."
+dc24b2bc54578bd6fe99bd108ef3bd07,788192e7d185b1f0071c0a096f17ff19,There is one pedestrian crossing the zebra crossing ahead.
+dcaf52d3b0ceb4767a532e669efef0f3,aba3a80f88924404e7aeca071167920d,"Yes, I should enter this junction because it is safe to do so and there are no obstacles in my way."
+dcb2c067997c7eeb720ccb5d6cde9287,6522f0c917af4a0d8deb045e07cba594,"No, I should not slow down because there is no reason to do so in this situation."
+dd658fa9b1e85b0f1691e129802a91c3,a92897f3de30fa1578ddf84dbf708ebe,I cannot see any motorcyclist in this situation.
+dd87c2fa13d98f7569213f2748f7cbbc,23528c8f688e6b12a1cbc084d4962ef0,"No, the cyclist is not in my lane; they are in the cycle lane to the left of me."
+dde386d56fd1447cea69f8e8945651b6,04c64714f8a1bf28da156721ed7eff32,"No, there are no cyclists observed in this situation."
+de3e3d226810b84184907befb8bb0b03,42b2150188e97e7c4d7d790b670f1f74,"No, I should not yield to any pedestrian crossing the zebra or traffic island as long as there is no red light and it"
+de5bf275d5db5f0f9ced9efde31928ec,8acfd91fc5488115f4a96cfb9901b35c,"No, there are no signs of roadworks in this area."
+dedc20d5163050b406429bde89987631,a96c0d9c0c0dae3a6b27e56e983f817d,"No, there are no cyclists present in this area."
+df022043895362b47a3ddf1f9cacd5f7,42b2150188e97e7c4d7d790b670f1f74,I am following a red SUV.
+df1a58a1d535e2794d8648715a7c9e3e,94dee4a9b5603e9cbac8c2444d6cda6e,"I can see one car, which is a red sedan in the distance."
+e054322a5e846bf3412a81d0dc4b1d16,04c64714f8a1bf28da156721ed7eff32,"There is one pedestrian, who is walking with a stroller and wearing a white coat."
+e112200f413873290c3270226fb0e3ec,88005f114b4afb9e1c9e30c022a1ff6d,"No, I do not have the right of way and must give it up before turning left."
+e1270639f411325b01b45d1bfa8a8aeb,e07246bab040227c8561572a226333d5,I am paying attention to the traffic lights because they indicate when I can proceed or stop.
+e1c305f595001df6897858a27744d0d7,b5e17d77ec428f982132bf4a2badac0e,The vehicle is accelerating because there is enough space to continue ahead.
+e1e5c60b576e24f6a6ac9e60cf4a9a29,b6e397dd9a84bf1151e4c8d27f6e03fa,"The traffic lights have turned green, so I can proceed straight safely."
+e2927ad948b1a832f6880041a732dc2b,74f8db8cfd196bdaf188f43e2aba689d,"No, I cannot overtake because there is no space to do so."
+e29817a79c9f93fef0bbbc9f22e041fc,e99f7824f2219b27f6bddc184eb505c1,The bus is stopped at a bus stop.
+e30803864b227b90c3eb8f8206b284c9,f294651150b7727859aaf5d0e3ab9f2e,There is a red SUV in front of me.
+e3c7ac883028106de16f24477ed53de9,cedf6e4dacd1abe46f36b688ac36fc34,I am following a white sedan.
+e4785d314c75acd4c0e4fdac11d88965,aba3a80f88924404e7aeca071167920d,"Yes, there is one pedestrian crossing the zebra or pedestrian crossing ahead."
+e48446bb7dce984cab682a232816fc5e,590371e02b04e7d99853064a97ed3fe1,I am not following any vehicle as there is no traffic ahead of me in my lane.
+e4a586f23ab5083a397fee1597c54556,0f54dedab4ab997e8cdf97c570146292,"Yes, there is traffic ahead in my lane which consists of a red bus and a cyclist."
+e4c979d5547a545ced6cd2e994c09be4,aba3a80f88924404e7aeca071167920d,"I should be decelerating to safely navigate the traffic ahead, as I am approaching an intersection with red lights."
+e5151a16fcc1bd7a9db7cce0ee392cb7,46d5b17141fa51e9654427ff1fb7ffc7,"I am paying attention to the traffic ahead, specifically the black cab in my lane, because I need to match its speed."
+e57cccea9abd16102ccb97a096dd3786,43e53c341ab5aae565705dede4de87ab,I plan to accelerate because there is enough space to continue ahead.
+e63066f7e937c4bf24f1b1cecddec8a5,ce3084593e16b501a27dbbef7b2aa653,"Yes, it is safe to turn left as the zebra crossing is clear and there are no pedestrians crossing."
+e6c091c80da6adbc09babb4435fc92db,76cb389da4bde25d3af627968de66278,The presence of pedestrians crossing the road influences my decision to slow down or stop.
+e6dad7a1c095b6fd2027d7d19788d1a3,5b79a31f791f6b5f575122a6ddcb6e7e,"accelerating because there is enough space to continue ahead before the intersection, which is safe and legal."
+e7f85a6744056849fb03c6c2fc8760c5,0cb55ed0d4ce02a27a2647c97c2ab6e8,There is one cyclist in a white helmet and black clothes riding away in my lane.
+e83261ed3f76ef3b4603b9f775c50b45,a92897f3de30fa1578ddf84dbf708ebe,"There is one car parked on my left, which is a black SUV."
+e8879ea879a5e841f3a2c7d538d6e807,2506f1593774d92c0e46c61a8b6fb61e,"Yes, I can drive over it as long as there is no pedestrian crossing and the traffic lights are green."
+e8d1c1fb44ec2aa00454555b4f2a7a48,78bda9041fc31a77da224df63f6b8cd0,"I should consider the color of the traffic lights, specifically if they turn red before I reach the intersection."
+e9931e8cd34d466b5e26778d9abc78fd,9a000079e1504260d6dd29af9dc16e0d,"No, there is no immediate hazard in my path as I am currently decelerating to safely navigate through traffic."
+ea4ae519054e64c07b4e97d2a8ac23be,0fc7c33bf1d778e944d5e374e64240bb,"The traffic lights to go straight are green, so I can proceed safely."
+eaac7fb52303af7ee06676b0a604c9e0,556f9177eda8301534e145f1d2287736,Stopping because the traffic lights to go straight are red.
+eba6cfb98741ef9272117aae149cd630,f294651150b7727859aaf5d0e3ab9f2e,"I can see one motorcyclist in my lane, wearing black and carrying a red box."
+ebcb71b452ee1aec1e34657cfdf613cd,9192c58d9644f2254f27d76948d46e0c,"Yes, there is no traffic ahead of me in my lane and I can safely accelerate."
+ec3afe791f20e0849b4e39dfbed4446d,aba3a80f88924404e7aeca071167920d,"Yes, there are traffic lights and they are currently red."
+ee746fd004096aeccdef57c5ed6ca3be,fbdf56c8cf8500903a2b6b88f84522f0,accelerating because there is enough space to continue ahead
+ee7f818e647f5d35fca82359eb9e34f9,f376bb31c1f1f01cb9aa5c2887800ab1,"accelerating, because there is enough space to continue ahead."
+eeb5333028e5883ae3bd42ce310f5a1d,9192c58d9644f2254f27d76948d46e0c,"No, there is no traffic in my lane that is preventing me from moving ahead."
+ef5b53f14f33f707a0029cdd9005400f,5fd375189aa75315f808df106a650068,"No, there is no indication of an ambulance or police car in this area."
+f118b0e1e3a60e232ef7cb27fc7dbe77,fee75bebc1fae19b92ee5fd77e6eecb7,"I should pay attention to the traffic lights, the white van ahead of me and any other potential hazards in my path."
+f251873af27c4ffd11ba636e3da5ea91,55e44f08b5e036f3807756a162e3f66b,"accelerating, there is enough space to continue ahead"
+f25c0c7c366e629531bb2ae097bd899a,eafb7e051fe110abb845b985ae6d9a2b,"Yes, there is one traffic light and it is green."
+f2846ffa16a9d86d5a30356dfe0d0d62,69600f140a234e057c519e38116e7a89,There is one pedestrian crossing the middle of the road.
+f3053c1b323bb29af1af33e8b9ed758d,8f3964238bb3d551e806cb73f2182835,"No, I should not yield to anyone as there is no traffic in my direction and it is safe for me to proceed straight."
+f3558e51ab1157828d13753a1f153365,b6e397dd9a84bf1151e4c8d27f6e03fa,"Yes, I can proceed forward because the traffic lights to go straight are green and it is safe to do so."
+f3bff88e92269abd94944b52902ca1a0,98e18cab2229850a8ad6a4bec157a454,"Yes, there is one cyclist ahead of me in my lane."
+f501eedae7fa6688868f10ee295fada7,5c95f9353d8c4c8a3b111fc91c8b9c2b,"accelerating because there is enough space to continue ahead before the intersection, which allows me to maintain my"
+f58a20e98cec9b5ed6aca187b9c7dd95,ee230014b451c96aa1e690f112ed6738,"No, there is no traffic in my lane."
+f669fb93aa32fe758eb9b4f06e15d76d,0f54dedab4ab997e8cdf97c570146292,The traffic lights are green.
+f72ced3390488e788aa5006cf0d7546b,cd0f484698c6828b020fff5c65864d7c,"Yes, there is a traffic island with a red light."
+f7da9d63e22b88509d72fbbc969f06d7,79025c008b1da246fedc52de4db9bd75,There is one pedestrian crossing the zebra crossing ahead.
+f7e6e328de6577dc6745c11e13dc1e52,43e53c341ab5aae565705dede4de87ab,"No, there is no traffic ahead of me in my lane."
+f7fde130793719c8afd5e8de7c2a1669,16ac40a0f73c04115c5ab188d7922491,"Yes, it is safe to turn right because there is no traffic ahead of me in my lane and the light is green."
+f83361e7b4f147c70b47e65e584da08a,a395b347e02d4f0bf9d69da3ebd52ea4,"No, there aren't any cyclists in this area."
+f9e6d6a81a613f94954759fa29cf9dc4,9192c58d9644f2254f27d76948d46e0c,"accelerating because there is enough space to continue ahead, it is safe to do so"
+fa7e0dd659520ac38a53948e9f348b35,0cb55ed0d4ce02a27a2647c97c2ab6e8,accelerating because there is enough space to continue ahead
+faaa3cdd941a0e11aa09b763fe31b9e4,46d5b17141fa51e9654427ff1fb7ffc7,I am adjusting my position to follow the planned route and avoid any potential hazards or obstacles that may be present
+fae4d2d17f674d74a99be650d195c48d,6fcc62c8231450608cddba5a8e4193cd,"No, there are no motorbiked present in this situation."
+fb4ebd361ae3e0d31640dea28a5f020b,8b1eaed55ac89d3fd98ca9a00d3b29a3,"Yes, there is a red traffic light."
+fc17a2707547c73bd15def36ca9d4fab,ab4845470b41f0e123da50c996c35745,Stopping because the traffic lights to go straight are amber.
+fc734171b35e7bf8c13ddf8db23d6e3c,192ddf6ced03be1ea37e716d960eb1d4,I should maintain my current speed because there is no reason to slow down or accelerate at this moment.
+fd1f6a4ae0a8df4b0fda0afd8248830b,671f88abd84414b26768da2aa6f6a65f,The car is stopping because the traffic lights to go straight are amber.
+fdf32338af93de64e58c539734aedbd0,cd0f484698c6828b020fff5c65864d7c,"Yes, there is one traffic light and it is green."
+fe531f63345a9a432710fd5d922d0434,ee230014b451c96aa1e690f112ed6738,"No, I should not increase my speed because there is a pedestrian crossing ahead and it is important to ensure their"
+ff650981695f0f04e0e8e8d46e4bb73c,3561e15b7feb2e922e9c962754f75dde,The car is accelerating because there is enough space to continue ahead.
+ffc8dec4fbe1d76c0a4850053f08c59f,0ad3c6571f5aff651d43b4014b693e94,"Yes, there is a zebra crossing ahead."

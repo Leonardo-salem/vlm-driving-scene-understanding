@@ -1,0 +1,19 @@
+[
+  {
+    "total_samples": 50,
+    "parse_success": 0,
+    "parse_failures": 50,
+    "parse_rate": 0.0,
+    "ADE": Infinity,
+    "FDE": Infinity,
+    "ADE_1s": Infinity,
+    "ADE_2s": Infinity,
+    "ADE_3s": Infinity,
+    "ADE_std": 0,
+    "FDE_std": 0,
+    "CV_ADE": Infinity,
+    "CV_FDE": Infinity,
+    "checkpoint": "base_model",
+    "step": 0
+  }
+]

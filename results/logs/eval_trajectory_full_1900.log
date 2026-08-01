@@ -1,0 +1,8 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+[16:07:57] INFO: Loaded 6000 eval samples from data/processed/trajectory_val.json
+[16:07:57] INFO: Evaluating checkpoint-1900...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[16:07:59] INFO: We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.17s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.16s/it]
+Predicting:   0%|          | 0/6000 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Predicting:   0%|          | 1/6000 [00:22<37:24:31, 22.45s/it]Predicting:   0%|          | 2/6000 [00:43<36:23:37, 21.84s/it]Predicting:   0%|          | 3/6000 [01:05<36:23:23, 21.84s/it]Predicting:   0%|          | 4/6000 [01:27<36:22:15, 21.84s/it]Predicting:   0%|          | 5/6000 [01:49<36:08:25, 21.70s/it]Predicting:   0%|          | 6/6000 [02:10<36:03:08, 21.65s/it]

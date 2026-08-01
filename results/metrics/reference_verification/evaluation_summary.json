@@ -1,0 +1,11 @@
+[
+  {
+    "checkpoint": "checkpoint-200",
+    "checkpoint_path": "/data3/models/qwen25vl-3b-lingoqa-combined/checkpoint-200",
+    "official_score": null,
+    "num_predictions": 500,
+    "predictions_csv": "results/metrics/reference_verification/checkpoint-200_predictions.csv",
+    "predictions_json": "results/metrics/reference_verification/checkpoint-200_predictions.json",
+    "step": 0
+  }
+]

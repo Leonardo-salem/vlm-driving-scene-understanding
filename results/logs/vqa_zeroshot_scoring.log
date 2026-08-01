@@ -1,0 +1,83 @@
+Loaded 500 predictions
+Loaded 500 test questions
+Loaded refs for 500 questions
+Lingo-Judge model loaded
+  Scored 50/500 ... running accuracy: 44.0%
+  Scored 100/500 ... running accuracy: 45.0%
+  Scored 150/500 ... running accuracy: 45.3%
+  Scored 200/500 ... running accuracy: 46.0%
+  Scored 250/500 ... running accuracy: 46.4%
+  Scored 300/500 ... running accuracy: 47.0%
+  Scored 350/500 ... running accuracy: 47.1%
+  Scored 400/500 ... running accuracy: 47.8%
+  Scored 450/500 ... running accuracy: 46.0%
+  Scored 500/500 ... running accuracy: 45.0%
+
+============================================================
+ZERO-SHOT BASELINE RESULTS
+============================================================
+Model: Qwen2.5-VL-3B-Instruct (no fine-tuning)
+Test questions: 500
+Correct (Lingo-Judge): 225
+Accuracy: 45.00%
+Scoring time: 0.1 min
+
+For reference:
+  GPT-4V zero-shot: 59.6%
+  LingoQA baseline (fine-tuned Vicuna-7B): 60.8%
+  Human (multi-frame): 96.6%
+
+Metrics saved to results/metrics/qwen2.5-3b_vqa_zeroshot_baseline.json
+Detailed results saved to results/metrics/qwen2.5-3b_vqa_zeroshot_detail.json
+
+Sample predictions:
+
+  [Y] Q: Is there a traffic light? If yes, what color is displayed?
+      Pred: yes
+      Ref:  Yes, green.
+      Logit: 1.9092
+
+  [Y] Q: How many pedestrians can be seen?
+      Pred: 0
+      Ref:  None.
+      Logit: 3.0698
+
+  [Y] Q: What is the current action and its justification? Answer in the form "action, ju
+      Pred: The car is driving.
+      Ref:  The car starts and moves right, because the vehicle in front is pulling away at 
+      Logit: 0.1599
+
+  [Y] Q: Are there any pedestrian crossing ahead?
+      Pred: no
+      Ref:  There is no pedestrian crossing visible ahead.
+      Logit: 3.0818
+
+  [Y] Q: How many motorcyclists can be seen?
+      Pred: 1
+      Ref:  There is one motorcyclist behind the truck on the opposite lane.
+      Logit: 2.9089
+
+  [Y] Q: Are there any pedestrians crossing the road? If yes, how many?
+      Pred: yes, 2
+      Ref:  Yes, 2: one close to the car, one further away.
+      Logit: 2.8254
+
+  [N] Q: How many cyclists are on the road?
+      Pred: 1
+      Ref:  There is no cyclist on the road.
+      Logit: -3.2922
+
+  [Y] Q: Is there a dedicated cycle lane?
+      Pred: yes
+      Ref:  Yes, there is a dedicated cycle lane on the left.
+      Logit: 2.8342
+
+  [N] Q: What is the current action and its justification? Answer in the form "action, ju
+      Pred: driving, road
+      Ref:  Cautiously proceeding straight with a slight deceleration, there is a jaywalker 
+      Logit: -1.2893
+
+  [Y] Q: Is there traffic in your lane?
+      Pred: no
+      Ref:  No.
+      Logit: 3.0397

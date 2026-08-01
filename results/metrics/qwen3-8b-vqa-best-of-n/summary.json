@@ -1,0 +1,12 @@
+{
+  "checkpoint": "results/checkpoints/qwen3-8b-vqa/checkpoint-2400",
+  "n_candidates": 8,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "total_samples": 500,
+  "greedy_correct": 316,
+  "best_of_n_correct": 431,
+  "greedy_accuracy": 0.632,
+  "best_of_n_accuracy": 0.862,
+  "official_benchmark_score": 86.2
+}
