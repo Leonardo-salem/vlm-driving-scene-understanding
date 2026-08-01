@@ -68,9 +68,59 @@ gunzip data/processed/vqa_video_train.json.gz
 
 ### Adapter weights
 
-Trained LoRA adapters are not stored in this repository. Either retrain with the
-commands in section 3, or download the published adapters and place them under
-`results/checkpoints/<run-name>/checkpoint-<step>/`.
+Trained LoRA adapters are not stored in this repository; they are published on
+the Hugging Face Hub, grouped by task. Each repository holds one subfolder per
+model size, and each subfolder is a self-contained PEFT adapter.
+
+| Task | Repository | Subfolders |
+|---|---|---|
+| Grounding | [`leonardosalem/qwen-vl-talk2car-grounding`](https://huggingface.co/leonardosalem/qwen-vl-talk2car-grounding) | `qwen3-4b`, `qwen3-2b`, `qwen2.5-3b` |
+| VQA | [`leonardosalem/qwen-vl-lingoqa-vqa`](https://huggingface.co/leonardosalem/qwen-vl-lingoqa-vqa) | `qwen3-8b`, `qwen3-4b`, `qwen2.5-3b`, `qwen3-2b` |
+| Trajectory | [`leonardosalem/qwen-vl-covla-trajectory`](https://huggingface.co/leonardosalem/qwen-vl-covla-trajectory) | `qwen3-2b`, `qwen2.5-3b`, `qwen3-4b` |
+| Multi-task | [`leonardosalem/qwen-vl-driving-multitask`](https://huggingface.co/leonardosalem/qwen-vl-driving-multitask) | `qwen3-4b`, `qwen2.5-3b` |
+
+Load an adapter directly:
+
+```python
+from peft import PeftModel
+from transformers import Qwen3VLForConditionalGeneration
+
+base = "Qwen/Qwen3-VL-4B-Instruct"
+model = Qwen3VLForConditionalGeneration.from_pretrained(base, dtype="bfloat16", device_map="auto")
+model = PeftModel.from_pretrained(
+    model, "leonardosalem/qwen-vl-talk2car-grounding", subfolder="qwen3-4b"
+)
+```
+
+The evaluation scripts expect adapters on disk. To use them, download into the
+layout the scripts look for:
+
+```bash
+hf download leonardosalem/qwen-vl-talk2car-grounding \
+    --include 'qwen3-4b/*' \
+    --local-dir results/checkpoints/qwen3-4b_grounding_qlora/checkpoint-1200
+```
+
+Mapping from repository subfolder to the local checkpoint path each script
+expects:
+
+| Repository / subfolder | Local path |
+|---|---|
+| `qwen-vl-talk2car-grounding/qwen3-4b` | `results/checkpoints/qwen3-4b_grounding_qlora/checkpoint-1200` |
+| `qwen-vl-talk2car-grounding/qwen3-2b` | `results/checkpoints/qwen3-2b_grounding_qlora/checkpoint-800` |
+| `qwen-vl-talk2car-grounding/qwen2.5-3b` | `results/checkpoints/qwen2.5-3b_grounding_qlora/checkpoint-1200` |
+| `qwen-vl-lingoqa-vqa/qwen3-8b` | `results/checkpoints/qwen3-8b-vqa/checkpoint-2400` |
+| `qwen-vl-lingoqa-vqa/qwen3-4b` | `results/checkpoints/qwen3-4b-vqa/checkpoint-2350` |
+| `qwen-vl-lingoqa-vqa/qwen2.5-3b` | `results/checkpoints/qwen2.5-3b-vqa/checkpoint-150` |
+| `qwen-vl-lingoqa-vqa/qwen3-2b` | `results/checkpoints/qwen3-2b-vqa/checkpoint-120` |
+| `qwen-vl-covla-trajectory/qwen3-2b` | `results/checkpoints/qwen3-2b-trajectory/checkpoint-1500` |
+| `qwen-vl-covla-trajectory/qwen2.5-3b` | `results/checkpoints/qwen2.5-3b-trajectory/checkpoint-1900` |
+| `qwen-vl-covla-trajectory/qwen3-4b` | `results/checkpoints/qwen3-4b-trajectory/checkpoint-1200` |
+| `qwen-vl-driving-multitask/qwen3-4b` | `results/checkpoints/qwen3-4b-multitask/checkpoint-3200` |
+| `qwen-vl-driving-multitask/qwen2.5-3b` | `results/checkpoints/qwen2.5-3b-multitask/checkpoint-1600` |
+
+Optimizer, scheduler and RNG state were stripped before upload, so these
+adapters are for inference and evaluation, not for resuming training.
 
 ---
 
