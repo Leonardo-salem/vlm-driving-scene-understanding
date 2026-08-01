@@ -1,7 +1,0 @@
-adapter_name_or_path: results/checkpoints/qwen2.5-7b_vqa_qlora
-default_system: Answer the question about the driving scene concisely in 1-2 sentences.
-  Be direct and factual.
-finetuning_type: lora
-image_max_pixels: 50176
-model_name_or_path: Qwen/Qwen2.5-VL-7B-Instruct
-template: qwen2_vl

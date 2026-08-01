@@ -1,8 +1,0 @@
-[
-  {
-    "checkpoint": "qwen3-8b-vqa-grpo",
-    "score": 62.6,
-    "predictions_csv": "results/metrics/qwen3-8b-vqa-grpo/qwen3-8b-vqa-grpo_predictions.csv",
-    "step": 0
-  }
-]

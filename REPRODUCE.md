@@ -57,12 +57,12 @@ python scripts/data_processing/validate_data.py        # sanity-check the splits
 `build_multitask.py` uses temperature-based sampling to balance tasks of
 different sizes. Every split is registered in `data/dataset_info.json`.
 
-The prepared splits are also committed under `data/processed/` in ShareGPT
-format. Three of them are gzipped to stay under GitHub's file size limit:
+Validation and test splits are committed under `data/processed/` so the prompt
+format can be inspected without rebuilding anything. The large training splits
+are not committed and must be regenerated with the conversion commands above.
+One committed split is gzipped:
 
 ```bash
-gunzip data/processed/multitask_train.json.gz
-gunzip data/processed/vqa_train.json.gz
 gunzip data/processed/vqa_video_train.json.gz
 ```
 
