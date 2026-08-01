@@ -58,11 +58,17 @@ methods reach 67–68.
 
 500 evaluation samples, custom 80/20 split.
 
-| Model | Checkpoint | ADE@3s ↓ | FDE ↓ |
-|---|---|---|---|
-| **Qwen3-VL-2B** | checkpoint-1500 | **0.590 m** | **1.310 m** |
-| Qwen2.5-VL-3B | checkpoint-1900 | 0.612 m | 1.347 m |
-| Qwen3-VL-4B | checkpoint-1200 | under re-evaluation | — |
+| Model | Checkpoint | ADE@3s ↓ | FDE ↓ | Parse rate |
+|---|---|---|---|---|
+| Qwen3-VL-4B | checkpoint-1200 | **0.500 m** (median) / 3.594 m (mean) | 6.349 m (mean) | 93.4% |
+| Qwen3-VL-2B | checkpoint-1500 | 0.590 m | 1.310 m | 100% |
+| Qwen2.5-VL-3B | checkpoint-1900 | 0.612 m | 1.347 m | 100% |
+
+Both statistics are given for the 4B model because 6.6% of its outputs contain no
+parseable trajectory. The aggregate mean is set largely by those samples; the
+median describes the 439 predictions that do parse, where the maximum error is
+3.86 m. The 2B and 3B runs parsed every sample. For reference, a
+constant-velocity baseline measured in the same run scores 0.959 m.
 
 CoVLA-mini has no official split, so comparisons with published CoVLA numbers
 (0.814 m with ground-truth captions, 0.933 m constant-velocity) are indicative
