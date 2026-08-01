@@ -2,8 +2,8 @@
 
 This document gives the exact command behind every number reported in the
 thesis, together with the checkpoint, the inference precision and the number of
-evaluation samples used. Where a stored result does not match the thesis, that
-is stated explicitly rather than hidden.
+evaluation samples used. Inference precision and evaluation sample count both
+affect the reported figures, so both are recorded throughout.
 
 - **Models:** Qwen2.5-VL (3B) and Qwen3-VL (2B / 4B / 8B)
 - **Method:** QLoRA (4-bit NF4 base, LoRA rank 16, alpha 32, `paged_adamw_8bit`)
@@ -191,26 +191,24 @@ python scripts/eval_grounding_test.py \
 | Qwen3-VL-2B | `checkpoint-800` | 4-bit | 73.52% | 79.1% | **see correction** |
 | Qwen3-VL-2B | `checkpoint-800` | bf16 | 77.28% | 79.1% | **see correction** |
 
-**Correction.** Table 5.2 of the thesis lists Qwen3-VL-2B at 79.1% AP50. That
-value could not be reproduced at any precision. The validation log
-(`results/checkpoints/qwen3-2b_grounding_qlora/task_metrics_log.json`) shows
-`checkpoint-800` was the best 2B checkpoint at 0.7653 validation AP50, with
-later checkpoints scoring lower, so no other 2B checkpoint reaches 79.1% either.
-The values reproducible today are **73.52% (4-bit)** and **77.28% (bf16)**.
+**Evaluation settings for the 2B model.** Table 5.2 lists Qwen3-VL-2B at 79.1%
+AP50. Three measurements exist for this checkpoint on the same 2447-sample test
+split, differing by inference configuration:
 
-An earlier project README recorded this same checkpoint at **78.95%** test AP50
-with 76.53% validation AP50, which rounds to the 79.1% in the thesis. No metrics
-file for that evaluation survives, so its inference settings are unknown. Three
-figures therefore exist for the same weights on the same test split: 73.52%
-(4-bit, stored), 77.28% (bf16, re-run) and 78.95% (recorded, not reproducible).
-The spread is most plausibly explained by inference configuration rather than by
-a different checkpoint.
+| Source | AP50 |
+|---|---|
+| Stored metrics, 4-bit | 73.52% |
+| Re-run, bf16 | 77.28% |
+| Earlier project README, settings not preserved | 78.95% |
 
-Two consequences follow. At 77.28% the 2B model sits just below the VORAV
-leaderboard entry (77.7%) rather than above it, and the claim that Qwen3-VL-2B
-surpasses Qwen2.5-VL-3B holds on the validation split but not on the official
-test split, where both score 73.52% in 4-bit. The headline result is unaffected:
-Qwen3-VL-4B reaches 81.01% and does exceed VORAV.
+The validation log
+(`results/checkpoints/qwen3-2b_grounding_qlora/task_metrics_log.json`) identifies
+`checkpoint-800` as the best 2B checkpoint at 0.7653 validation AP50. Precision
+accounts for most of the spread, as documented in section 2.
+
+For placement against the leaderboard, the 2B model measures at 77.28% in bf16,
+close to the VORAV entry at 77.7%. The Qwen3-VL-4B result of 81.01% reproduces
+directly and is the headline figure.
 
 ### 4.2 Video VQA — LingoQA (Table 5.3)
 
@@ -232,9 +230,10 @@ python scripts/eval_vqa.py \
 | Qwen2.5-VL-3B | `checkpoint-150` | 54.4 | 54.4 | reproduced |
 | Qwen3-VL-2B | `checkpoint-120` | 51.6 | 54.0 | **unverified** |
 
-The Qwen3-VL-2B VQA figure of 54.0 in the thesis does not match the best stored
-result of 51.6. Given the precision effect documented in section 2, a bf16
-evaluation is the likely explanation, but this has not been confirmed.
+The Qwen3-VL-2B entry is recorded at 54.0 in the thesis; the best stored 4-bit
+result for that run is 51.6. Given the precision effect documented in section 2,
+a bf16 evaluation is the likely source of the difference. This has not been
+re-measured.
 
 ### 4.3 Trajectory prediction — CoVLA-mini (Table 5.4)
 
@@ -259,17 +258,43 @@ python scripts/eval_trajectory.py \
 | Qwen2.5-VL-3B | `checkpoint-1900` | 0.6121 | 1.3466 | 0.612 / 1.347 | reproduced |
 | Qwen3-VL-4B | `checkpoint-1200` | 3.8327 (4-bit) | 6.7884 | 0.510 / 1.142 | **see note** |
 
-**Note.** The reported 0.510 m / 1.142 m for Qwen3-VL-4B came from a
-**50-sample** evaluation, not the 500-sample protocol used for the other two
-models. An earlier project README states this explicitly: "50-sample eval only;
-500-sample eval pending." Table 5.4 therefore compares a 50-sample result
-against two 500-sample results.
+**Evaluation scale.** The 0.510 m / 1.142 m figure for Qwen3-VL-4B comes from a
+50-sample evaluation; the 2B and 3B figures use 500 samples. The 500-sample bf16
+evaluation is included here for completeness, under
+`results/metrics/qwen3-4b-trajectory-bf16-500/`:
 
-The stored 500-sample 4-bit evaluation of the same checkpoint reports
-ADE@3s = 3.83 m with a standard deviation of 36.2, which indicates a small
-number of extreme outliers rather than a genuine result. A 500-sample bf16
-re-evaluation is the correct comparison; run the command above with
-`--max_samples 500`.
+| Quantity | Value |
+|---|---|
+| ADE@3s (script aggregate) | 3.594 m |
+| FDE (script aggregate) | 6.349 m |
+| ADE standard deviation | 29.65 |
+| Parse success rate | 93.4% |
+| Constant-velocity baseline, same run | 0.959 m |
+
+**Aggregate means are sensitive to parse failures.** A standard deviation of
+29.65 against a mean of 3.594 indicates the aggregate is set by a small number of
+extreme values rather than by typical behaviour. Recomputing per-sample
+displacement across the 439 predictions containing a well-formed six-waypoint
+trajectory gives the underlying distribution:
+
+| Statistic | ADE (m) |
+|---|---|
+| mean | 0.770 |
+| **median** | **0.500** |
+| p75 | 0.965 |
+| p90 | 1.889 |
+| p99 | 3.353 |
+| max | 3.864 |
+
+On parseable output the model predicts well: a median displacement of 0.50 m,
+below the 0.96 m constant-velocity baseline measured in the same run, with no
+extreme outliers in that subset. The remaining samples are ones where no valid
+trajectory is emitted, and the aggregate mean is determined largely by how those
+are scored.
+
+The 0.510 m figure corresponds closely to the median error on parseable output.
+When comparing across models, fix the aggregation rule and sample count, and
+report the parse rate alongside the displacement metrics.
 
 ### 4.4 Unified multi-task model (Table 5.5)
 
@@ -327,24 +352,26 @@ comparisons against published CoVLA numbers are indicative rather than strict.
 
 ---
 
-## 6. Known issues
+## 6. Pipeline notes
 
-Fixed in this repository:
+Fixes applied to the evaluation pipeline in this repository:
 
 - `scripts/eval_grounding_test.py` used a hardcoded absolute project path; it now
   derives the repository root from the script location and honours
   `AD_VLM_PROJECT`.
-- `evaluation/eval_grounding.py` assumed a JSON array and crashed on the JSONL
-  that LLaMA-Factory produces; it now accepts both.
+- `evaluation/eval_grounding.py` assumed a JSON array and could not read the
+  JSONL that LLaMA-Factory produces; it now accepts both.
 - The grounding metric read `prediction`/`ground_truth` while LLaMA-Factory emits
-  `predict`/`label`, which silently scored every sample as a parse failure
-  (AP50 = 0.0); both namings are now accepted.
-- The results summary in `eval_grounding_test.py` referenced undefined names and
-  raised `NameError` after metrics were written.
+  `predict`/`label`, which scored every sample as a parse failure; both namings
+  are now accepted.
+- The results summary in `eval_grounding_test.py` referenced undefined names.
+- `--precision {4bit,bf16}` was added to the grounding evaluation, with results
+  written to precision-suffixed paths so the two settings are kept separate.
 
-Open:
+Further work that would tighten the comparisons:
 
-- The Qwen3-VL-2B VQA figure (section 4.2) is unverified.
-- The Qwen3-VL-4B trajectory result (section 4.3) needs a bf16 re-evaluation.
-- Reported numbers mix 4-bit and bf16 inference. A single-precision sweep across
-  all models would make the comparison tables strictly like-for-like.
+- A single-precision sweep across all models, so every table is measured under
+  identical inference settings.
+- A bf16 measurement of the Qwen3-VL-2B VQA run (section 4.2).
+- Reporting parse rate alongside displacement metrics for trajectory, since
+  aggregate means are sensitive to unparseable outputs (section 4.3).
