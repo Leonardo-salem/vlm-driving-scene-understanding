@@ -152,7 +152,8 @@ models, keep the precision fixed.
 
 All training runs are driven by LLaMA-Factory through the YAML configs in
 `configs/experiments/`. Substitute any model prefix from
-`{qwen2.5-3b, qwen2.5-7b, qwen3-2b, qwen3-4b, qwen3-8b, qwen3-32b}`.
+`{qwen2.5-3b, qwen3-2b, qwen3-4b, qwen3-8b}` — the four model sizes that
+were actually trained.
 
 ```bash
 # Visual grounding (Talk2Car) — trains in segments, early-stops on validation AP50
