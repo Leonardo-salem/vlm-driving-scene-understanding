@@ -1,44 +1,13 @@
-# Python
 __pycache__/
 *.pyc
 *.pyo
-*.egg-info/
-.eggs/
-
-# Data (134GB - too large for git)
+.ipynb_checkpoints/
+.gradio/
 data/raw/
-data/processed/
-
-# Results - exclude everything by default
 results/checkpoints/
-results/predictions/
-results/logs/
-results/metrics/
-results/figures/
-results/metadata/
-
-# Then selectively include best checkpoints (via git add -f)
-# These are tracked with Git LFS
-
-# OS
+*.pth
+*.bin
+wandb/
 .DS_Store
-Thumbs.db
-
-# IDE
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-nohup.out
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Presentation (binary, regenerated from create_presentation.py)
-*.pptx
-
-# HuggingFace cache
-.cache/

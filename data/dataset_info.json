@@ -241,22 +241,5 @@
       "assistant_tag": "gpt",
       "system_tag": "system"
     }
-  },
-  "vqa_dpo_train": {
-    "file_name": "processed/vqa_dpo_train.json",
-    "formatting": "sharegpt",
-    "ranking": true,
-    "columns": {
-      "messages": "conversations",
-      "chosen": "chosen",
-      "rejected": "rejected",
-      "images": "images"
-    },
-    "tags": {
-      "role_tag": "from",
-      "content_tag": "value",
-      "user_tag": "human",
-      "assistant_tag": "gpt"
-    }
   }
 }
